@@ -1,108 +1,53 @@
 {
- "gemaaktOp": 1795828236650,
+ "gemaaktOp": 1795914595814,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-tijd-ond-1ijubu2",
-   "titel": "Verboden Nvidia-chips opgedoken in Chinees datacenter",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "In een datacenter in Shanghai draaien krachtige Blackwell-chips van Nvidia, meldt persbureau Bloomberg. Het datacenter is gelinkt aan Alice Huang en aan Megaspeed. Voor de export van die chips naar China is toestemming van Washington nodig. Alice Huang wordt omschreven als een vermeende Chinese spionne met wie Nvidia-topman Jensen Huang een affaire had.",
-   "waaromBelangrijk": "Exportregels voor AI-chips zijn een kernstuk van de technologiewedloop tussen de VS en China. Als ze omzeild worden, kan dat leiden tot strengere controles en nieuwe onrust rond Nvidia, dat net een woelige week achter de rug heeft.",
-   "impactVoorJou": "Voor een beginnende ondernemer is dit vooral context: wie AI-diensten bouwt, hangt af van een kleine groep chipleveranciers en van geopolitiek. Strengere exportregels kunnen de toegang tot rekenkracht duurder of trager maken. Het loont om te begrijpen waar je eigen digitale toeleveringsketen kwetsbaar is.",
-   "kansen": [
-    "Software die bedrijven helpt na te gaan of hun hardware en cloudleveranciers aan exportregels voldoen",
-    "Diensten die AI-toepassingen efficiënter maken zodat ze minder dure chips nodig hebben"
-   ],
-   "kanttekening": "Het nieuws steunt op documenten waarover Bloomberg bericht. Hoe de chips in het datacenter terechtkwamen, staat niet in de artikels.",
-   "itemIds": [
-    "tijd-ond-1ijubu2",
-    "lecho-122ytt6"
-   ]
-  },
-  {
-   "id": "s1-euronews-1vr7ykt",
-   "titel": "EU en Indonesië sluiten handelsakkoord na tien jaar onderhandelen",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "De EU en Indonesië hebben vorige week een handelsakkoord ondertekend, na tien jaar gesprekken. De Indonesische minister van Economische Zaken Airlangga Hartarto zegt dat de Amerikaanse importheffingen beide partijen dichter bij elkaar brachten. Hij verwacht dat de handel binnen drie jaar met 50 procent stijgt. Het akkoord opent nieuwe export- en investeringskansen, maar er blijven uitdagingen, onder meer rond kritieke mineralen.",
-   "waaromBelangrijk": "Indonesië is een grote, groeiende markt en een belangrijke leverancier van grondstoffen voor batterijen en elektronica. Het akkoord toont hoe landen hun handel herschikken nu de VS hogere heffingen invoeren.",
-   "impactVoorJou": "Opkomende markten in Zuidoost-Azië kunnen toegankelijker worden voor Europese bedrijven. Wie later een product of dienst internationaal wil verkopen, zou die regio in het oog kunnen houden. Het is ook een goed gespreksonderwerp over hoe handelsstromen verschuiven.",
-   "kansen": [
-    "Begeleiding voor Europese kmo's die willen exporteren naar Indonesië",
-    "Platformen die de herkomst en duurzaamheid van kritieke mineralen traceren"
-   ],
-   "kanttekening": "De groei van 50 procent is een verwachting van de Indonesische minister, geen vaststaand cijfer.",
-   "itemIds": [
-    "euronews-1vr7ykt",
-    "dw-eoyxtf"
-   ]
-  },
-  {
-   "id": "s2-vrt-ing5j6",
-   "titel": "S&P geeft Frankrijk een negatief vooruitzicht",
+   "id": "s0-tijd-ond-1ijubsf",
+   "titel": "CVC en Apollo strijden om deel van Belfius",
    "categorie": "economie",
-   "regio": "europa",
+   "regio": "belgie",
    "belang": "hoog",
-   "watGebeurt": "Kredietbeoordelaar Standard & Poor's houdt de rating van Frankrijk op A+, maar geeft er een negatief vooruitzicht bij. De reden is het oplopende begrotingstekort en de stijgende staatsschuld.",
-   "waaromBelangrijk": "Een negatief vooruitzicht betekent dat een verlaging van de rating mogelijk wordt. Dat kan lenen duurder maken voor de Franse staat en zet druk op de begroting van een van de grootste economieën van de eurozone.",
-   "impactVoorJou": "Frankrijk is een belangrijke buur en handelspartner. Als de Franse overheid moet besparen, kan dat de vraag en de overheidsuitgaven daar afremmen. Voor je eigen kennis is het een goed voorbeeld van hoe kredietbeoordelaars de financiering van landen beïnvloeden.",
+   "watGebeurt": "De investeringsgroepen CVC en Apollo staan tegenover elkaar in de laatste fase van de gedeeltelijke privatisering van Belfius. Dat meldt De Tijd. Volgende week wordt een beslissing verwacht. De federale regering kan de operatie ook nog stopzetten.",
+   "waaromBelangrijk": "Belfius is een grote Belgische bank in handen van de overheid. Wie een deel koopt, krijgt mogelijk invloed op hoe de bank kredieten verleent en waar ze op mikt.",
+   "impactVoorJou": "Op korte termijn verandert er voor jou weinig. Op langere termijn kan een private-equity-aandeelhouder, een investeerder die bedrijven koopt om ze winstgevender te maken, de koers van de bank bijsturen, ook tegenover kmo's en starters die bij Belfius lenen.",
    "kansen": [],
-   "kanttekening": "Het vooruitzicht is geen verlaging van de rating. Wat de Franse minister van Financiën precies zei, is in de aangeleverde tekst afgebroken.",
+   "kanttekening": "De informatie komt van De Tijd, op basis van bronnen. Of de verkoop doorgaat, is nog niet zeker.",
    "itemIds": [
-    "vrt-ing5j6"
+    "tijd-ond-1ijubsf",
+    "lecho-122ytzi"
    ]
   },
   {
-   "id": "s3-euronews-2j5upi",
-   "titel": "SAP overweegt minstens 10.000 banen te schrappen door AI",
+   "id": "s1-tijd-ond-1ijucmn",
+   "titel": "Cyberaanval op recyclageparken treft mogelijk 120 gemeenten",
    "categorie": "tech",
-   "regio": "europa",
-   "belang": "hoog",
-   "watGebeurt": "Het Duitse softwarebedrijf SAP overweegt volgens berichten minstens 10.000 banen te schrappen, in het kader van een verschuiving naar AI. Dat zou ongeveer 9 procent van het wereldwijde personeel zijn. Het aandeel van SAP stond vrijdagochtend lager in Frankfurt.",
-   "waaromBelangrijk": "SAP is Europa's grootste softwarebedrijf. Als zo'n speler fors snoeit om op AI in te zetten, kan dat een signaal zijn voor de hele sector over hoe AI het werk in softwarebedrijven verandert.",
-   "impactVoorJou": "Grote softwareleveranciers herschikken zich, en dat kan ruimte laten voor kleinere, wendbare spelers. Het kan ook betekenen dat ervaren software-experts beschikbaar komen als medeoprichter of werknemer. Denk na over welke taken AI echt overneemt en welke niet.",
-   "kansen": [
-    "Gespecialiseerde AI-tools voor bedrijven die vastzitten in zware ERP-systemen",
-    "Omscholings- of plaatsingsdiensten voor IT-profielen die door AI-herstructureringen getroffen worden"
-   ],
-   "kanttekening": "Het gaat om berichten, nog geen bevestigde beslissing van SAP.",
-   "itemIds": [
-    "euronews-2j5upi"
-   ]
-  },
-  {
-   "id": "s4-lecho-122ys7i",
-   "titel": "Bending Spoons koopt Mailchimp voor 3,68 miljard dollar",
-   "categorie": "startups",
-   "regio": "europa",
+   "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Het Italiaanse techbedrijf Bending Spoons koopt Mailchimp voor 3,68 miljard dollar. Het is de grootste overname tot nu toe van het bedrijf. Bending Spoons koopt al een tijd bekende digitale merken en softwareproducten op.",
-   "waaromBelangrijk": "Bending Spoons is een van de weinige Europese techbedrijven die op grote schaal Amerikaanse software overnemen. Het model, bestaande producten kopen en efficiënter uitbaten, is een alternatief voor zelf iets van nul bouwen.",
-   "impactVoorJou": "Niet elke succesvolle techonderneming bouwt een nieuw product. Kopen en verbeteren van bestaande software kan ook een strategie zijn. Het kan interessant zijn om te bestuderen hoe zo'n bedrijf waarde haalt uit producten die anderen hebben laten liggen.",
+   "watGebeurt": "Er zijn meer gemeenten getroffen door een hacking bij recyclageparken dan de 86 waarvan eerder sprake was. Volgens Geert Baudewijns, CEO van cybersecuritybedrijf Secutec, zullen het er meer dan 120 zijn.",
+   "waaromBelangrijk": "Eén aanval op een gedeelde leverancier raakt meteen tientallen lokale besturen. Dat toont hoe kwetsbaar gemeenten zijn die op dezelfde software of dienstverlener steunen.",
+   "impactVoorJou": "Gemeenten en kleinere organisaties hebben vaak weinig eigen beveiligingskennis. Dat zou een markt kunnen zijn voor wie eenvoudige, betaalbare beveiliging voor de publieke sector aanbiedt.",
    "kansen": [
-    "Kleine, verwaarloosde softwareproducten of apps overnemen en verbeteren",
-    "Diensten die overnames van softwarebedrijven ondersteunen, zoals snelle technische doorlichting"
+    "Beveiligingsaudits van leveranciers voor lokale besturen, als gedeelde dienst voor meerdere gemeenten tegelijk.",
+    "Een draaiboek-als-dienst dat kleine organisaties helpt snel te herstellen na een aanval."
    ],
-   "kanttekening": "",
+   "kanttekening": "Het aantal van meer dan 120 is een schatting van de CEO van een beveiligingsbedrijf.",
    "itemIds": [
-    "lecho-122ys7i"
+    "tijd-ond-1ijucmn"
    ]
   },
   {
-   "id": "s5-tijd-ond-1ijubse",
+   "id": "s2-tijd-ond-1ijubse",
    "titel": "Chinese auto's leveren schatkist tot 1 miljard euro per jaar op",
    "categorie": "economie",
    "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Ondanks Europese importheffingen blijft de opmars van Chinese automerken doorgaan. De Vlaamse havens, de grootste toegangspoort van Europa, staan vol met tienduizenden Chinese wagens. De invoer levert de schatkist al tot 1 miljard euro per jaar op.",
-   "waaromBelangrijk": "Chinese automerken veroveren de Europese markt, ook al wil Europa de eigen industrie beschermen. Voor België brengt dat inkomsten en havenactiviteit, maar het zet de Europese autobouwers onder druk.",
-   "impactVoorJou": "De komst van nieuwe automerken verandert de markt voor alles rond de wagen: verkoop, onderhoud, onderdelen en laadinfrastructuur. Dat kan kansen geven voor wie diensten bouwt rond die nieuwe merken.",
+   "watGebeurt": "Ondanks de Europese importheffingen gaat de opmars van Chinese automerken door. De Vlaamse havens, de grootste toegangspoort van Europa, staan vol met tienduizenden Chinese wagens. Die invoer levert de schatkist volgens De Tijd al tot 1 miljard euro per jaar op.",
+   "waaromBelangrijk": "Chinese merken winnen terrein in Europa, en Vlaamse havens spelen daarin een centrale rol. Heffingen remmen die opmars blijkbaar niet af.",
+   "impactVoorJou": "Meer Chinese wagens betekent meer concurrentie en mogelijk lagere prijzen. Rond de havens kan ook vraag ontstaan naar logistiek, opslag en dienstverlening voor nieuwe automerken.",
    "kansen": [
-    "Onafhankelijke onderhouds- of herstelnetwerken voor Chinese elektrische wagens",
-    "Logistieke of opslagdiensten in en rond de havens voor nieuwe automerken"
+    "Diensten voor Chinese automerken die de Europese markt betreden: dealernetwerk, onderhoud of klantenservice.",
+    "Logistieke software voor het beheer van grote voorraden wagens in havens."
    ],
    "kanttekening": "",
    "itemIds": [
@@ -110,148 +55,288 @@
    ]
   },
   {
-   "id": "s6-tijd-ond-1ijua7e",
-   "titel": "Bouwsector zoekt cash na problemen bij Cordeel",
-   "categorie": "economie",
+   "id": "s3-lecho-122yuog",
+   "titel": "Google zet bouw van derde datacenter stil",
+   "categorie": "tech",
    "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Een rampwerf en een rechtszaak brachten het Wase bouwbedrijf Cordeel in moeilijkheden. Cordeel is de nummer vier van het land. In de rest van de bouwsector stijgt de onrust: de faillissementen pieken en geld vinden wordt steeds moeilijker.",
-   "waaromBelangrijk": "De bouwsector is een grote werkgever en weerspiegelt hoe de economie draait. Als bouwbedrijven geldproblemen krijgen, kan dat doorwerken naar onderaannemers, leveranciers en vastgoedprojecten.",
-   "impactVoorJou": "Het verhaal toont hoe belangrijk cashbeheer is: ook grote bedrijven komen in de problemen als geld niet op tijd binnenkomt. Voor elke ondernemer is dat een les. Wie in of rond de bouw wil ondernemen, zou betalingsrisico's goed moeten inschatten.",
+   "watGebeurt": "Google zegt dat het de bouw van zijn derde datacenter heeft opgeschort. Volgens Greenpeace heeft het techbedrijf geen geldige vergunning voor de werf. Er loopt een beroep bij de Raad van State.",
+   "waaromBelangrijk": "Datacenters zijn cruciaal voor AI en clouddiensten, maar botsen steeds vaker op vergunningen, energie en milieubezwaren.",
+   "impactVoorJou": "De vraag naar rekenkracht groeit, terwijl de bouw ervan moeilijker wordt. Dat kan kansen geven aan wie datacenters zuiniger of beter inpasbaar maakt.",
    "kansen": [
-    "Tools die bouwbedrijven helpen hun cashflow per werf op te volgen",
-    "Financieringsoplossingen voor onderaannemers die lang op betaling wachten"
+    "Diensten die vergunningsdossiers voor zware infrastructuur sneller en sterker maken.",
+    "Hergebruik van restwarmte van datacenters voor buurten of bedrijven."
    ],
-   "kanttekening": "",
+   "kanttekening": "Dat er geen geldige vergunning is, is de stelling van Greenpeace. De zaak ligt nog bij de Raad van State.",
    "itemIds": [
-    "tijd-ond-1ijua7e"
+    "lecho-122yuog"
    ]
   },
   {
-   "id": "s7-bbc-1bnvx02",
-   "titel": "Britse energiefacturen stijgen in januari met 26 procent",
-   "categorie": "economie",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Miljoenen Britse gezinnen krijgen in januari een energiefactuur die 26 procent hoger ligt. Dat komt door een sterke stijging van de gasprijzen, veroorzaakt door de oorlog in Iran. Sommige mensen durven hun verwarming niet meer aan te zetten.",
-   "waaromBelangrijk": "Hoge energieprijzen wegen op de koopkracht van gezinnen en op de kosten van bedrijven. Wat in het Verenigd Koninkrijk gebeurt, toont hoe gevoelig Europa blijft voor schokken op de gasmarkt.",
-   "impactVoorJou": "Energie blijft een grote kostenpost en een bron van onzekerheid. Producten die mensen helpen energie te besparen of hun verbruik te begrijpen, kunnen in zulke periodes extra gevraagd worden.",
+   "id": "s4-lecho-122xenh",
+   "titel": "Private equity koopt kleine opticiens op",
+   "categorie": "startups",
+   "regio": "belgie",
+   "belang": "laag",
+   "watGebeurt": "Drie investeringsgroepen hebben in enkele jaren meer dan zeventig optiekzaken in België gekocht. Vergrijzing, verziendheid en schermgebruik maken de vooruitzichten in de sector gunstig, schrijft L'Echo.",
+   "waaromBelangrijk": "Dit is een bekend patroon: investeerders kopen veel kleine zelfstandige zaken op en bundelen ze tot een groep. Dat verandert hoe een hele sector werkt.",
+   "impactVoorJou": "Hetzelfde opkoopmodel kan in andere versnipperde sectoren opduiken, zoals tandartsen of dierenartsen. Voor een starter kan het interessant zijn om software of diensten te bouwen voor zulke groeiende ketens.",
    "kansen": [
-    "Eenvoudige apps of diensten die gezinnen helpen hun energieverbruik en -kosten te verlagen",
-    "Advies- of renovatiediensten gericht op snelle besparingen bij huurwoningen"
+    "Software die tientallen overgenomen zaken samen beheert: voorraad, planning en klantgegevens.",
+    "Een opvolgingsplatform dat zelfstandigen helpt hun zaak te verkopen."
    ],
    "kanttekening": "",
    "itemIds": [
-    "bbc-1bnvx02",
-    "bbc-1u1zous"
+    "lecho-122xenh"
    ]
   },
   {
-   "id": "s8-dw-1o7eb7i",
-   "titel": "Lagekostenmaatschappij Norse Atlantic failliet door brandstofprijzen",
-   "categorie": "economie",
+   "id": "s5-tijd-ond-1ijucnd",
+   "titel": "Europa wil strengere CO₂-regel voor stekkerhybrides uitstellen",
+   "categorie": "beleid",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "De Noorse luchtvaartmaatschappij Norse Atlantic heeft het faillissement aangevraagd. Het bedrijf werd pas enkele jaren geleden opgericht en had moeite om winst te maken. De sterke stijging van de kerosineprijs door de oorlog in Iran gaf de doorslag.",
-   "waaromBelangrijk": "Lagekostenmaatschappijen werken met kleine marges, waardoor een stijging van de brandstofprijs snel fataal kan zijn. Het faillissement toont hoe kwetsbaar sectoren met hoge vaste kosten zijn voor energieschokken.",
-   "impactVoorJou": "Een bedrijfsmodel dat alleen werkt bij lage grondstofprijzen is riskant. Bij het uitdenken van een eigen idee kan het helpen te testen wat er gebeurt als je grootste kostenpost plots fors stijgt.",
+   "watGebeurt": "De Europese Commissie wil een strengere CO₂-berekening voor bepaalde plug-inhybrides uitstellen tot 2030. Die regel zou normaal op 29 november ingaan.",
+   "waaromBelangrijk": "De berekening bepaalt hoe groen stekkerhybrides op papier zijn. Uitstel geeft autobouwers meer ademruimte, maar vertraagt de druk richting volledig elektrisch.",
+   "impactVoorJou": "Beleid rond auto's schuift vaak op, wat planning lastig maakt voor bedrijven. Wie in mobiliteit wil ondernemen, doet er goed aan niet op één deadline te gokken.",
    "kansen": [],
+   "kanttekening": "Het gaat om een voorstel van de Commissie; of het uitstel er definitief komt, staat niet in het bericht.",
+   "itemIds": [
+    "tijd-ond-1ijucnd"
+   ]
+  },
+  {
+   "id": "s6-euronews-ht6pyf",
+   "titel": "S&P zet vooruitzicht voor Frankrijk op negatief",
+   "categorie": "economie",
+   "regio": "europa",
+   "belang": "hoog",
+   "watGebeurt": "Ratingbureau S&P Global houdt de kredietscore van Frankrijk op A+, maar verlaagt het vooruitzicht van stabiel naar negatief. De Franse minister van Economie noemt dat een heel duidelijk signaal dat het land een begroting nodig heeft.",
+   "waaromBelangrijk": "Een negatief vooruitzicht betekent dat een verlaging van de kredietscore later mogelijk is. Dat kan lenen duurder maken voor een van de grootste economieën van de eurozone.",
+   "impactVoorJou": "Frankrijk is een belangrijke buur en handelspartner. Hogere rentes daar kunnen doorwerken in de hele eurozone, ook in de kosten van financiering voor bedrijven.",
+   "kansen": [],
+   "kanttekening": "De kredietscore zelf blijft ongewijzigd; enkel het vooruitzicht verandert.",
+   "itemIds": [
+    "euronews-ht6pyf"
+   ]
+  },
+  {
+   "id": "s7-dw-1o7eb7i",
+   "titel": "Luchtvaartmaatschappij Norse Atlantic failliet door brandstofkosten",
+   "categorie": "economie",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "De Noorse lagekostenmaatschappij Norse Atlantic heeft het faillissement aangevraagd. Ze bestond pas enkele jaren en had moeite om winst te maken. De stijging van de kerosineprijzen door de oorlog in Iran gaf de doodsteek.",
+   "waaromBelangrijk": "Hoge energieprijzen door de oorlog in Iran treffen bedrijven met dunne marges het eerst. In het VK stijgen de energiefacturen in januari ook sterk.",
+   "impactVoorJou": "Dit toont hoe kwetsbaar een bedrijfsmodel is dat afhangt van één grote kostenpost. Als ondernemer loont het om na te denken hoe je zulke schokken opvangt.",
+   "kansen": [
+    "Tools die kleine bedrijven helpen energie- en brandstofkosten in te dekken of te voorspellen."
+   ],
    "kanttekening": "",
    "itemIds": [
     "dw-1o7eb7i"
    ]
   },
   {
-   "id": "s9-euronews-6rcjgx",
-   "titel": "Argentinië in technische recessie",
-   "categorie": "economie",
+   "id": "s8-euronews-1vr7ykt",
+   "titel": "EU en Indonesië sluiten handelsakkoord",
+   "categorie": "beleid",
    "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De Argentijnse economie kromp in het derde kwartaal met 1,8 procent, de tweede krimp op rij. Daarmee zit het land in een technische recessie. Zwakke consumptie, dalende koopkracht en problemen in belangrijke sectoren remmen de groei af.",
-   "waaromBelangrijk": "Een technische recessie betekent twee kwartalen op rij krimp. Argentinië voert onder president Javier Milei een opvallend hervormingsbeleid, en deze cijfers zetten de vooruitzichten daarvan onder druk.",
-   "impactVoorJou": "De persoonlijke impact is beperkt. Het is wel een interessant voorbeeld om te volgen hoe snelle economische hervormingen uitpakken voor consumenten en bedrijven.",
-   "kansen": [],
-   "kanttekening": "",
+   "belang": "hoog",
+   "watGebeurt": "Na tien jaar onderhandelen hebben de EU en Indonesië vorige week een handelsakkoord getekend. Volgens de Indonesische minister van Economische Zaken Airlangga Hartarto brachten de Amerikaanse importheffingen beide partijen dichter bij elkaar. Hij verwacht dat de handel binnen drie jaar met 50 procent stijgt.",
+   "waaromBelangrijk": "Door de Amerikaanse heffingen zoeken Europa en andere landen nieuwe handelspartners. Indonesië is een grote, groeiende markt in Zuidoost-Azië.",
+   "impactVoorJou": "Een handelsakkoord kan export naar en import uit Indonesië makkelijker en goedkoper maken. Dat kan een markt openen die weinig Europese starters nu in het vizier hebben.",
+   "kansen": [
+    "Begeleiding voor Europese kmo's die naar Indonesië willen exporteren.",
+    "Import van Indonesische producten die door lagere tarieven concurrerender worden."
+   ],
+   "kanttekening": "De groei van 50 procent is een verwachting van de Indonesische minister.",
    "itemIds": [
-    "euronews-6rcjgx"
+    "euronews-1vr7ykt"
    ]
   },
   {
-   "id": "s10-scmp-1we9xk9",
-   "titel": "Bayer investeert tot 500 miljoen euro in China",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Het Duitse farmabedrijf Bayer investeert tot 500 miljoen euro in zijn productiesite in Peking. Het is de grootste afzonderlijke investering van het bedrijf in China. Amerikaanse biotechbedrijven botsen tegelijk op nieuwe voorgestelde beperkingen van Washington.",
-   "waaromBelangrijk": "Europese en Amerikaanse bedrijven kiezen een verschillende koers in China. Waar Amerikaanse spelers geremd worden door hun overheid, kunnen Europese bedrijven ruimte innemen.",
-   "impactVoorJou": "Geopolitiek bepaalt steeds vaker waar bedrijven mogen investeren en verkopen. Wie in de gezondheidssector wil ondernemen, zou kunnen opvolgen hoe die regels evolueren, want ze kunnen markten openen of sluiten.",
-   "kansen": [],
-   "kanttekening": "Het gaat om een bedrag van maximaal 500 miljoen euro.",
-   "itemIds": [
-    "scmp-1we9xk9"
-   ]
-  },
-  {
-   "id": "s11-techcabal-1wmqxje",
-   "titel": "Nigeria en Togo zoeken investeerders voor dubbel datapark",
+   "id": "s9-scmp-6pq8hf",
+   "titel": "Chinese bouwmachinereuzen zetten in op zelfrijdende elektrische vloten",
    "categorie": "tech",
    "regio": "wereld",
-   "belang": "laag",
-   "watGebeurt": "Nigeria en Togo zoeken private investeerders voor een project van twee dataparken, één in elk land. Het project kost tussen 30 en 50 miljoen dollar.",
-   "waaromBelangrijk": "Datacenters zijn de basis voor clouddiensten en AI. Afrika heeft er nog relatief weinig, en landen proberen die infrastructuur nu zelf aan te trekken.",
-   "impactVoorJou": "Digitale infrastructuur in Afrika groeit, en daarmee ook de markt voor diensten die erop draaien. Wie internationaal denkt, kan opkomende Afrikaanse techmarkten in het oog houden.",
+   "belang": "middel",
+   "watGebeurt": "XCMG en Sany, de twee grootste Chinese bouwmachinebouwers, zetten sterker in op automatisering om hun verkoop in het buitenland op te drijven. Ze zetten zelfrijdende, elektrische vloten in en steunen daarbij op de volledige Chinese toeleveringsketen en vooruitgang in robotica.",
+   "waaromBelangrijk": "China probeert niet alleen met lage prijzen, maar ook met technologie de wereldmarkt van zware machines te veroveren.",
+   "impactVoorJou": "Europese bouwmachinebouwers kunnen meer druk voelen. Tegelijk kan er vraag ontstaan naar diensten rond zelfrijdende machines, zoals veiligheid, opleiding en onderhoud.",
    "kansen": [
-    "Clouddiensten of software op maat van Afrikaanse kmo's die lokale datacenters willen gebruiken"
+    "Software voor veilige samenwerking tussen mensen en zelfrijdende machines op werven.",
+    "Opleidingen voor operatoren die vloten op afstand aansturen."
    ],
-   "kanttekening": "Het project zoekt nog investeerders; het is niet zeker dat het er komt.",
+   "kanttekening": "",
    "itemIds": [
-    "techcabal-1wmqxje"
+    "scmp-6pq8hf"
    ]
   },
   {
-   "id": "s12-lecho-122ys9a",
-   "titel": "Startup Signatur Biosciences haalt 5 miljoen dollar op",
-   "categorie": "startups",
+   "id": "s10-guardian-15svg6i",
+   "titel": "Experts: AI kan versleuteling van banken bedreigen",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Volgens experts zitten AI-bedrijven mogelijk op onthullingen die een hoeksteen van de beveiliging van banken en overheden kunnen verstoren, mogelijk al binnen enkele maanden. AI zou wiskundige problemen hebben gekraakt die aan de basis liggen van versleuteling. Onder meer computerwetenschapper Scott Aaronson wordt geciteerd.",
+   "waaromBelangrijk": "Versleuteling beschermt betalingen, bankgegevens en overheidscommunicatie. Als die basis wankelt, moet veel infrastructuur worden vervangen.",
+   "impactVoorJou": "Of dit klopt, is nog onzeker. Maar de overstap naar nieuwe, sterkere versleuteling zou voor veel bedrijven een groot project kunnen worden.",
+   "kansen": [
+    "Diensten die bedrijven helpen in kaart te brengen waar ze kwetsbare versleuteling gebruiken."
+   ],
+   "kanttekening": "Dit is een verwachting van experts, gebracht als exclusief bericht door The Guardian. Er is nog niets bevestigd.",
+   "itemIds": [
+    "guardian-15svg6i"
+   ]
+  },
+  {
+   "id": "s11-guardian-1mirnp1",
+   "titel": "AI-assistenten zorgen voor chaos bij reservaties in Britse restaurants",
+   "categorie": "tech",
    "regio": "europa",
    "belang": "laag",
-   "watGebeurt": "De biotechstartup Signatur Biosciences haalt vijf miljoen dollar op. Het bedrijf ontwikkelt een snelle test die nagaat of chemotherapie zinvol is voor patiënten met borstkanker. Het is een spin-off van het Imperial College, opgericht door de Belg Célestin de Wergifosse, en ging door het startupprogramma Y Combinator.",
-   "waaromBelangrijk": "Het is een voorbeeld van een universitaire spin-off die via een bekend Amerikaans versnellingsprogramma kapitaal vindt. Zulke tests kunnen behandelingen gerichter maken.",
-   "impactVoorJou": "Het toont een mogelijk pad voor een startup: onderzoek aan een universiteit omzetten in een bedrijf en internationale programma's gebruiken om te groeien. Ook vanuit België is dat pad bereikbaar.",
+   "watGebeurt": "Britse restauranthouders worstelen met een stroom AI-bots die reserveringen maken, nu nieuwe virtuele assistenten in het VK verschijnen. Sommigen keren terug naar de telefoon in plaats van online boeken. Meta zegt dat zijn assistent Muse het leven van gebruikers makkelijker zal maken.",
+   "waaromBelangrijk": "AI-agenten, programma's die zelfstandig taken uitvoeren, beginnen echte bedrijven te raken. Kleine zaken zijn daar vaak niet op voorbereid.",
+   "impactVoorJou": "Als AI-agenten meer boekingen en aankopen doen, hebben bedrijven systemen nodig die met zulke agenten kunnen omgaan. Dat is een opkomende markt.",
    "kansen": [
-    "Tests of software die artsen helpen behandelingen beter af te stemmen op de patiënt"
+    "Een reservatiesysteem dat AI-agenten herkent en betrouwbare boekingen onderscheidt van spam.",
+    "Een dienst die kleine zaken helpt hun aanbod leesbaar te maken voor AI-assistenten."
    ],
    "kanttekening": "",
    "itemIds": [
-    "lecho-122ys9a"
+    "guardian-1mirnp1"
    ]
   },
   {
-   "id": "s13-vrt-6cvwdl",
-   "titel": "Lijst bekend van gemeenten getroffen door datadiefstal bij recyclageparken",
-   "categorie": "tech",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Hackers stalen via recyclageparken gegevens van meer dan 1 miljoen Vlamingen. De bedrijven Secutec en Socradar, die het lek eerder deze week aan het licht brachten, maakten nu de lijst van getroffen gemeenten en intercommunales bekend. Ethisch hacker Inti De Ceukelaire vreest dat de lijst nog niet volledig is.",
-   "waaromBelangrijk": "Lokale besturen en hun dienstverleners beheren veel persoonsgegevens, maar zijn niet altijd goed beveiligd. Een lek van deze omvang kan leiden tot meer aandacht en budget voor cyberbeveiliging bij overheden.",
-   "impactVoorJou": "Je eigen gegevens kunnen erbij zijn, dus wees alert op phishing. Als ondernemer toont het hoe groot de nood is aan betaalbare beveiliging voor kleinere organisaties.",
+   "id": "s12-techcabal-ordxc5",
+   "titel": "Afrikaanse fintech 80eight verwerkt 18 miljoen dollar per maand",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "laag",
+   "watGebeurt": "80eight begon als makelaarskantoor en groeide uit tot een fintech voor grensoverschrijdende betalingen. Het bedrijf, opgericht door twee broers, verwerkt ongeveer 18 miljoen dollar aan transacties per maand.",
+   "waaromBelangrijk": "Grensoverschrijdende betalingen in Afrika zijn traag en duur, wat ruimte geeft aan nieuwe spelers.",
+   "impactVoorJou": "Het verhaal toont hoe een bestaand dienstenbedrijf kan uitgroeien tot een techbedrijf door een probleem van zijn klanten op te lossen. Dat pad kan ook in Europa werken.",
    "kansen": [
-    "Betaalbare cyberbeveiliging op maat van gemeenten en intercommunales",
-    "Diensten die burgers waarschuwen wanneer hun gegevens in een lek opduiken"
+    "Betaaldiensten voor diaspora en kmo's die handel drijven met Afrika."
    ],
-   "kanttekening": "De lijst is mogelijk nog niet volledig.",
+   "kanttekening": "",
    "itemIds": [
-    "vrt-6cvwdl"
+    "techcabal-ordxc5"
+   ]
+  },
+  {
+   "id": "s13-nyt-1s8zds7",
+   "titel": "Black Friday-uitgaven in de VS stijgen met 5,8 procent",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "De verkoop op Black Friday steeg dit jaar met 5,8 procent, zowel online als in winkels. Consumenten gaven veel uit aan technologie, ondanks krappe budgetten. 'Consumenten zijn wel degelijk aan het winkelen', zei de hoofdeconoom van Mastercard.",
+   "waaromBelangrijk": "De Amerikaanse consument is een motor van de wereldeconomie. Sterke uitgaven wijzen erop dat de vraag ondanks inflatie overeind blijft.",
+   "impactVoorJou": "Weinig directe impact. Het toont wel dat mensen met krappe budgetten toch geld uitgeven aan wat ze echt waardevol vinden.",
+   "kansen": [],
+   "kanttekening": "De cijfers komen van één bron; het bericht vermeldt niet of ze voor inflatie gecorrigeerd zijn.",
+   "itemIds": [
+    "nyt-1s8zds7"
    ]
   }
  ],
  "items": [
   {
-   "id": "vrt-ing5j6",
-   "sourceId": "vrt",
-   "titel": "Kredietbeoordelaar S&P zet licht op oranje voor Frankrijk",
-   "link": "https://vrtnws.be/p.lObJndBvk",
-   "snippet": "De Amerikaanse kredietbeoordelaar Standard & Poor’s (S&P) behoudt de kredietrating van Frankrijk op A+, maar geeft die een ‘negatief vooruitzicht' mee. Het licht wordt op oranje gezet omdat het begrotingstekort en de staatsschuld van onze zuiderburen oplopen. Minister van Financiën Roland Lescure ziet dit als een si…",
-   "datum": 1795818401000
+   "id": "nyt-1s8zds7",
+   "sourceId": "nyt",
+   "titel": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+   "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+   "snippet": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+   "datum": 1795905839000
+  },
+  {
+   "id": "guardian-15svg6i",
+   "sourceId": "guardian",
+   "titel": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "snippet": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-emi…",
+   "datum": 1795891042000
+  },
+  {
+   "id": "tijd-ond-1ijucnd",
+   "sourceId": "tijd-ond",
+   "titel": "Europa wil strengere CO₂-berekening voor stekkerhybrides uitstellen",
+   "link": "https://www.tijd.be/r/t/1/id/10707440",
+   "snippet": "De Europese Commissie wil de strengere CO₂-berekening voor bepaalde plug-inhybrides uitstellen tot 2030. Die zou normaal vanaf zondag (29 november) ingaan.",
+   "datum": 1795880793000
+  },
+  {
+   "id": "lecho-122yuog",
+   "sourceId": "lecho",
+   "titel": "Google affirme avoir suspendu le chantier de son data center",
+   "link": "https://www.lecho.be/r/t/1/id/10707438",
+   "snippet": "Google affirme avoir suspendu le chantier de construction de son troisème data center. Selon Greenpeace, le géant de la tech ne dispose pas d'un permis valable pour ce chantier. Un recours est pendant devant le Conseil d'Etat.",
+   "datum": 1795878866000
+  },
+  {
+   "id": "tijd-ond-1ijucmn",
+   "sourceId": "tijd-ond",
+   "titel": "Mogelijk al 120 gemeenten getroffen door cyberaanval op recyclageparken",
+   "link": "https://www.tijd.be/r/t/1/id/10707437",
+   "snippet": "Er zijn nog meer gemeenten getroffen door een hacking bij recyclageparken dan de 86 waarvan tot nu toe sprake was. 'We schatten nu dat het er meer dan 120 zullen zijn', zegt Geert Baudewijns, de CEO van het cybersecuritybedrijf Secutec, zaterdag.",
+   "datum": 1795878368000
+  },
+  {
+   "id": "euronews-ht6pyf",
+   "sourceId": "euronews",
+   "titel": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+   "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+   "snippet": "Rating agency S&P Global is keeping France's sovereign rating at A+ but downgrading its outlook from stable to negative. The economy minister calls this 'a very clear signal that we must have a budget'.",
+   "datum": 1795872155000
+  },
+  {
+   "id": "techcabal-ordxc5",
+   "sourceId": "techcabal",
+   "titel": "How two brothers turned a brokerage business into a cross-border payments fintech",
+   "link": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
+   "snippet": "80eight began as a brokerage firm and is now a cross border fintech that processes approximately $18 million in monthly transactions.",
+   "datum": 1795862544000
+  },
+  {
+   "id": "guardian-1mirnp1",
+   "sourceId": "guardian",
+   "titel": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+   "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "snippet": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to…",
+   "datum": 1795852834000
+  },
+  {
+   "id": "lecho-122ytzi",
+   "sourceId": "lecho",
+   "titel": "Les géants de l'investissement CVC et Apollo se disputent une part de Belfius",
+   "link": "https://www.lecho.be/r/t/1/id/10707391",
+   "snippet": "Les groupes financiers CVC et Apollo se font face dans la dernière ligne droite de la privatisation partielle de Belfius, a appris De Tijd. La décision doit être prise la semaine prochaine. À moins que le gouvernement fédéral ne décide finalement de stopper l'opération.",
+   "datum": 1795849989000
+  },
+  {
+   "id": "scmp-6pq8hf",
+   "sourceId": "scmp",
+   "titel": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+   "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+   "snippet": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggernauts could produc…",
+   "datum": 1795849210000
+  },
+  {
+   "id": "tijd-ond-1ijubsf",
+   "sourceId": "tijd-ond",
+   "titel": "Investeringsreuzen CVC en Apollo strijden om stukje Belfius",
+   "link": "https://www.tijd.be/r/t/1/id/10707338",
+   "snippet": "De financiële groepen CVC en Apollo staan tegenover elkaar in de laatste rechte lijn van de gedeeltelijke privatisering van Belfius. Dat vernam De Tijd. Volgende week wordt er witte rook verwacht. Of zal de federale regering beslissen om de operatie stop te zetten.",
+   "datum": 1795838461000
+  },
+  {
+   "id": "lecho-122xenh",
+   "sourceId": "lecho",
+   "titel": "Comment le private equity rachète les petits opticiens partout en Belgique",
+   "link": "https://www.lecho.be/r/t/1/id/10705860",
+   "snippet": "En quelques années, trois groupes d'investissement ont racheté plus d'une septantaine de magasins d'optique en Belgique. Vieillissement, presbytie, écrans… Les perspectives sont favorables dans le secteur et l'opportunité de cession se révèle \"exceptionnelle\" pour ces indépendants. Mais que se passera-t-il lorsque l…",
+   "datum": 1795838449000
   },
   {
    "id": "tijd-ond-1ijubse",
@@ -260,38 +345,6 @@
    "link": "https://www.tijd.be/r/t/1/id/10707337",
    "snippet": "Alle Europese importheffingen ten spijt, gaat de opmars van automerken uit China door. De Vlaamse havens, de grootste toegangspoort van Europa, staan vol met tienduizenden Chinese wagens. De auto-invoer levert de schatkist al tot 1 miljard euro per jaar op.",
    "datum": 1795808646000
-  },
-  {
-   "id": "tijd-ond-1ijua7e",
-   "sourceId": "tijd-ond",
-   "titel": "Bouwsector zoekt cash: ‘Wat heb je aan prachtconstructies neerzetten als ze niet opbrengen?’",
-   "link": "https://www.tijd.be/r/t/1/id/10707171",
-   "snippet": "Een rampwerf en een rechtszaak brachten het Wase bouwbedrijf Cordeel in moeilijkheden. Dat het stormt bij de nummer vier van het land, doet ook in de rest van de sector de onrust stijgen: de faillissementen pieken, de zoektocht naar cash wordt moeilijker en moeilijker. ‘Je kan niet eeuwig blijven hopen dat het beter…",
-   "datum": 1795805106000
-  },
-  {
-   "id": "vrt-6cvwdl",
-   "sourceId": "vrt",
-   "titel": "Hackers stalen gegevens van meer dan 1 miljoen Vlamingen via recyclageparken: overzicht van getroffen gemeenten",
-   "link": "https://vrtnws.be/p.w70LA9LDo",
-   "snippet": "Secutec en Socradar, de bedrijven die eerder deze week aan het licht brachten dat gegevens van meer dan 1 miljoen Vlamingen werden gestolen, hebben de lijst bekendgemaakt van getroffen gemeenten en intercommunales die getroffen zijn. Ethisch hacker Inti De Ceukelaire vreest dat de lijst nog niet volledig is.",
-   "datum": 1795800963000
-  },
-  {
-   "id": "tijd-ond-1ijubu2",
-   "sourceId": "tijd-ond",
-   "titel": "'Chips van Nvidia duiken op in Chinees datacenter gelinkt aan Alice Huang'",
-   "link": "https://www.tijd.be/r/t/1/id/10707351",
-   "snippet": "Een Chinees datacenter werkt met krachtige Blackwell-chips van het Amerikaanse techbedrijf Nvidia. Het datacenter is gelinkt aan Alice Huang, de vermeende Chinese spionne met wie Nvidia-topman Jensen Huang een affaire had. Dat meldt het persbureau Bloomberg.",
-   "datum": 1795796130000
-  },
-  {
-   "id": "bbc-1bnvx02",
-   "sourceId": "bbc",
-   "titel": "Will new energy fixes cost more in January?",
-   "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-   "datum": 1795795532000
   },
   {
    "id": "euronews-1vr7ykt",
@@ -308,181 +361,80 @@
    "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf",
    "snippet": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
    "datum": 1795789200000
-  },
-  {
-   "id": "lecho-122ytt6",
-   "sourceId": "lecho",
-   "titel": "Des puces Nvidia interdites d'exportation retrouvées dans un data center lié à Alice Huang",
-   "link": "https://www.lecho.be/r/t/1/id/10707324",
-   "snippet": "Des documents remis aux autorités chinoises attestent de la présence de puces Blackwell de Nvidia dans un centre de données à Shanghai lié à Alice Huang et à Megaspeed. Leur exportation vers la Chine est pourtant soumise à l'autorisation de Washington.",
-   "datum": 1795786373000
-  },
-  {
-   "id": "lecho-122ys7i",
-   "sourceId": "lecho",
-   "titel": "Qui est Bending Spoons, l'entreprise tech italienne croqueuse de plateformes numériques?",
-   "link": "https://www.lecho.be/r/t/1/id/10707157",
-   "snippet": "Avec le rachat de Mailchimp pour 3,68 milliards de dollars - sa plus importante acquisition à ce jour - le conglomérat italien Bending Spoons poursuit sa conquête effrénée des marques numériques et des produits logiciels reconnus.",
-   "datum": 1795785373000
-  },
-  {
-   "id": "euronews-2j5upi",
-   "sourceId": "euronews",
-   "titel": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
-   "link": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say",
-   "snippet": "If confirmed, the cuts could affect about 9% of the company's global workforce. SAP's shares in Frankfurt were down on Friday morning.",
-   "datum": 1795775872000
-  },
-  {
-   "id": "bbc-1u1zous",
-   "sourceId": "bbc",
-   "titel": "'We're scared to turn our heating on'",
-   "link": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
-   "snippet": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-   "datum": 1795769220000
-  },
-  {
-   "id": "techcabal-1wmqxje",
-   "sourceId": "techcabal",
-   "titel": "Nigeria, Togo seek investors for $50 million data park project",
-   "link": "https://techcabal.com/2026/11/27/nigeria-togo-seek-data-park-investors/",
-   "snippet": "Nigeria and Togo are seeking private investors for a $30 million to $50 million twin data park project, with one facility in each country.",
-   "datum": 1795766027000
-  },
-  {
-   "id": "scmp-1we9xk9",
-   "sourceId": "scmp",
-   "titel": "Bayer unveils big China investment, outpacing US peers hesitant on Washington curbs",
-   "link": "https://www.scmp.com/business/companies/article/3375999/bayer-unveils-big-china-investment-outpacing-us-peers-hesitant-washington-curbs",
-   "snippet": "German pharmaceutical giant Bayer on Thursday announced its largest single investment in China, while US biotechs face hurdles due to newly proposed restrictions by Washington. Bayer announced plans to invest up to 500 million euros (US$550 million) in its Beijing production site, making it the company’s largest sin…",
-   "datum": 1795759887000
-  },
-  {
-   "id": "lecho-122ys9a",
-   "sourceId": "lecho",
-   "titel": "Signatur Biosciences lève cinq millions de dollars pour évaluer l'intérêt d'une chimiothérapie",
-   "link": "https://www.lecho.be/r/t/1/id/10707175",
-   "snippet": "La start-up développe un test rapide évaluant l'utilité pour les patientes touchées par un cancer du sein de passer par la case chimiothérapie. Fondée par le Belge Célestin de Wergifosse, la biotech est une spin-off de l'Imperial College passée par Y Combinator.",
-   "datum": 1795759200000
-  },
-  {
-   "id": "euronews-6rcjgx",
-   "sourceId": "euronews",
-   "titel": "Argentina enters technical recession as weak consumption undermines Milei's economic gains",
-   "link": "https://www.euronews.com/2026/11/26/argentina-enters-technical-recession-as-weak-consumption-undermines-mileis-economic-gains",
-   "snippet": "Argentina's economy shrank 1.8% in the third quarter, its second straight contraction. Weak consumption, falling purchasing power and strain in key sectors are slowing growth and clouding Javier Milei's prospects.",
-   "datum": 1795713832000
-  },
-  {
-   "id": "dw-eoyxtf",
-   "sourceId": "dw",
-   "titel": "EU-Indonesia trade deal opens new markets, but challenges remain",
-   "link": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe's growing interest in its markets and critical minerals into sustainable gains at home?",
-   "datum": 1795700460000
   }
  ],
  "gezienIds": [
+  "nyt-1s8zds7",
+  "vrt-esuqdi",
+  "vrt-bjn7qs",
+  "guardian-8dodng",
+  "vrt-1ne7uzb",
+  "guardian-15svg6i",
+  "nyt-1m4ftju",
+  "vrt-12y852d",
+  "guardian-6b8oft",
+  "tijd-ond-1ijucnd",
+  "nyt-1ddmsrd",
+  "vrt-1bky7rv",
+  "lecho-122yuog",
+  "vrt-1esxr8a",
+  "vrt-anpq4p",
+  "vrt-fxdqrc",
+  "tijd-ond-1ijucmn",
+  "bbc-14jxlc6",
+  "vrt-rfg90d",
+  "vrt-lc599o",
+  "vrt-e71s4p",
+  "vrt-1f10mpd",
+  "guardian-bfrjjg",
+  "euronews-ht6pyf",
+  "guardian-t89wu4",
+  "bbc-u5frxw",
+  "lecho-122yt5f",
+  "bbc-cw8svt",
+  "guardian-14r3vfr",
+  "tijd-ond-1ijucks",
+  "guardian-1t9x8b3",
+  "techcabal-ordxc5",
+  "guardian-jivb6n",
+  "guardian-32mgbk",
+  "lecho-122yunb",
+  "guardian-1mirnp1",
+  "ecb-khkpwd",
+  "bbc-1v0ctw6",
+  "lecho-122ytzi",
+  "guardian-ofqf8k",
+  "guardian-1msfsek",
+  "scmp-6pq8hf",
+  "dw-2knvqa",
+  "lecho-122yt4b",
+  "lecho-122ys6k",
+  "tijd-ond-1ijubsf",
+  "lecho-122y74j",
+  "lecho-122xenh",
+  "lecho-122ytwu",
+  "tijd-ond-1iju9cg",
+  "tijd-ond-1ijua16",
+  "lecho-122ytyo",
+  "tijd-ond-1ijtp90",
+  "scmp-ri8qbu",
   "nyt-1h365va",
-  "vrt-ing5j6",
   "nyt-3tmfjw",
-  "guardian-kqlero",
   "cnbc-1li2jl7",
-  "lecho-122yulq",
-  "vrt-5cmgao",
   "tijd-ond-1ijubtd",
   "tijd-ond-1ijubse",
-  "vrt-9emdkf",
-  "vrt-12b6kr4",
   "nyt-1j88ihm",
-  "vrt-14qjjyi",
   "tijd-ond-1ijub3m",
-  "vrt-1a4stjq",
-  "tijd-ond-1ijua7e",
   "euronews-11aeace",
   "nyt-mlkp57",
-  "vrt-1dxmjxo",
-  "tijd-ond-1ijub3j",
-  "tijd-ond-1ijubvw",
-  "vrt-6cvwdl",
-  "vrt-1nqso7t",
-  "nyt-1m4ftju",
-  "vrt-693xc8",
-  "vrt-19tma0q",
-  "vrt-1rm0zpd",
-  "tijd-ond-1ijubu1",
-  "lecho-122ytuw",
-  "tijd-ond-1ijubu2",
-  "tijd-ond-1ijub2l",
   "bbc-1bnvx02",
-  "tijd-ond-1ijubu9",
-  "lecho-122y79x",
   "nyt-1puhfdu",
   "nyt-16fkxpa",
   "nyt-1vy7kzu",
   "euronews-1vr7ykt",
   "dw-1o7eb7i",
-  "guardian-16t7d3h",
   "ecb-1bi3a8",
-  "lecho-122ytsa",
   "euronews-1w515yo",
-  "lecho-122ytt6",
-  "scmp-84vsm8",
-  "lecho-122ys7i",
-  "mittr-13mlszd",
-  "techcabal-1evqdro",
-  "dw-2knvqa",
-  "sifted-1rw6u50",
-  "sifted-5b2ccr",
-  "mittr-1orkv1n",
-  "techcabal-1bnw6y4",
-  "euronews-2j5upi",
-  "nyt-uuhcdh",
-  "bbc-1xklkxe",
-  "nyt-1iug7t8",
-  "nyt-oz12qz",
-  "nyt-1ivpucm",
-  "scmp-2ocu59",
-  "guardian-kyhuea",
-  "mittr-18fkvxu",
-  "techcabal-a3w8ku",
-  "lecho-122ysx4",
-  "euronews-42ir27",
-  "scmp-1wcye0t",
-  "ecb-9psntu",
-  "bbc-1u1zous",
-  "scmp-19oi3cy",
-  "scmp-1fzyi2l",
-  "techcabal-1wmqxje",
-  "lecho-122ysz2",
-  "scmp-193iag3",
-  "scmp-19expog",
-  "scmp-18iaylc",
-  "euronews-26qhx4",
-  "bbc-qosfoh",
-  "scmp-1we9xk9",
-  "bbc-1fonvfq",
-  "techcabal-16najtj",
-  "lecho-122ys9a",
-  "sifted-1nx9huc",
-  "sifted-nltole",
-  "lecho-122ys7k",
-  "scmp-1qq6am",
-  "scmp-1kl4wyd",
-  "scmp-l8wmpd",
-  "bbc-1o1fihq",
-  "bbc-1qm1qzz",
-  "bbc-1lhmjnm",
-  "bbc-1dz2iq2",
-  "bbc-12ce384",
-  "cnbc-18kh9b3",
-  "euronews-6rcjgx",
-  "bbc-sttgw8",
-  "bbc-19s48fy",
-  "euronews-1e1ci6q",
-  "techcabal-13c66pr",
-  "dw-eoyxtf",
-  "techcabal-4g1ag0",
-  "mittr-1fpk00d"
+  "scmp-84vsm8"
  ]
 }
