@@ -1,21 +1,637 @@
 {
- "opgehaaldOp": 1795825030293,
+ "opgehaaldOp": 1795911057165,
  "items": [
+  {
+   "id": "nyt-1s8zds7",
+   "sourceId": "nyt",
+   "titel": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+   "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+   "snippet": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+   "datum": 1795905839000
+  },
+  {
+   "id": "vrt-esuqdi",
+   "sourceId": "vrt",
+   "titel": "Optreden Axelle Red in Luik stopgezet na val, niet duidelijk of concert in Brussel morgen kan doorgaan",
+   "link": "https://vrtnws.be/p.BlYJmMPq4",
+   "snippet": "Zangeres Axelle Red is vanavond tijdens een optreden in Luik gevallen. Dat bevestigt haar manager aan VRT NWS. Het optreden werd stopgezet, omdat de zangeres te veel pijn had. Het is niet duidelijk of het concert in de AB in Brussel morgen zal kunnen doorgaan.",
+   "datum": 1795899853000
+  },
+  {
+   "id": "vrt-bjn7qs",
+   "sourceId": "vrt",
+   "titel": "Na bekentenis van Amber Piddington: \"Partnergeweld is probleem dat je niet alleen oplost\"",
+   "link": "https://vrtnws.be/p.43pM7lJGv",
+   "snippet": "Hoewel er op partnergeweld een zwaar taboe rust, is het heel belangrijk dat daders én slachtoffers hulp zoeken. Dat zegt professor Liesbet Stevens naar aanleiding van de bekentenis van Amber Piddington. De muzikante gaf in een kranteninterview toe dat ze partnergeweld heeft gepleegd. \"Als mensen het gevoel hebben da…",
+   "datum": 1795898883000
+  },
+  {
+   "id": "guardian-8dodng",
+   "sourceId": "guardian",
+   "titel": "Department for Work and Pensions confirms cyber-attack on its systems",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+   "snippet": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday. Many still…",
+   "datum": 1795896047000
+  },
+  {
+   "id": "vrt-1ne7uzb",
+   "sourceId": "vrt",
+   "titel": "\"Een fragmentatiebom van verhalen in verhalen\": 'Corpus Britney' van Dominique De Groen wint De Bronzen Uil",
+   "link": "https://vrtnws.be/p.dLR4YK46m",
+   "snippet": "De Bronzen Uil, de prijs voor de beste debuutroman, gaat naar het veelbesproken 'Corpus Britney' van de Vlaamse Dominique De Groen. Een weerbarstig en uitdagend boek, zegt de jury. De lezersprijs is voor 'Tot alles in beweging komt' van de Nederlandse Ester Naomi Perquin, de roman die enkele dagen geleden ook de Boe…",
+   "datum": 1795893899000
+  },
+  {
+   "id": "guardian-15svg6i",
+   "sourceId": "guardian",
+   "titel": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "snippet": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-emi…",
+   "datum": 1795891042000
+  },
+  {
+   "id": "nyt-1m4ftju",
+   "sourceId": "nyt",
+   "titel": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
+   "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
+   "snippet": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+   "datum": 1795887616000
+  },
+  {
+   "id": "vrt-12y852d",
+   "sourceId": "vrt",
+   "titel": "Politie arresteert autodief na achtervolging over daken en door bos in Emelgem",
+   "link": "https://vrtnws.be/p.Yb5BplBVy",
+   "snippet": "In Emelgem, een deelgemeente van Izegem, heeft de politie een autodief kunnen arresteren na een achtervolging. De man probeerde eerst met zijn auto weg te vluchten. Toen hij merkte dat hij weinig kans van slagen had, ging hij lopend verder, via daken, tuinen en het Merelbos. Maar opnieuw was de politie hem te snel af.",
+   "datum": 1795882556000
+  },
+  {
+   "id": "guardian-6b8oft",
+   "sourceId": "guardian",
+   "titel": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+   "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+   "snippet": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of…",
+   "datum": 1795881643000
+  },
+  {
+   "id": "tijd-ond-1ijucnd",
+   "sourceId": "tijd-ond",
+   "titel": "Europa wil strengere CO₂-berekening voor stekkerhybrides uitstellen",
+   "link": "https://www.tijd.be/r/t/1/id/10707440",
+   "snippet": "De Europese Commissie wil de strengere CO₂-berekening voor bepaalde plug-inhybrides uitstellen tot 2030. Die zou normaal vanaf zondag (29 november) ingaan.",
+   "datum": 1795880793000
+  },
+  {
+   "id": "nyt-1ddmsrd",
+   "sourceId": "nyt",
+   "titel": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+   "snippet": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+   "datum": 1795880614000
+  },
+  {
+   "id": "vrt-1bky7rv",
+   "sourceId": "vrt",
+   "titel": "Ontsnapte wallaby al enkele dagen op wandel in Kalmthout en Essen: \"Jaag het dier niet weg\"",
+   "link": "https://vrtnws.be/p.VLNaN3775",
+   "snippet": "Politiezone Grens is al bijna een week op zoek naar een ontsnapte wallaby. Het dier loopt rond in de omgeving van Kalmthout en Essen. \"We hebben al verschillende pogingen ondernomen om de wallaby veilig thuis te brengen, maar telkens tevergeefs\", klinkt het bij de politie.",
+   "datum": 1795879697000
+  },
+  {
+   "id": "lecho-122yuog",
+   "sourceId": "lecho",
+   "titel": "Google affirme avoir suspendu le chantier de son data center",
+   "link": "https://www.lecho.be/r/t/1/id/10707438",
+   "snippet": "Google affirme avoir suspendu le chantier de construction de son troisème data center. Selon Greenpeace, le géant de la tech ne dispose pas d'un permis valable pour ce chantier. Un recours est pendant devant le Conseil d'Etat.",
+   "datum": 1795878866000
+  },
+  {
+   "id": "vrt-1esxr8a",
+   "sourceId": "vrt",
+   "titel": "Twee gewonden bij zwaar ongeval in Sint-Stevens-Woluwe: aansluiting op E40 tijdje afgesloten",
+   "link": "https://vrtnws.be/p.jGkOXeWdQ",
+   "snippet": "Bij een zwaar verkeersongeval op de aansluiting van de E40 vanuit Leuven met de Brusselse Ring in Sint-Stevens-Woluwe zijn 2 mensen gewond geraakt. 1 van hen zat gekneld in een voertuig en moest door de brandweer bevrijd worden. De aansluiting was een tijd volledig afgesloten.",
+   "datum": 1795878660000
+  },
+  {
+   "id": "vrt-anpq4p",
+   "sourceId": "vrt",
+   "titel": "Opnieuw onlusten in Albanië: duizenden mensen op straat tegen regering op nationale feestdag",
+   "link": "https://vrtnws.be/p.kQObOJZjY",
+   "snippet": "In Albanië zijn duizenden mensen op straat gekomen om te protesteren tegen de regering van Edi Rama. Deze nieuwe demonstratie valt samen met de nationale feestdag. Er zijn onlusten uitgebroken tussen betogers en de politie.",
+   "datum": 1795878623000
+  },
+  {
+   "id": "vrt-fxdqrc",
+   "sourceId": "vrt",
+   "titel": "137 jaar na scheepsramp krijgt anker van de Nominoë vaste stek in jachthaven van Blankenberge",
+   "link": "https://vrtnws.be/p.M9mQm56GO",
+   "snippet": "In de jachthaven van Blankenberge is het anker ingehuldigd van de Franse tweemaster Nominoë. Dag op dag 137 jaar geleden kwam die zwaar in de problemen tijdens een storm voor de kust van Blankenberge. Twaalf mensen van de zeereddingsdienst schoten de bemanning te hulp, maar 5 van hen kwamen daarbij om.",
+   "datum": 1795878519000
+  },
+  {
+   "id": "tijd-ond-1ijucmn",
+   "sourceId": "tijd-ond",
+   "titel": "Mogelijk al 120 gemeenten getroffen door cyberaanval op recyclageparken",
+   "link": "https://www.tijd.be/r/t/1/id/10707437",
+   "snippet": "Er zijn nog meer gemeenten getroffen door een hacking bij recyclageparken dan de 86 waarvan tot nu toe sprake was. 'We schatten nu dat het er meer dan 120 zullen zijn', zegt Geert Baudewijns, de CEO van het cybersecuritybedrijf Secutec, zaterdag.",
+   "datum": 1795878368000
+  },
+  {
+   "id": "bbc-14jxlc6",
+   "sourceId": "bbc",
+   "titel": "Being scammed is 'such a challenge to overcome'",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+   "snippet": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+   "datum": 1795878300000
+  },
+  {
+   "id": "vrt-rfg90d",
+   "sourceId": "vrt",
+   "titel": "Gentenaar Tim De Roeck (43) viert mijlpaal van 25.000 geproefde bieren: \"Zelfs Noord-Korea heb ik al afgevinkt\"",
+   "link": "https://vrtnws.be/p.y3141y7Da",
+   "snippet": "Na 17 jaar proeven, ruiken en noteren is Gentenaar Tim De Roeck (43) naar eigen zeggen de allereerste Belg die een bijzondere kaap rondt: zijn 25.000e bierrecensie. Ter ere van dat jubileum brouwden 3 brouwerijen uit het Gentse elk een uniek huldebier, die vandaag eenmalig samen van het vat te proeven zijn in café D…",
+   "datum": 1795877374000
+  },
+  {
+   "id": "vrt-lc599o",
+   "sourceId": "vrt",
+   "titel": "Jonge tieners zwaaien met vals wapen aan Leuvens station, 2 verdachten opgepakt: \"Haantjesgedrag\"",
+   "link": "https://vrtnws.be/p.Nv393ddj1",
+   "snippet": "De politie van Leuven is massaal uitgerukt naar het station van Leuven na een melding van tieners met een wapen. Dat meldt HLN en bevestigt de politie. Ter plaatse bleek het te gaan om een nepexemplaar. Twee van de jongeren zijn opgepakt.",
+   "datum": 1795876090000
+  },
+  {
+   "id": "vrt-e71s4p",
+   "sourceId": "vrt",
+   "titel": "In Afghanistan mogen vrouwen in ziekenhuizen niet langer eigen naam dragen, maar zijn ze allemaal 'Bibi'",
+   "link": "https://vrtnws.be/p.BlYJNQNZk",
+   "snippet": "In Afghanistan blijven er regels komen die de positie van vrouwen verder uithollen. In de noordelijke provincie Balkh verdwijnt de naam van vrouwen uit documenten in ziekenhuizen. Artsen moeten hun vrouwelijke patiënten aanspreken met 'Bibi', wat (oudere) vrouw of grootmoeder betekent.",
+   "datum": 1795875746000
+  },
+  {
+   "id": "vrt-1f10mpd",
+   "sourceId": "vrt",
+   "titel": "Vrouw (77) overleden na aanrijding door lichte vrachtwagen in centrum van Burcht",
+   "link": "https://vrtnws.be/p.APQbQkdxo",
+   "snippet": "Een voetgangster van 77 is vrijdagavond overleden na een aanrijding met een lichte vrachtwagen in het centrum van Burcht. De hulpdiensten konden de vrouw niet meer redden. Het ongeval gebeurde op de hoek van het Martinusplein en de Beiaardstraat, vlak bij cultureel ontmoetingscentrum 't Waaigat.",
+   "datum": 1795875586000
+  },
+  {
+   "id": "vrt-928m5d",
+   "sourceId": "vrt",
+   "titel": "Twee gewonden bij brand in assistentiewoning in Lommel",
+   "link": "https://vrtnws.be/p.XEV5XedKG",
+   "snippet": "In Lommel was er vanmiddag brand in een assistentiewoning aan het Michiel Jansplein. De bewoonster heeft daarbij brandwonden in haar gezicht opgelopen. Dat meldt Het Belang van Limburg en het bericht is bevestigd door de brandweer. Een buurvrouw werd onwel nadat ze rook had ingeademd.",
+   "datum": 1795875064000
+  },
+  {
+   "id": "guardian-bfrjjg",
+   "sourceId": "guardian",
+   "titel": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
+   "link": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
+   "snippet": "Many hopes riding on PM’s promised blueprint and vision statement for the UK – but how far-reaching will it be? With Andy Burnham’s 10-year-plan due in little more than two weeks, the scramble for influence over the UK’s future direction has reached a fever pitch among MPs, officials and advisers. “Everyone has an i…",
+   "datum": 1795874441000
+  },
+  {
+   "id": "vrt-11rci0b",
+   "sourceId": "vrt",
+   "titel": "Na 424 jaar krijgt ze eerherstel: Gottem geeft 'heks' Tanneke haar stem terug",
+   "link": "https://vrtnws.be/p.pAx0MdDjM",
+   "snippet": "In 1602 werd Tanneke Sconyncx, een gewone moeder van 4 kinderen, valselijk beschuldigd van hekserij en het zwijgen opgelegd, maar vanavond krijgt ze eerherstel in de kerk van Gottem. Met een bijzonder herdenkingsconcert brengt het dorp een eeuwenoud onrecht weer tot leven én slaat het de brug naar een pijnlijk actue…",
+   "datum": 1795874200000
+  },
+  {
+   "id": "vrt-1b12hi8",
+   "sourceId": "vrt",
+   "titel": "Ontwerpers uit As bouwen 17 meter hoge duiktoren op lichtfestival van Amsterdam",
+   "link": "https://vrtnws.be/p.oLql1BnKv",
+   "snippet": "De ontwerpers van Atelier Haute Cuisine uit As hebben een 17 meter hoge duiktoren gebouwd op het lichtfestival van Amsterdam. Ze haalden daarvoor inspiratie uit hun eigen leven. \"De toren staat symbool voor durven springen in het leven, om iets te kunnen bereiken\", vertelt Benny Conings.",
+   "datum": 1795873356000
+  },
+  {
+   "id": "vrt-s1ansd",
+   "sourceId": "vrt",
+   "titel": "Recordaantal deelnemers voor BK Kingen in Turnhout: \"Soms wat pintjes, maar vooral opperste concentratie\"",
+   "link": "https://vrtnws.be/p.y314R55kO",
+   "snippet": "Maar liefst 196 deelnemers doen vandaag mee aan het BK Kingen in Turnhout. Dat is volgens de organisatie een absoluut recordaantal. Het kaarttoernooi is het hoogtepunt van het project 'Start to Card', waarmee de stad jong en oud aan het kaarten wil krijgen. \"Het is hier vandaag opperste concentratie\", zegt organisat…",
+   "datum": 1795873280000
+  },
+  {
+   "id": "vrt-gn5gca",
+   "sourceId": "vrt",
+   "titel": "Meerdere onderzoeken naar mogelijke btw-fraude bij pakjesbedrijf UPS Belgium",
+   "link": "https://vrtnws.be/p.E1d5Xn3jB",
+   "snippet": "Er lopen 3 onderzoeken naar mogelijke btw-fraude bij koeriersbedrijf UPS Belgium. Dat schrijven de kranten van Mediahuis en het nieuws is bevestigd door het Europees parket.",
+   "datum": 1795872705000
+  },
+  {
+   "id": "vrt-1frl6na",
+   "sourceId": "vrt",
+   "titel": "Agnes Van Obberghen (95) uit Brussel verbreekt wereldrecord 200 meter schoolslag in Kortrijk",
+   "link": "https://vrtnws.be/p.KK85Xk1R7",
+   "snippet": "Tijdens het BK Masters in Kortrijk heeft de Brusselse Agnes Van Obberghen nog maar eens een wereldrecord verbroken, op haar 95ste. Ze zwom 200 meter schoolslag in iets meer dan 5 minuten en 24 seconden. Daarmee verbrak ze het vorige record in de categorie '95 tot 99 jaar' met bijna 1,5 minuut.",
+   "datum": 1795872400000
+  },
+  {
+   "id": "euronews-ht6pyf",
+   "sourceId": "euronews",
+   "titel": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+   "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+   "snippet": "Rating agency S&P Global is keeping France's sovereign rating at A+ but downgrading its outlook from stable to negative. The economy minister calls this 'a very clear signal that we must have a budget'.",
+   "datum": 1795872155000
+  },
+  {
+   "id": "guardian-t89wu4",
+   "sourceId": "guardian",
+   "titel": "Argentina fails to block oil drilling off Falkland Islands",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+   "snippet": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British over…",
+   "datum": 1795872130000
+  },
+  {
+   "id": "vrt-1n6f7ip",
+   "sourceId": "vrt",
+   "titel": "Geen belastingen en eigen rechtbank: Belgische miljardair dichter dan ooit bij ministaatje op Caraïben",
+   "link": "https://vrtnws.be/p.JN45B8X1G",
+   "snippet": "De Belgische cryptomiljardair Olivier Janssens (47) staat een grote stap dichter bij zijn eigen enclave in de Caraïben. Hij bereikte een akkoord met de regering van Saint Kitts en Nevis over zijn miljardenproject 'Destiny', een zone met eigen regels en rechtssysteem waar inwoners belastingvrij zouden kunnen wonen. H…",
+   "datum": 1795871825000
+  },
+  {
+   "id": "vrt-1r0rfr0",
+   "sourceId": "vrt",
+   "titel": "Kluisbergen krijgt bijna 500.000 euro voor slecht vernieuwd zwembad dat al 10 jaar dicht en afgebroken is",
+   "link": "https://vrtnws.be/p.LNWyBN6O7",
+   "snippet": "De gemeente Kluisbergen krijgt binnenkort bijna 500.000 euro van aannemers en architecten die het oude openluchtzwembad in het Kluisbos slecht hebben vernieuwd. Het Hof van Beroep in Gent heeft de zaak nu definitief beslecht. Het zwembad is al 10 jaar dicht en intussen volledig afgebroken.",
+   "datum": 1795871194000
+  },
+  {
+   "id": "vrt-11tbwsh",
+   "sourceId": "vrt",
+   "titel": "Niet 86, maar minstens 120 gemeenten getroffen door hacking recyclageparken: \"Lijst blijft groeien\"",
+   "link": "https://vrtnws.be/p.Yb5B6mxaM",
+   "snippet": "De lijst van getroffen gemeenten door de hacking van recyclageparken blijft groeien. Volgens de CEO van cybersecuritybedrijf Secutec zijn er zeker nog 30 extra gemeenten getroffen. Een officieel aantal moet dinsdag volgen. Burgemeester van Aarschot, Gwendolyn Rutten (Anders), is de gebrekkige informatie vanuit Vlaan…",
+   "datum": 1795871115000
+  },
+  {
+   "id": "bbc-u5frxw",
+   "sourceId": "bbc",
+   "titel": "Christmas market 'absolutely vital' for businesses",
+   "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+   "snippet": "The Truro market began on 21 November.",
+   "datum": 1795867749000
+  },
+  {
+   "id": "vrt-1r11ouy",
+   "sourceId": "vrt",
+   "titel": "Google reageert op stilgelegde werken aan datacenter in armste gemeente van Wallonië",
+   "link": "https://vrtnws.be/p.LNWyBZb6V",
+   "snippet": "Het Amerikaanse technologiebedrijf Google heeft de werkzaamheden aan het datacenter in Farciennes, in Henegouwen, stilgelegd \"in afwachting van nadere richtlijnen\". Dat laat het bedrijf in een nieuwe verklaring vandaag weten. Google beklemtoont dat de huidige werken wel degelijk vergund zijn.",
+   "datum": 1795867678000
+  },
+  {
+   "id": "lecho-122yt5f",
+   "sourceId": "lecho",
+   "titel": "Finance Avenue : \"Il faut déconstruire l'idée que devenir propriétaire est le signe de la réussite financière\"",
+   "link": "https://www.lecho.be/r/t/1/id/10707297",
+   "snippet": "L'important n'est pas de savoir si vous remboursez un crédit ou si vous payez un loyer. Il faut comparer quel patrimoine net vous parviendrez à constituer si vous achetez ou si vous rester locataire.",
+   "datum": 1795867646000
+  },
+  {
+   "id": "bbc-cw8svt",
+   "sourceId": "bbc",
+   "titel": "Poundland closure 'big loss' for former mining town",
+   "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+   "snippet": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
+   "datum": 1795867628000
+  },
+  {
+   "id": "guardian-14r3vfr",
+   "sourceId": "guardian",
+   "titel": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+   "snippet": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president’s policies have boosted their bottom lines For an elite circle of Donald Trump billionaire allies who lavished tens of millions of dollars on his campaign, vanity projects and crypto ventures, his second administration has bo…",
+   "datum": 1795867239000
+  },
+  {
+   "id": "vrt-f35dmi",
+   "sourceId": "vrt",
+   "titel": "Politie zoekt oplichtsters die in Dilsen-Stokkem geld afhaalden met gestolen bankkaart: een van hen deed zich voor als agente",
+   "link": "https://vrtnws.be/p.M9mQB9xNO",
+   "snippet": "De politiezone Maasland heeft een opsporingsbericht verspreid voor 2 vrouwen die verdacht worden van oplichting. Een van hen deed zich daarbij voor als agente. De 2 konden geld, juwelen en bankkaart van een slachtoffer bemachtigen en gingen geld afhalen in Dilsen-Stokkem.",
+   "datum": 1795865559000
+  },
+  {
+   "id": "vrt-1btupcl",
+   "sourceId": "vrt",
+   "titel": "Amber Piddington zette stap terug uit 'De slimste mens' en Kids With Buns na getuigenissen over partnergeweld",
+   "link": "https://vrtnws.be/p.mRJvxlKj7",
+   "snippet": "Muzikante en 'De slimste mens ter wereld'-kandidate Amber Piddington (25) heeft een stap teruggezet na getuigenissen over partnergeweld. Dat schrijft De Standaard en haar management bevestigt dat. De krant ging zowel met Piddington zelf als met ex-partners in gesprek. Minstens 2 van hen getuigen over fysiek geweld.",
+   "datum": 1795865418000
+  },
+  {
+   "id": "vrt-1ys52lb",
+   "sourceId": "vrt",
+   "titel": "Kortfilmfestival Leuven opent 32e editie met meer dan 200 films en focus op Noorwegen",
+   "link": "https://vrtnws.be/p.ew48mmVpq",
+   "snippet": "Het Kortfilmfestival Leuven is van start gegaan met zijn 32e editie. Tot en met volgende week staan er meer dan 200 kortfilms op het programma, verdeeld over een zestigtal programmablokken. Dat zegt programmator en coördinator Vincent Langouche.",
+   "datum": 1795865314000
+  },
+  {
+   "id": "tijd-ond-1ijucks",
+   "sourceId": "tijd-ond",
+   "titel": "Het duel tussen Aedifica en WDP: 'Zelfs bij een normale rente kan in vastgoed geld worden verdiend '",
+   "link": "https://www.tijd.be/r/t/1/id/10707416",
+   "snippet": "Joost Uwents (WDP) en Stefaan Gielens (Aedifica) gingen met elkaar in de clinch op Finance Avenue. Beiden onderstreepten dat ze goede dividendbetalers zijn.",
+   "datum": 1795864382000
+  },
+  {
+   "id": "vrt-1e43wyo",
+   "sourceId": "vrt",
+   "titel": "Sint-Truiden kleurt geel voor Limburgse derby",
+   "link": "https://vrtnws.be/p.11p0yXLjq",
+   "snippet": "Sint-Truiden is helemaal klaar om de gaststad te zijn van de Limburgse derby. Morgen nemen STVV en KRC Genk het in de competitie tegen elkaar op. Door verschillende acties van de club en enthousiaste supporters kleurt Sint-Truiden nu al geel.",
+   "datum": 1795863747000
+  },
+  {
+   "id": "guardian-1t9x8b3",
+   "sourceId": "guardian",
+   "titel": "Under the influence: how creator marketing upended advertising",
+   "link": "https://www.theguardian.com/media/2026/nov/28/influencer-marketing-advertising-brands-millions-followers-social-media",
+   "snippet": "Brands are piggybacking off the potential sales that targeting millions of ardent followers can bring – but there are risks From the Avon ladies to the former Sex Pistols lead singer John Lydon selling butter , personal endorsement of products is a well-trodden form of marketing with significant gains – and pitfalls…",
+   "datum": 1795863637000
+  },
+  {
+   "id": "techcabal-ordxc5",
+   "sourceId": "techcabal",
+   "titel": "How two brothers turned a brokerage business into a cross-border payments fintech",
+   "link": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
+   "snippet": "80eight began as a brokerage firm and is now a cross border fintech that processes approximately $18 million in monthly transactions.",
+   "datum": 1795862544000
+  },
+  {
+   "id": "vrt-13zpqfz",
+   "sourceId": "vrt",
+   "titel": "Weer klimmen aan Citadel van Diest: boulderzaal opent op plek waar para's klimoefeningen hielden",
+   "link": "https://vrtnws.be/p.Ovk5GB60e",
+   "snippet": "In de Citadel van Diest opent een nieuwe boulderzaal, op de plek waar paracommando's vroeger klimoefeningen hielden. Bij een boulderzaal klim je zonder beveiliging op lagere muren, met dikke valmatten. De sport is al een tijd in opmars en klimmers hebben er nu een toepasselijke locatie bij. \"Een deel van de routes i…",
+   "datum": 1795861954000
+  },
+  {
+   "id": "vrt-6ll5po",
+   "sourceId": "vrt",
+   "titel": "Historisch econoom over onze inflatie: \"Zullen moeten kiezen tussen 2 kwalen: meer werkloosheid of minder koopkracht\"",
+   "link": "https://vrtnws.be/p.w70LLeAeE",
+   "snippet": "\"We beleven vandaag uitzonderlijke tijden\", zegt historisch econoom en KU Leuven-professor emeritus Erik Buyst. De inflatie in november is dan wel licht gedaald tot 5,09 procent, maar blijft hoog. De vorige inflatiegolven van een vergelijkbare omvang dateren immers al van 40 à 50 jaar geleden. Hoe zijn we die toen t…",
+   "datum": 1795861280000
+  },
+  {
+   "id": "vrt-1brcwxj",
+   "sourceId": "vrt",
+   "titel": "Dokters van AZ Vesalius in Tongeren verkiezen fusie met ZOL",
+   "link": "https://vrtnws.be/p.oLqlVJeEo",
+   "snippet": "De dokters van AZ Vesalius in Tongeren verkiezen een fusie met het ziekenhuis Oost-Limburg boven een fusie met het Jessa Ziekenhuis in Hasselt. Dat heeft burgemeester Bruno Steegen (Team Burgemeester) dinsdag bekendgemaakt tijdens de gemeenteraad van Bilzen-Hoeselt. Dat meldt Het Belang van Limburg en het nieuws is…",
+   "datum": 1795861193000
+  },
+  {
+   "id": "vrt-wje47o",
+   "sourceId": "vrt",
+   "titel": "Kaprijke waarschuwt hondenbaasjes na meldingen van vergiftiging in Lembeekse bossen",
+   "link": "https://vrtnws.be/p.6KpexNl6P",
+   "snippet": "De gemeente Kaprijke vraagt hondenbaasjes om extra waakzaam te zijn in de omgeving van de Lembeekse bossen. Het gemeentebestuur kreeg 3 meldingen van mogelijke vergiftiging van honden. Kaprijke geeft hondenbaasjes ook enkele tips.",
+   "datum": 1795860777000
+  },
+  {
+   "id": "guardian-jivb6n",
+   "sourceId": "guardian",
+   "titel": "The hill I will die on: Cheques are still the best way to pay for things | Claire Jackson",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/28/the-hill-i-will-die-on-cheques-best-debit-card-chequebook",
+   "snippet": "A debit card might be quicker and easier, but there are thrills big and small to be had from whipping out your chequebook It often takes other people to identify your quirks. Mine is writing cheques, a fact I was made aware of recently by a younger colleague, who watched with bemusement as I filled one out. He’d nev…",
+   "datum": 1795860036000
+  },
+  {
+   "id": "guardian-32mgbk",
+   "sourceId": "guardian",
+   "titel": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
+   "snippet": "Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified her A woman with terminal cancer has been left “traumatised and violated” after being falsely accused of shoplifting and banned from Sainsbury’s by staff using facial recognition technology. Monia…",
+   "datum": 1795860036000
+  },
+  {
+   "id": "lecho-122yunb",
+   "sourceId": "lecho",
+   "titel": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les blocages levés",
+   "link": "https://www.lecho.be/r/t/1/id/10707420",
+   "snippet": "La direction d'UPS et les syndicats ont trouvé un accord permettant de lever les blocages qui entravaient les activités de l'entreprise postale depuis 8 jours. Peu d'emplois sur les 525 menacés sont sauvés.",
+   "datum": 1795858533000
+  },
+  {
+   "id": "guardian-1mirnp1",
+   "sourceId": "guardian",
+   "titel": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+   "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "snippet": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to…",
+   "datum": 1795852834000
+  },
+  {
+   "id": "ecb-khkpwd",
+   "sourceId": "ecb",
+   "titel": "Boris Vujčić: Interview with Kurier",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+   "snippet": "",
+   "datum": 1795852800000
+  },
+  {
+   "id": "bbc-1v0ctw6",
+   "sourceId": "bbc",
+   "titel": "Butcher blames costs for closure after 127 years",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
+   "datum": 1795850327000
+  },
+  {
+   "id": "lecho-122ytzi",
+   "sourceId": "lecho",
+   "titel": "Les géants de l'investissement CVC et Apollo se disputent une part de Belfius",
+   "link": "https://www.lecho.be/r/t/1/id/10707391",
+   "snippet": "Les groupes financiers CVC et Apollo se font face dans la dernière ligne droite de la privatisation partielle de Belfius, a appris De Tijd. La décision doit être prise la semaine prochaine. À moins que le gouvernement fédéral ne décide finalement de stopper l'opération.",
+   "datum": 1795849989000
+  },
+  {
+   "id": "guardian-ofqf8k",
+   "sourceId": "guardian",
+   "titel": "Village plea for replacement Royal Mail postbox hits the rocks (literally)",
+   "link": "https://www.theguardian.com/business/2026/nov/28/mystery-of-the-missing-mailbox-oyal-mail-postbox-falls-on-stony-ground",
+   "snippet": "Residents woke up to find their vital box missing, but despite 11 months of lobbying the company now says it cannot replace it Residents of a remote Devon village now have to drive more than a mile to send letters after their attempts to get a new postbox literally hit the rocks. Villagers in North Huish have descri…",
+   "datum": 1795849235000
+  },
+  {
+   "id": "guardian-1msfsek",
+   "sourceId": "guardian",
+   "titel": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+   "snippet": "Tech billionaires are taking us for a ride. But new ‘poison pill’ software could help shield human-made creative output from hijacking Grand Theft Auto VI came out on the same day that Anthropic made its stock market debut. I keep thinking about that coincidence. As more than one tech writer has pointed out, the new…",
+   "datum": 1795849234000
+  },
+  {
+   "id": "guardian-zwyvhw",
+   "sourceId": "guardian",
+   "titel": "‘The key is pricing realistically’: how to sell your home in a falling market",
+   "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
+   "snippet": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the deal Selling your home is always a big task, but when the headlines are telling you prices are falling, it can feel even more daunting. Average house prices in the UK fell by 1.2% over the year to 31…",
+   "datum": 1795849232000
+  },
+  {
+   "id": "scmp-6pq8hf",
+   "sourceId": "scmp",
+   "titel": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+   "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+   "snippet": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggernauts could produc…",
+   "datum": 1795849210000
+  },
+  {
+   "id": "dw-2knvqa",
+   "sourceId": "dw",
+   "titel": "Indian workers fill Germany's labor gaps but face hurdles and risks",
+   "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-bus-2091-rdf",
+   "snippet": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
+   "datum": 1795846320000
+  },
+  {
+   "id": "guardian-69du6c",
+   "sourceId": "guardian",
+   "titel": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
+   "link": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
+   "snippet": "The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica They are a key ingredient in many Christmas dinners, but brussels sprouts appearing on diners’ plates this festive season are likely to be smaller than usual, after the hot, dry summer took its toll on t…",
+   "datum": 1795845634000
+  },
+  {
+   "id": "guardian-1ku6lwc",
+   "sourceId": "guardian",
+   "titel": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+   "snippet": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is,…",
+   "datum": 1795842030000
+  },
+  {
+   "id": "guardian-1q16ddb",
+   "sourceId": "guardian",
+   "titel": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+   "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+   "snippet": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals.…",
+   "datum": 1795842030000
+  },
+  {
+   "id": "lecho-122yt4b",
+   "sourceId": "lecho",
+   "titel": "Les fondateurs de Gellies veulent conquérir l'Europe avec leurs bonbons pour chats malades",
+   "link": "https://www.lecho.be/r/t/1/id/10707280",
+   "snippet": "Primés par l'émission \"Les Nouveaux Entrepreneurs\" de la RTBF, les fondateurs de Gellies veulent faire de leur produit la référence européenne des friandises pour chats convalescents. Ces trois étudiants entrepreneurs ont renoncé à des propositions de jobs alléchantes pour transformer leur mémoire de fin d'études en…",
+   "datum": 1795838474000
+  },
+  {
+   "id": "lecho-122ys6k",
+   "sourceId": "lecho",
+   "titel": "La quasi-totalité des annonces locatives à Bruxelles sont illégales",
+   "link": "https://www.lecho.be/r/t/1/id/10707146",
+   "snippet": "Selon le code bruxellois du logement, les annonces immobilières publiques doivent mentionner le loyer de référence du bien. Ce qui est le cas de moins de 1% des annonces.",
+   "datum": 1795838465000
+  },
+  {
+   "id": "tijd-ond-1ijubsf",
+   "sourceId": "tijd-ond",
+   "titel": "Investeringsreuzen CVC en Apollo strijden om stukje Belfius",
+   "link": "https://www.tijd.be/r/t/1/id/10707338",
+   "snippet": "De financiële groepen CVC en Apollo staan tegenover elkaar in de laatste rechte lijn van de gedeeltelijke privatisering van Belfius. Dat vernam De Tijd. Volgende week wordt er witte rook verwacht. Of zal de federale regering beslissen om de operatie stop te zetten.",
+   "datum": 1795838461000
+  },
+  {
+   "id": "lecho-122y74j",
+   "sourceId": "lecho",
+   "titel": "Des chèques sport aux cyberattaques, la deuxième vie d’entrepreneur de Rodolphe Lechat, le fondateur d’Hexeko",
+   "link": "https://www.lecho.be/r/t/1/id/10706928",
+   "snippet": "Après avoir vendu sa start-up Hexeko et l’avoir fait grandir au sein d'un groupe mondial, Rodolphe Lechat remet le couvert avec Inqase, une assurance cyber pour les PME. Récit d’une trajectoire entrepreneuriale qui mêle grandeurs, erreurs de jeunesse et plaisir de recommencer.",
+   "datum": 1795838457000
+  },
+  {
+   "id": "lecho-122xenh",
+   "sourceId": "lecho",
+   "titel": "Comment le private equity rachète les petits opticiens partout en Belgique",
+   "link": "https://www.lecho.be/r/t/1/id/10705860",
+   "snippet": "En quelques années, trois groupes d'investissement ont racheté plus d'une septantaine de magasins d'optique en Belgique. Vieillissement, presbytie, écrans… Les perspectives sont favorables dans le secteur et l'opportunité de cession se révèle \"exceptionnelle\" pour ces indépendants. Mais que se passera-t-il lorsque l…",
+   "datum": 1795838449000
+  },
+  {
+   "id": "lecho-122ytwu",
+   "sourceId": "lecho",
+   "titel": "Markus Kamieth (BASF): \"Nos 70.000 produits chimiques peuvent être neutres en carbone. Mais personne n'en veut\"",
+   "link": "https://www.lecho.be/r/t/1/id/10707364",
+   "snippet": "Le CEO de BASF, Markus Kamieth, veut accélérer la transformation du géant allemand de la chimie, pris en étau entre des concurrents chinois à bas prix et un marché en recul. À ses yeux, la politique climatique européenne complique encore la donne.",
+   "datum": 1795838441000
+  },
+  {
+   "id": "tijd-ond-1iju9cg",
+   "sourceId": "tijd-ond",
+   "titel": "Charleroi trekt massaal bedrijven aan, maar de welvaart woont nog elders",
+   "link": "https://www.tijd.be/r/t/1/id/10707069",
+   "snippet": "In het zog van de nieuwe fabriek van Aerospacelab schieten de industriële projecten in Charleroi uit de grond. De Tijd trok naar het Zwarte Land, waar eindelijk licht aan de horizon gloort. Toch slaagt de stad er maar moeilijk in om de vruchten van die economische dynamiek te plukken. 'We willen van Charleroi een st…",
+   "datum": 1795838440000
+  },
+  {
+   "id": "tijd-ond-1ijua16",
+   "sourceId": "tijd-ond",
+   "titel": "Bij Rombouts in Aartselaar: ‘Koffie heeft zoveel meer aroma dan wijn’",
+   "link": "https://www.tijd.be/r/t/1/id/10707108",
+   "snippet": "In Aartselaar brandt de familie Rombouts haar koffiebonen al 130 jaar op dezelfde, trage manier. Maar in het aanbod wil CEO Xavier Rombouts, een telg van de vierde generatie, wel variëren. 'We ontwikkelden net een koffie met speculooscrumble en siroop.'",
+   "datum": 1795838437000
+  },
+  {
+   "id": "lecho-122ytyo",
+   "sourceId": "lecho",
+   "titel": "Avec Maison 1895, la famille Stassen lance son changement de génération et d'ambitions",
+   "link": "https://www.lecho.be/r/t/1/id/10707384",
+   "snippet": "Changement stratégique et familial chez les Stassen, leader du vin sans alcool en Belgique. Anne Stassen prend les commandes de Maison 1895 et vise un nouveau cycle de croissance à l’international.",
+   "datum": 1795838433000
+  },
+  {
+   "id": "tijd-ond-1ijtp90",
+   "sourceId": "tijd-ond",
+   "titel": "Jean-Marie Lecoque na de allesverwoestende explosie bij Lecoque Eggs: ‘Ik vertrouw meer dan vroeger op de expertise van anderen’",
+   "link": "https://www.tijd.be/r/t/1/id/10706992",
+   "snippet": "Twee jaar geleden zag Jean-Marie Lecoque hoe een brand zijn levenswerk in enkele uren vernietigde. Vandaag produceert hij met Lecoque Eggs in een gloednieuwe fabriek die de helft groter is. 'Mijn dochters zeiden: 'Als je dan toch bouwt, bouw dan op de groei.''",
+   "datum": 1795838400000
+  },
+  {
+   "id": "scmp-ri8qbu",
+   "sourceId": "scmp",
+   "titel": "As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming",
+   "link": "https://www.scmp.com/business/companies/article/3376061/convenience-stores-face-pressure-7-eleven-set-open-largest-china-outlet-kunming",
+   "snippet": "Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibition Centre will…",
+   "datum": 1795827608000
+  },
   {
    "id": "nyt-1h365va",
    "sourceId": "nyt",
    "titel": "NBC Pulls an Ad That Some Described as Antisemitic",
    "link": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
    "snippet": "The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.",
-   "datum": 1795822194000
+   "datum": 1795826802000
   },
   {
-   "id": "vrt-ing5j6",
-   "sourceId": "vrt",
-   "titel": "Kredietbeoordelaar S&P zet licht op oranje voor Frankrijk",
-   "link": "https://vrtnws.be/p.lObJndBvk",
-   "snippet": "De Amerikaanse kredietbeoordelaar Standard & Poor’s (S&P) behoudt de kredietrating van Frankrijk op A+, maar geeft die een ‘negatief vooruitzicht' mee. Het licht wordt op oranje gezet omdat het begrotingstekort en de staatsschuld van onze zuiderburen oplopen. Minister van Financiën Roland Lescure ziet dit als een si…",
-   "datum": 1795818401000
+   "id": "guardian-vgii6s",
+   "sourceId": "guardian",
+   "titel": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+   "snippet": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices. The suit, filed in northern California feder…",
+   "datum": 1795822130000
+  },
+  {
+   "id": "guardian-faaaa1",
+   "sourceId": "guardian",
+   "titel": "Charity set up by Captain Tom Moore’s family applies to be struck off",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/27/charity-set-up-by-captain-tom-moores-family-applies-to-be-struck-off",
+   "snippet": "Watchdog had found ‘repeated’ misconduct by veteran’s daughter and her husband in running the foundation A charity set up by the family of the pandemic fundraiser Captain Sir Tom Moore has applied to be struck off. The charity is now known as the 1189808 Foundation, having dropped Moore’s name at the request of his…",
+   "datum": 1795820524000
   },
   {
    "id": "nyt-3tmfjw",
@@ -42,22 +658,6 @@
    "datum": 1795816857000
   },
   {
-   "id": "lecho-122yulq",
-   "sourceId": "lecho",
-   "titel": "OpenAI accuse Apple de faire pression sur ses fournisseurs et d'imposer des clauses d'emploi déloyales",
-   "link": "https://www.lecho.be/r/t/1/id/10707409",
-   "snippet": "OpenAI accuse Apple de faire pression sur ses fournisseurs et de compliquer le recrutement de ses ingénieurs, sur fond de bras de fer judiciaire autour de secrets industriels.",
-   "datum": 1795814807000
-  },
-  {
-   "id": "vrt-5cmgao",
-   "sourceId": "vrt",
-   "titel": "Zware woningbrand in Sint-Genesius-Rode: vuur onder controle, strooidienst moet uitrukken door bevroren bluswater",
-   "link": "https://vrtnws.be/p.5wadAnOAJ",
-   "snippet": "In Sint-Genesius-Rode heeft vanavond een zware woningbrand gewoed. Die is intussen onder controle, maar de brandweer is nog aan het nablussen. Een bewoner werd uit voorzorg naar het ziekenhuis gebracht nadat die rook had ingeademd. Door de vrieskou is het bluswater op straat bevroren en moet de strooidienst uitrukken.",
-   "datum": 1795810695000
-  },
-  {
    "id": "tijd-ond-1ijubtd",
    "sourceId": "tijd-ond",
    "titel": "Exit CEO en lege voorzittersstoel: Vlaamse machtsgreep bij luchthaven is worsteling",
@@ -74,22 +674,6 @@
    "datum": 1795808646000
   },
   {
-   "id": "vrt-9emdkf",
-   "sourceId": "vrt",
-   "titel": "Gemeente Beveren-Kruibeke-Zwijndrecht krijgt nieuwe naam: inwoners kiezen voor Terwaas",
-   "link": "https://vrtnws.be/p.8epLnLO8o",
-   "snippet": "De gemeente Beveren-Kruibeke-Zwijndrecht krijgt een nieuwe naam: Terwaas. Dat is vanavond bekendgemaakt tijdens een liveshow op de regionale zender TV Oost. \"Het is prachtig als familienaam voor de 13 verschillende deelgemeenten, die allemaal onderdeel zijn van het Waasland\", reageert burgemeester Marc Van de Vijver…",
-   "datum": 1795808409000
-  },
-  {
-   "id": "vrt-12b6kr4",
-   "sourceId": "vrt",
-   "titel": "VN-rapporteur voor de Palestijnen Francesca Albanese mag Costa Rica niet binnen wegens \"banden met terrorisme\"",
-   "link": "https://vrtnws.be/p.Yb5BPWBVy",
-   "snippet": "Francesca Albanese, de speciale rapporteur van de Verenigde Naties voor de Palestijnse gebieden, mag Costa Rica niet binnen. Ze is de toegang tot het land ontzegd vanwege \"banden met terrorisme\", meldt de immigratiedienst van Costa Rica.",
-   "datum": 1795807720000
-  },
-  {
    "id": "nyt-1j88ihm",
    "sourceId": "nyt",
    "titel": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments",
@@ -98,36 +682,12 @@
    "datum": 1795807716000
   },
   {
-   "id": "vrt-14qjjyi",
-   "sourceId": "vrt",
-   "titel": "\"Een stap achteruit in beschaving\": Demir wil strenger optreden tegen minder tolerantie voor holebi's in onderwijs",
-   "link": "https://vrtnws.be/p.Ovk5mB1eZ",
-   "snippet": "\"Er is een brede coalitie van haatdragers tegen holebirechten. Dat betekent dat er werk aan de winkel is in de opvoeding en het onderwijs.\" Dat zegt Vlaams minister van Onderwijs Zuhal Demir (N-VA) in een reactie op dalende tolerantie van leerlingen tegenover LGBTQ+-personen. Demir legt ook verantwoordelijkheid bij…",
-   "datum": 1795807299000
-  },
-  {
    "id": "tijd-ond-1ijub3m",
    "sourceId": "tijd-ond",
    "titel": "Rauwe macht regeert, bewijst Huang-saga: ‘Bananenrepubliek? Dat is een belediging voor landen die bananen exporteren’",
    "link": "https://www.tijd.be/r/t/1/id/10707296",
    "snippet": "De spectaculaire en snelle rehabilitatie van Jensen Huang bij Nvidia laat zien dat de absolute elite een grote mate van straffeloosheid geniet. ‘Staatskapitalisme? Dat is nog een veel te beleefde term.’",
    "datum": 1795806607000
-  },
-  {
-   "id": "vrt-1a4stjq",
-   "sourceId": "vrt",
-   "titel": "Van 'homo' als scheldwoord tot 'vrouwenwerk': leerkrachten zien traditionele opvattingen toenemen in de klas",
-   "link": "https://vrtnws.be/p.XEVoAJ1B0",
-   "snippet": "\"Vrouwen horen in de keuken\" en \"ik zeg niet meer tegen mijn leerlingen dat ik homo ben\". Leerkrachten merken dat heel wat leerlingen minder tolerant staan tegenover holebi's en vaker traditionele opvattingen hebben over mannen en vrouwen. Dat blijkt uit een rondvraag van VRT NWS. Experts wijzen onder meer naar soci…",
-   "datum": 1795805349000
-  },
-  {
-   "id": "tijd-ond-1ijua7e",
-   "sourceId": "tijd-ond",
-   "titel": "Bouwsector zoekt cash: ‘Wat heb je aan prachtconstructies neerzetten als ze niet opbrengen?’",
-   "link": "https://www.tijd.be/r/t/1/id/10707171",
-   "snippet": "Een rampwerf en een rechtszaak brachten het Wase bouwbedrijf Cordeel in moeilijkheden. Dat het stormt bij de nummer vier van het land, doet ook in de rest van de sector de onrust stijgen: de faillissementen pieken, de zoektocht naar cash wordt moeilijker en moeilijker. ‘Je kan niet eeuwig blijven hopen dat het beter…",
-   "datum": 1795805106000
   },
   {
    "id": "euronews-11aeace",
@@ -146,180 +706,12 @@
    "datum": 1795803234000
   },
   {
-   "id": "vrt-1dxmjxo",
-   "sourceId": "vrt",
-   "titel": "Zelensky vergelijkt Poetin met Hitler: waarom gaat vergelijking (niet) op?",
-   "link": "https://vrtnws.be/p.0YplVvexx",
-   "snippet": "De vergelijking die de Oekraïense president Zelensky maakt tussen Poetin en Hitler is niet correct, maar wel legitiem. Dat vindt politiek filosoof Stefan Rummens (KUL). Volgens hem zijn er gelijkenissen tussen Hitler en Poetin. \"Er zijn argumenten om het regime van Poetin een hedendaags fascisme te noemen.\"",
-   "datum": 1795802132000
-  },
-  {
-   "id": "tijd-ond-1ijub3j",
-   "sourceId": "tijd-ond",
-   "titel": "BASF-baas Markus Kamieth: ‘Europese chemie zal kleiner maar hopelijk gezonder zijn’",
-   "link": "https://www.tijd.be/r/t/1/id/10707293",
-   "snippet": "BASF-CEO Markus Kamieth wil vaart maken met de transformatie van de Duitse chemiereus, die vecht tegen goedkope Chinese concurrenten en een krimpende markt. Maar het klimaatbeleid in de EU staat in de weg, vindt hij. 'Het dreigt economisch interessant te worden om een perfect competitieve fabriek in Europa te sluiten.'",
-   "datum": 1795802022000
-  },
-  {
-   "id": "tijd-ond-1ijubvw",
-   "sourceId": "tijd-ond",
-   "titel": "Petroleumfederatie Energia: 'Eigen raffinaderijen helpen België door de energiecrisis'",
-   "link": "https://www.tijd.be/r/t/1/id/10707371",
-   "snippet": "De twee grote raffinaderijen in de Antwerpse haven leveren tijdens de huidige energiecrisis een grote bijdrage aan de energiebevoorrading in ons land. Maar die troefkaart behouden vergt zware investeringen. Er is 20 miljard euro nodig om ze tegen 2050 CO2-arm te maken.",
-   "datum": 1795802000000
-  },
-  {
-   "id": "vrt-6cvwdl",
-   "sourceId": "vrt",
-   "titel": "Hackers stalen gegevens van meer dan 1 miljoen Vlamingen via recyclageparken: overzicht van getroffen gemeenten",
-   "link": "https://vrtnws.be/p.w70LA9LDo",
-   "snippet": "Secutec en Socradar, de bedrijven die eerder deze week aan het licht brachten dat gegevens van meer dan 1 miljoen Vlamingen werden gestolen, hebben de lijst bekendgemaakt van getroffen gemeenten en intercommunales die getroffen zijn. Ethisch hacker Inti De Ceukelaire vreest dat de lijst nog niet volledig is.",
-   "datum": 1795800963000
-  },
-  {
-   "id": "vrt-1nqso7t",
-   "sourceId": "vrt",
-   "titel": "Poolse grenswacht zet twee verdwaalde honden over de Russische grens",
-   "link": "https://vrtnws.be/p.dLR4kDQ1L",
-   "snippet": "Poolse grenswachters hebben 2 verdwaalde honden uitgezet naar Rusland. De dieren waren per ongeluk over de grens met Kaliningrad gelopen, de Russische exclave tussen Polen en Litouwen.",
-   "datum": 1795799182000
-  },
-  {
-   "id": "nyt-1m4ftju",
-   "sourceId": "nyt",
-   "titel": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-   "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
-   "snippet": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
-   "datum": 1795798968000
-  },
-  {
-   "id": "vrt-693xc8",
-   "sourceId": "vrt",
-   "titel": "Nieuwe fiets- en wandelbrug over Hasseltse kanaalkom feestelijk geopend als 'Lijmbrug'",
-   "link": "https://vrtnws.be/p.5wadoo6yd",
-   "snippet": "In Hasselt is vrijdagavond de nieuwe fiets- en wandelbrug over de kanaalkom officieel geopend. 10 jaar na de afbraak van de vorige brug verbindt de nieuwe constructie opnieuw de oostelijke en westelijke oever van de Blauwe Boulevard. Tegelijk werd ook de officiële naam onthuld: de Lijmbrug.",
-   "datum": 1795798328000
-  },
-  {
-   "id": "vrt-19tma0q",
-   "sourceId": "vrt",
-   "titel": "Federaal parket onderzoekt linken tussen ons land en dodelijke raid in Overasselt, in Nederland",
-   "link": "https://vrtnws.be/p.RaJ7O8pQX",
-   "snippet": "Het federaal parket bij ons voert een onderzoek naar de dodelijke aanval op het huis van een drugscrimineel in Overasselt, in Nederland, begin september. Dat bevestigt het parket aan VRT NWS. De 3 verdachten die in ons land werden opgepakt, zijn intussen overgeleverd aan de Nederlandse justitie.",
-   "datum": 1795798188000
-  },
-  {
-   "id": "vrt-1rm0zpd",
-   "sourceId": "vrt",
-   "titel": "Jongeman (18) veroordeeld tot 15 maanden cel voor aanval met steakmes in asielcentrum in Lanaken",
-   "link": "https://vrtnws.be/p.LNWya13Ak",
-   "snippet": "Een voormalige bewoner (18) van het asielcentrum Ter Dennen in Lanaken is veroordeeld tot 15 maanden cel omdat hij een andere bewoner (25) aanviel met een steakmes. De mannen hadden ruzie over een elektrische step.",
-   "datum": 1795798095000
-  },
-  {
-   "id": "vrt-1h2fi4n",
-   "sourceId": "vrt",
-   "titel": "Na 5 jaar in oud café Volksmacht: OverKop-huis in Pelt krijgt nieuwe plek in het groen, vlakbij Wico",
-   "link": "https://vrtnws.be/p.Wkj59POq7",
-   "snippet": "Het OverKop-huis in Pelt krijgt na 5 jaar een nieuwe locatie. In 2021 opende het OverKop-huis in Pelt op de locatie van de Volksmacht, een oud café dat de deuren gesloten had. Het huurcontract in dat pand liep af en voldeed niet meer aan de wensen van de jongeren, die meer in het groen wilden zitten. \"We gaan nu naa…",
-   "datum": 1795797999000
-  },
-  {
-   "id": "vrt-gvt4j6",
-   "sourceId": "vrt",
-   "titel": "Politie vindt 720 gram cannabis bij koppel in Houthulst na controle van man op step",
-   "link": "https://vrtnws.be/p.xZYRbMMYZ",
-   "snippet": "Woensdagmiddag hield de politie in Houthulst een verdachte man op een step tegen. De agenten vielen later binnen in een huis en daar vonden ze 720 gram cannabis.",
-   "datum": 1795797898000
-  },
-  {
-   "id": "tijd-ond-1ijubu1",
-   "sourceId": "tijd-ond",
-   "titel": "Federale overheid wil zich minder afhankelijk maken van externe consultants",
-   "link": "https://www.tijd.be/r/t/1/id/10707350",
-   "snippet": "De federale ministerraad heeft vrijdag een plan goedgekeurd om overheidsinstellingen in de toekomst minder een beroep te laten doen op externe consultants. Een interne pool om knowhow te delen en beter toezicht op de uitgaven moeten helpen de kosten te drukken.",
-   "datum": 1795797883000
-  },
-  {
-   "id": "lecho-122ytuw",
-   "sourceId": "lecho",
-   "titel": "Un record à 32 millions attendu pour la production audiovisuelle indépendante en 2026",
-   "link": "https://www.lecho.be/r/t/1/id/10707340",
-   "snippet": "Cette année, les chaînes de télévision, les plateformes et les distributeurs devront avoir contribué à hauteur de 32 millions d'euros à la production audiovisuelle locale en Fédération Wallonie-Bruxelles.",
-   "datum": 1795797491000
-  },
-  {
-   "id": "vrt-1rmn3uy",
-   "sourceId": "vrt",
-   "titel": "Man onder voorwaarden vrijgelaten na steekincident met partner in Middelkerke",
-   "link": "https://vrtnws.be/p.LNWyaMK1P",
-   "snippet": "Woensdagavond raakte een vrouw zwaargewond na een steekincident in Middelkerke. Haar partner, een 55-jarige man, werd opgepakt door de politie, maar hij werd vandaag onder voorwaarden vrijgelaten.",
-   "datum": 1795796999000
-  },
-  {
-   "id": "vrt-94l1io",
-   "sourceId": "vrt",
-   "titel": "Kickbokser Jamal Ben Saddik krijgt 4 jaar cel voor rol bij uithaling van 200 kilo cocaïne in Antwerpse haven",
-   "link": "https://vrtnws.be/p.Gvo5QQJGv",
-   "snippet": "Kickbokser Jamal Ben Saddik (36) is door de correctionele rechtbank van Antwerpen veroordeeld tot 4 jaar cel voor zijn rol bij de uithaling van 200 kilo cocaïne in de Antwerpse haven. Hij ontkende de feiten en zei dat hij zijn Sky ECC-toestel had uitgeleend, maar de rechtbank geloofde dat niet. Ben Saddik krijgt ook…",
-   "datum": 1795796892000
-  },
-  {
-   "id": "vrt-12gp3vg",
-   "sourceId": "vrt",
-   "titel": "Ganshoren neemt maatregelen na brandstichtingen: samenscholingsverbod in 'Villawijk'",
-   "link": "https://vrtnws.be/p.Yb5BXPZn4",
-   "snippet": "De gemeenteraad van Ganshoren heeft donderdagavond unaniem een samenscholingsverbod goedgekeurd in de 'Villawijk', in de buurt van de Van Overbekelaan. Dat meldt burgemeester Jean-Paul Van Laethem (LB/Les Engagés) vrijdag.",
-   "datum": 1795796760000
-  },
-  {
-   "id": "vrt-19uhpq9",
-   "sourceId": "vrt",
-   "titel": "80.000 werklozen krijgen binnenkort alsnog werkloosheidsuitkering gestort",
-   "link": "https://vrtnws.be/p.RaJ7OajLA",
-   "snippet": "80.000 werklozen die door de hervorming van de werkloosheid in de tijd hun uitkering hebben verloren, krijgen de komende maanden hun werkloosheidsuitkering alsnog op hun rekening gestort. Dat verneemt persagentschap Belga bij de Rijksdienst voor Arbeidsvoorziening (RVA).",
-   "datum": 1795796719000
-  },
-  {
-   "id": "vrt-1hmzkqm",
-   "sourceId": "vrt",
-   "titel": "Van lege drankblikjes tot fout parkeren: buurt ongelukkig met flatgebouw vol arbeidsmigranten in Turnhout",
-   "link": "https://vrtnws.be/p.Wkj5W3JKx",
-   "snippet": "Op de Steenweg op Antwerpen in Turnhout is er wrevel over een flatgebouw dat volledig bewoond wordt door arbeidsmigranten die in Nederland werken. Volgens buurtbewoners blokkeren hun pendelbusjes vaak opritten, en zouden de arbeiders ook lege drankblikjes op straat achterlaten. R. uit Polen is 1 van de arbeidsmigran…",
-   "datum": 1795796545000
-  },
-  {
-   "id": "vrt-vo7bbe",
-   "sourceId": "vrt",
-   "titel": "Straathoekwerkers op speelplaats en agenten rond de school: extra maatregelen voor heropening Don Bosco in Genk",
-   "link": "https://vrtnws.be/p.6KpeKk3Q4",
-   "snippet": "De politie en gemeenschapsdienst zullen maandag aanwezig zijn bij de heropening van Don Bosco in Genk. Dat is beslist op een overleg tussen de stad en de schooldirectie. De politie zal in de omgeving rond de school postvatten. De Genkse straathoekwerkers zullen ook op de speelplaats staan. Er komt ook extra psycholo…",
-   "datum": 1795796367000
-  },
-  {
-   "id": "vrt-1nu4t12",
-   "sourceId": "vrt",
-   "titel": "Station van Kortrijk definitief beschermd: renovatieplannen van gebouw uit 1951 kunnen uitgewerkt worden",
-   "link": "https://vrtnws.be/p.ZWKlWAXBV",
-   "snippet": "Het stationsgebouw van Kortrijk is definitief beschermd als monument. Dat heeft Vlaams minister van Onroerend Erfgoed Ben Weyts (N-VA) beslist. Het station was lange tijd bedreigd en zou gesloopt worden, maar nu wordt gekozen voor renovatie. Door deze bescherming kunnen de plannen uitgewerkt worden.",
-   "datum": 1795796360000
-  },
-  {
-   "id": "tijd-ond-1ijubu2",
-   "sourceId": "tijd-ond",
-   "titel": "'Chips van Nvidia duiken op in Chinees datacenter gelinkt aan Alice Huang'",
-   "link": "https://www.tijd.be/r/t/1/id/10707351",
-   "snippet": "Een Chinees datacenter werkt met krachtige Blackwell-chips van het Amerikaanse techbedrijf Nvidia. Het datacenter is gelinkt aan Alice Huang, de vermeende Chinese spionne met wie Nvidia-topman Jensen Huang een affaire had. Dat meldt het persbureau Bloomberg.",
-   "datum": 1795796130000
-  },
-  {
-   "id": "tijd-ond-1ijub2l",
-   "sourceId": "tijd-ond",
-   "titel": "Antwerpse chemiebedrijven kunnen 23 miljard liter water besparen, maar botsen op milieuregels",
-   "link": "https://www.tijd.be/r/t/1/id/10707282",
-   "snippet": "Een groot waterbesparingsproject in de haven van Antwerpen dreigt vast te lopen op hoge kosten en strenge milieuregels. 'De technologie werkt. Nu moeten ook de haalbare businesscase en de regelgeving volgen.'",
-   "datum": 1795795808000
+   "id": "guardian-qvc3nt",
+   "sourceId": "guardian",
+   "titel": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
+   "snippet": "Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionaires For the average person, the news that AI has helped crack a problem that has defied mathematicians since 1859 might elicit momentary awe. What ought to worry everyon…",
+   "datum": 1795802863000
   },
   {
    "id": "bbc-1bnvx02",
@@ -328,94 +720,6 @@
    "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
    "snippet": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
    "datum": 1795795532000
-  },
-  {
-   "id": "vrt-1cotkqr",
-   "sourceId": "vrt",
-   "titel": "Raad van State schrapt vergunning voor heraanleg Louis Bertrandlaan in Schaarbeek",
-   "link": "https://vrtnws.be/p.11p01Bm4G",
-   "snippet": "De Raad van State vernietigde donderdag de vergunning die in 2023 aan de gemeente Schaarbeek werd afgeleverd voor de heraanleg van de statige Louis Bertrandlaan. Buurtbewoners hadden beroep aangetekend en krijgen nu gelijk.",
-   "datum": 1795795500000
-  },
-  {
-   "id": "vrt-1bjzba1",
-   "sourceId": "vrt",
-   "titel": "Voortvluchtige moordverdachte in Sri Lanka opgepakt nadat hij met scooter tegen olifant botst",
-   "link": "https://vrtnws.be/p.VLNaLGMM5",
-   "snippet": "In Sri Lanka is een voortvluchtige moordverdachte gearresteerd nadat hij tijdens zijn vlucht met een scooter tegen een olifant was gebotst. De 49-jarige man wordt ervan verdacht een vrouw te hebben doodgestoken.",
-   "datum": 1795795427000
-  },
-  {
-   "id": "vrt-nn4u37",
-   "sourceId": "vrt",
-   "titel": "Brugge opent voor de feestdagen 2 nieuwe voetgangersbruggen: \"We willen de voetgangersstroom beter spreiden\"",
-   "link": "https://vrtnws.be/p.aDeoD1dZa",
-   "snippet": "Aan de Brugse Vesten zijn 2 nieuwe voetgangersbruggen geopend. De Pickerybrug en de Keizerinnebrug vormen tijdens de drukke eindejaarsperiode tijdelijke extra verbindingen tussen de stationsomgeving en de Begijnenvest.",
-   "datum": 1795795267000
-  },
-  {
-   "id": "vrt-1bdeerp",
-   "sourceId": "vrt",
-   "titel": "Komende 2 weekends hinder op het spoor tussen Herentals en Hamont",
-   "link": "https://vrtnws.be/p.oLqlBQyLo",
-   "snippet": "In de weekends van 28 en 29 november en 5 en 6 december voert spoorwegbeheerder Infrabel werkzaamheden uit aan de spoorlijn Herentals-Hamont. Dit weekend rijden er daardoor geen treinen tussen Herentals en Hamont, het weekend daarop rijden er geen treinen tussen Herentals en Mol. De NMBS legt vervangbussen in, de di…",
-   "datum": 1795795230000
-  },
-  {
-   "id": "tijd-ond-1ijubu9",
-   "sourceId": "tijd-ond",
-   "titel": "Nieuwe baas voor Gentse staalfabriek van ArcelorMittal",
-   "link": "https://www.tijd.be/r/t/1/id/10707358",
-   "snippet": "De Belgische vestigingen van ArcelorMittal krijgen een nieuwe baas: Nico Dewachtere.",
-   "datum": 1795795033000
-  },
-  {
-   "id": "vrt-1nv6dny",
-   "sourceId": "vrt",
-   "titel": "Schermen stonden tijd lang op zwart in alle Belgische treinstations, IT-probleem opgelost",
-   "link": "https://vrtnws.be/p.ZWKlWqqZm",
-   "snippet": "Door een computerprobleem hebben de beeldschermen met reizigersinformatie in alle treinstations in België een uur lang op zwart gestaan. Ook de omroepinstallaties lagen plat. Intussen werkt alles weer, meldt spoorbeheerder Infrabel.",
-   "datum": 1795794916000
-  },
-  {
-   "id": "lecho-122y79x",
-   "sourceId": "lecho",
-   "titel": "Le projet de blindé léger franco-belge victime de la guerre en Ukraine",
-   "link": "https://www.lecho.be/r/t/1/id/10706984",
-   "snippet": "Le projet franco-belge de véhicule blindé d'aide à l'engagement (VBAE) va être fortement remanié pour tenir compte des enseignements de la guerre en Ukraine, notamment en matière d'engins non habités.",
-   "datum": 1795794807000
-  },
-  {
-   "id": "vrt-1nlnj8y",
-   "sourceId": "vrt",
-   "titel": "Vrees voor nieuwe verkiezingen groeit ook bij burgemeesters: \"Hoop dat ze in Brussel hun verstand gebruiken\"",
-   "link": "https://vrtnws.be/p.JN45VlRpG",
-   "snippet": "Krijgen we 'de verkiezingen die niemand wil'? Zover is het voor alle duidelijkheid nog niet, maar de vraag wordt wel steeds luider gesteld. Wanneer zouden vervroegde verkiezingen kunnen plaatsvinden? En zijn steden en gemeenten daar wel klaar voor? \"Dit zou een immense opdracht worden.\"",
-   "datum": 1795794736000
-  },
-  {
-   "id": "vrt-igmf3c",
-   "sourceId": "vrt",
-   "titel": "Vlaanderen belooft Nationaal Park Hoge Kempen jaarlijks 600.000 euro subsidies",
-   "link": "https://vrtnws.be/p.lObJdoAvq",
-   "snippet": "De Vlaamse regering heeft de toekomstplannen van het Nationaal Park Hoge Kempen tot 2031 goedgekeurd. Het park zal jaarlijks kunnen rekenen op ruim 600.000 euro steun. Daarmee worden onder meer 2 nieuwe toegangspoorten uitgebouwd in Gruitrode (Oudsbergen) en Neeroeteren (Maaseik) en worden betere natuurverbindingen…",
-   "datum": 1795794470000
-  },
-  {
-   "id": "vrt-nx389w",
-   "sourceId": "vrt",
-   "titel": "Regen en koude gooien planning boogbrug Bertem in de war: Tervuursesteenweg pas vanaf maart opnieuw opengesteld",
-   "link": "https://vrtnws.be/p.aDeoPwMOb",
-   "snippet": "De werken aan de boogbrug in Bertem lopen enkele maanden vertraging op. Dat maakt Vlaams wegbeheerder AWV (Agentschap Wegen en Verkeer) vandaag bekend op zijn website. Onder meer de ongunstige weersomstandigheden en een hoge grondwaterstand liggen aan de grondslag van het uitstel.",
-   "datum": 1795794203000
-  },
-  {
-   "id": "vrt-1flde7k",
-   "sourceId": "vrt",
-   "titel": "Provincie keurt bouwvergunning goed voor 1 woontoren bij Fort Napoleon in Oostende, voorlopige \"niet\" voor andere toren",
-   "link": "https://vrtnws.be/p.KK85OpaVq",
-   "snippet": "Het provinciebestuur van West-Vlaanderen heeft een bouwvergunning goedgekeurd om een woontoren met 93 appartementen te plaatsen bij het Fort Napoleon in Oostende. Voor de 2e woontoren weigert de provincie de aanvraag voorlopig. Verschillende milieuverenigingen protesteren al jaren en ze stapten naar de Raad van Stat…",
-   "datum": 1795794189000
   },
   {
    "id": "nyt-1puhfdu",
@@ -431,7 +735,7 @@
    "titel": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
    "link": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
    "snippet": "A growing part of a brand’s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.",
-   "datum": 1795793345000
+   "datum": 1795793346000
   },
   {
    "id": "nyt-1vy7kzu",
@@ -440,6 +744,22 @@
    "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
    "snippet": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
    "datum": 1795792738000
+  },
+  {
+   "id": "guardian-15u7ill",
+   "sourceId": "guardian",
+   "titel": "Too old for soft toys? Tell that to kidults booking up the Harrods Jellycat cafe",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/nov/27/jellycat-soft-toys-kidults-harrods-cafe-galerie-lafayette",
+   "snippet": "Department stores are hosting in-person events for those who find comfort in collecting the British soft toy brand They’re cute, cuddly and taking over the homes of young adults. Jellycat, a British soft toy brand founded in 1999, is experiencing a rise in interest from adult buyers as they snap up signature smiley…",
+   "datum": 1795792323000
+  },
+  {
+   "id": "guardian-pquapd",
+   "sourceId": "guardian",
+   "titel": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
+   "link": "https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures-job-losses-suppliers",
+   "snippet": "Workers are sad but unsurprised as closures and job losses loom, while 2,000 suppliers will take a big hit Poundland staff fear they’ll be left out in the cold for Christmas. When will workers have a say in their future? “I feel Gordon Brothers punched us in the guts and took us down,” says Kelvin Blake, one of thou…",
+   "datum": 1795791613000
   },
   {
    "id": "euronews-1vr7ykt",
@@ -458,28 +778,12 @@
    "datum": 1795789200000
   },
   {
-   "id": "guardian-16t7d3h",
-   "sourceId": "guardian",
-   "titel": "Amazon’s sale deals deceive customers, thinktank alleges",
-   "link": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
-   "snippet": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputes An Apple Watch on sale for $680. A pair of women’s Hunter yellow rainboots discounted for $127, and a pair of men’s UGG boots, $180. A Carhartt beanie jus…",
-   "datum": 1795788012000
-  },
-  {
    "id": "ecb-1bi3a8",
    "sourceId": "ecb",
    "titel": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "snippet": "",
    "datum": 1795788000000
-  },
-  {
-   "id": "lecho-122ytsa",
-   "sourceId": "lecho",
-   "titel": "Accord social pour les 312 travailleurs menacés chez D'Ieteren Automotive",
-   "link": "https://www.lecho.be/r/t/1/id/10707315",
-   "snippet": "Quelque 132 possibilités de reclassement en interne ont été identifiées. Un \"beau package\" de départ a également été négocié. Les travailleurs seront bientôt fixés sur leur cas personnel.",
-   "datum": 1795787962000
   },
   {
    "id": "euronews-1w515yo",
@@ -490,28 +794,12 @@
    "datum": 1795787030000
   },
   {
-   "id": "lecho-122ytt6",
-   "sourceId": "lecho",
-   "titel": "Des puces Nvidia interdites d'exportation retrouvées dans un data center lié à Alice Huang",
-   "link": "https://www.lecho.be/r/t/1/id/10707324",
-   "snippet": "Des documents remis aux autorités chinoises attestent de la présence de puces Blackwell de Nvidia dans un centre de données à Shanghai lié à Alice Huang et à Megaspeed. Leur exportation vers la Chine est pourtant soumise à l'autorisation de Washington.",
-   "datum": 1795786373000
-  },
-  {
    "id": "scmp-84vsm8",
    "sourceId": "scmp",
    "titel": "Sky’s the limit: Chinese woman pilot rises to airline captain decade after historic flight",
    "link": "https://www.scmp.com/economy/article/3376019/skys-limit-chinese-woman-pilot-rises-airline-captain-decade-after-historic-flight",
    "snippet": "Chinese pilot Wang Zheng has been promoted to captain at American Airlines, 10 years after being widely recognised as the first Asian woman to fly solo around the world. “From the solitary courage of flying solo around the world in a single-engine aircraft a decade ago, to putting on the four stripes and taking on t…",
    "datum": 1795786206000
-  },
-  {
-   "id": "lecho-122ys7i",
-   "sourceId": "lecho",
-   "titel": "Qui est Bending Spoons, l'entreprise tech italienne croqueuse de plateformes numériques?",
-   "link": "https://www.lecho.be/r/t/1/id/10707157",
-   "snippet": "Avec le rachat de Mailchimp pour 3,68 milliards de dollars - sa plus importante acquisition à ce jour - le conglomérat italien Bending Spoons poursuit sa conquête effrénée des marques numériques et des produits logiciels reconnus.",
-   "datum": 1795785373000
   },
   {
    "id": "mittr-13mlszd",
@@ -522,20 +810,20 @@
    "datum": 1795784400000
   },
   {
+   "id": "eustartups-9t8sp1",
+   "sourceId": "eustartups",
+   "titel": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+   "link": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+   "snippet": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI agents, and expand internationally over the course of next year. The round was led by Swisscom Ventures, with participati…",
+   "datum": 1795783027000
+  },
+  {
    "id": "techcabal-1evqdro",
    "sourceId": "techcabal",
    "titel": "Supercoin’s Gideon Greaves sees a business in moving money without dollars",
    "link": "https://techcabal.com/2026/11/27/supercoin-gideon-greaves-payment-strategy/",
    "snippet": "The commercial test is whether Supercoin can trade enough rand and shillings to give payment companies a better rate and deliver the money as quickly as their existing providers.",
    "datum": 1795778071000
-  },
-  {
-   "id": "dw-2knvqa",
-   "sourceId": "dw",
-   "titel": "Indian workers fill Germany's labor gaps but face hurdles and risks",
-   "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
-   "datum": 1795777560000
   },
   {
    "id": "sifted-1rw6u50",
@@ -576,6 +864,14 @@
    "link": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say",
    "snippet": "If confirmed, the cuts could affect about 9% of the company's global workforce. SAP's shares in Frankfurt were down on Friday morning.",
    "datum": 1795775872000
+  },
+  {
+   "id": "eustartups-3b7lw0",
+   "sourceId": "eustartups",
+   "titel": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+   "link": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+   "snippet": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of…",
+   "datum": 1795774685000
   },
   {
    "id": "nyt-uuhcdh",
@@ -626,14 +922,6 @@
    "datum": 1795773611000
   },
   {
-   "id": "guardian-kyhuea",
-   "sourceId": "guardian",
-   "titel": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
-   "link": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails",
-   "snippet": "Labor leaders and advocates urge protections for workers and consumers as AI use becomes more commonplace As millions of Americans begin holiday shopping this Black Friday, consumers and workers alike are already seeing how artificial intelligence is reshaping the retail landscape. Anna, a cashier in a southern Oreg…",
-   "datum": 1795773602000
-  },
-  {
    "id": "mittr-18fkvxu",
    "sourceId": "mittr",
    "titel": "How cutting-edge prosthetics can help probe the human mind",
@@ -648,14 +936,6 @@
    "link": "https://techcabal.com/2026/11/27/seati-moloi-khoi-tech-soweto/",
    "snippet": "From selling lollipops as a child in Soweto to showcasing wearable technology at London Tech Week, Seati Moloi is building Khoi Tech with a bigger ambition: to see Africa create and own the technology shaping its future.",
    "datum": 1795772125000
-  },
-  {
-   "id": "lecho-122ysx4",
-   "sourceId": "lecho",
-   "titel": "Action, Aldi, Wibra, Halfprice... Pourquoi les chaînes discount envahissent les anciens Cora",
-   "link": "https://www.lecho.be/r/t/1/id/10707205",
-   "snippet": "Cinq des sept anciens hypermarchés Cora réaménagés ont été inaugurés ce vendredi. Dans ces espaces repris par Mitiska Reim, les enseignes à petits prix occupent une place centrale. Un choix délibéré du promoteur, qui répond à une évolution profonde de la consommation. Et les chiffres montrent que la Wallonie offre e…",
-   "datum": 1795771592000
   },
   {
    "id": "euronews-42ir27",
@@ -690,6 +970,14 @@
    "datum": 1795769220000
   },
   {
+   "id": "eustartups-1gfn8ku",
+   "sourceId": "eustartups",
+   "titel": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+   "link": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+   "snippet": "SPCTR, a Dutch MedTech startup developing AI-driven optical technology that enables surgeons to assess the margins of removed tissue during cancer surgery, has secured €2.8 million in funding. The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Nort…",
+   "datum": 1795768312000
+  },
+  {
    "id": "scmp-19oi3cy",
    "sourceId": "scmp",
    "titel": "Jensen Huang is back at Nvidia, but the US still needs a plan B",
@@ -714,12 +1002,28 @@
    "datum": 1795766027000
   },
   {
-   "id": "lecho-122ysz2",
-   "sourceId": "lecho",
-   "titel": "Elia relève ses prévisions de bénéfice pour l'année 2026",
-   "link": "https://www.lecho.be/r/t/1/id/10707229",
-   "snippet": "Les actifs régulés d'Elia bénéficieront de l'augmentation des taux d'intérêt, ce qui pousse le groupe à revoir ses prévisions annuelles à la hausse. Une nouvelle dépréciation de son activité américaine vient (un peu) gâcher la fête.",
-   "datum": 1795763756000
+   "id": "eustartups-1j3x6tc",
+   "sourceId": "eustartups",
+   "titel": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+   "link": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+   "snippet": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million. The round was led by Fundação Ageas and Portugal Ventures, with participation from Angels Way, Phira Ventures and strategic business angels with experience in medicine,…",
+   "datum": 1795764277000
+  },
+  {
+   "id": "guardian-1wpimc3",
+   "sourceId": "guardian",
+   "titel": "Homes for sale with literary connections in England and Scotland – in pictures",
+   "link": "https://www.theguardian.com/money/gallery/2026/nov/27/homes-for-sale-with-literary-connections-england-scotland",
+   "snippet": "From a London block that once housed TS Eliot and Ian Fleming to a stately country house that inspired The Secret Garden Continue reading...",
+   "datum": 1795762858000
+  },
+  {
+   "id": "guardian-1towdwi",
+   "sourceId": "guardian",
+   "titel": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+   "link": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+   "snippet": "Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to find the best Black Friday deals, source Christmas gifts and find the ingredients for a romantic dinner. This week’s UK launch…",
+   "datum": 1795762856000
   },
   {
    "id": "scmp-193iag3",
@@ -770,28 +1074,12 @@
    "datum": 1795759887000
   },
   {
-   "id": "bbc-1fonvfq",
-   "sourceId": "bbc",
-   "titel": "The food bank helping pet owners with rising bills",
-   "link": "https://www.bbc.co.uk/news/articles/c623jgz7zmg8o?at_medium=RSS&at_campaign=rss",
-   "snippet": "RSPCA hands out food, vet vouchers, cat litter and toys to pet owners struggling with bills.",
-   "datum": 1795759873000
-  },
-  {
    "id": "techcabal-16najtj",
    "sourceId": "techcabal",
    "titel": "👨🏿‍🚀TechCabal Daily – La Visa loca",
    "link": "https://techcabal.com/2026/11/27/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-la-visa-loca/",
    "snippet": "In today's edition: EasyEquities locks customer accounts after breach || Visa opens Cameroon office || Mukuru partners PayPal for international payments || Who secured the bag? 💰",
    "datum": 1795759613000
-  },
-  {
-   "id": "lecho-122ys9a",
-   "sourceId": "lecho",
-   "titel": "Signatur Biosciences lève cinq millions de dollars pour évaluer l'intérêt d'une chimiothérapie",
-   "link": "https://www.lecho.be/r/t/1/id/10707175",
-   "snippet": "La start-up développe un test rapide évaluant l'utilité pour les patientes touchées par un cancer du sein de passer par la case chimiothérapie. Fondée par le Belge Célestin de Wergifosse, la biotech est une spin-off de l'Imperial College passée par Y Combinator.",
-   "datum": 1795759200000
   },
   {
    "id": "nyt-zp9wh7",
@@ -816,14 +1104,6 @@
    "link": "https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams/",
    "snippet": "",
    "datum": 1795755627000
-  },
-  {
-   "id": "lecho-122ys7k",
-   "sourceId": "lecho",
-   "titel": "Avec \"Les Nouveaux Entrepreneurs\", la RTBF met l’entrepreneuriat en prime time",
-   "link": "https://www.lecho.be/r/t/1/id/10707159",
-   "snippet": "La RTBF diffuse ce vendredi soir \"Les Nouveaux Entrepreneurs\", un prime time visant à stimuler l'entrepreneuriat chez les jeunes.",
-   "datum": 1795755600000
   },
   {
    "id": "scmp-1qq6am",
@@ -930,12 +1210,36 @@
    "datum": 1795722095000
   },
   {
+   "id": "guardian-14qp2sc",
+   "sourceId": "guardian",
+   "titel": "Can Elon Musk really put AI datacentres in space? - The Latest",
+   "link": "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest",
+   "snippet": "The Trump administration has approved Elon Musk’s plan to create datacentres in space. US federal regulators have authorised the launch of one million Starmind orbital satellites, which are built by Musk’s SpaceX, to process data in space. Supporters argue the project will be more energy-efficient and reduce the env…",
+   "datum": 1795718057000
+  },
+  {
    "id": "cnbc-18kh9b3",
    "sourceId": "cnbc",
    "titel": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
    "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
    "snippet": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
    "datum": 1795717663000
+  },
+  {
+   "id": "guardian-1w8y66",
+   "sourceId": "guardian",
+   "titel": "Some old-school advice for Burnham: boost competition if you want growth | Nils Pratley",
+   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/26/old-school-advice-burnham-boost-competition-if-you-want-growth",
+   "snippet": "Two former Treasury officials say the value of competition and disruption has become ‘the blind spot of UK economic policy’ The defenestration of Marcus Bokkerink in the Keir Starmer-Rachel Reeves era is half-forgotten now – but the saga was a big deal in January 2025 and should still matter to those at the top of t…",
+   "datum": 1795717154000
+  },
+  {
+   "id": "guardian-1bgd1rz",
+   "sourceId": "guardian",
+   "titel": "Poundland staff fear they’ll be left out in the cold for Christmas. When will workers have a say in their future? | Polly Toynbee",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/26/poundland-staff-christmas-workers-future-high-streets-taxpayer",
+   "snippet": "High streets and ultimately the taxpayer will suffer from the chain’s liquidation. Who will benefit? The company that snapped up this institution for just £1 When the bad news came through on his mobile on Wednesday afternoon, the manager of Poundland’s store in Camden, north London, Aboud, summoned all his staff. “…",
+   "datum": 1795715305000
   },
   {
    "id": "euronews-6rcjgx",
@@ -962,6 +1266,14 @@
    "datum": 1795712612000
   },
   {
+   "id": "guardian-evutr5",
+   "sourceId": "guardian",
+   "titel": "Rosebank rebellion: are resignations next? – podcast",
+   "link": "https://www.theguardian.com/politics/audio/2026/nov/26/rosebank-rebellion-are-resignations-next-podcast",
+   "snippet": "Close to 100 Labour MPs have sent a letter to Andy Burnham calling for him to reject the Rosebank oilfield licence. Environmental campaigners say it will create massive greenhouse emissions and conflict with the UK’s climate goals. Supporters believe the project could bring investment and tax revenues. This is the f…",
+   "datum": 1795709261000
+  },
+  {
    "id": "bbc-19s48fy",
    "sourceId": "bbc",
    "titel": "New UK-EU treaty has 10-year termination clause",
@@ -976,6 +1288,14 @@
    "link": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
    "snippet": "The plane overran a runway after landing at Miami International Airport on Wednesday, and stopped near a fence. FedEx said there were no injuries.",
    "datum": 1795706430000
+  },
+  {
+   "id": "eustartups-vf2qt1",
+   "sourceId": "eustartups",
+   "titel": "Hungary joins Europe Startup Nations Alliance, strengthening European startup co-operation",
+   "link": "https://www.eu-startups.com/2026/11/hungary-joins-europe-startup-nations-alliance-strengthening-european-startup-co-operation/",
+   "snippet": "Europe Startup Nations Alliance (ESNA) and has officially welcomed Hungary as its 29th signatory country at an official signing in Budapest, reinforcing the shared commitment to fostering innovation, entrepreneurship and startup-friendly policies across Europe. Undertaken at a signature ceremony at inaugural MeOut S…",
+   "datum": 1795706364000
   },
   {
    "id": "nyt-87ai18",
@@ -1090,6 +1410,22 @@
    "datum": 1795698014000
   },
   {
+   "id": "guardian-odghhb",
+   "sourceId": "guardian",
+   "titel": "Huge flames rise from fire at Bangkok oil facility – video",
+   "link": "https://www.theguardian.com/world/video/2026/nov/26/huge-flames-rise-from-fire-at-bangkok-oil-facility-video",
+   "snippet": "Thailand's Bangchak Corporation said on Thursday it had shut down all production units at its Phra Khanong oil refinery after a fire. Video showed flames and thick black smoke rising above the facility after the fire broke out at about 2.45pm local time. The blaze was brought under control and extinguished about 30…",
+   "datum": 1795697209000
+  },
+  {
+   "id": "guardian-1tk57ug",
+   "sourceId": "guardian",
+   "titel": "430,000 UK homeowners face £500-plus jump in monthly mortgage payments",
+   "link": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
+   "snippet": "Bank of England warns of increases for millions coming off fixed deals over next three years as interest rates rise Business live – latest updates More than 400,000 UK homeowners will face a £500-a-month increase in their mortgage payments over the next three years, as rising interest rates heap extra pressure on ho…",
+   "datum": 1795697086000
+  },
+  {
    "id": "ecb-1500gv2",
    "sourceId": "ecb",
    "titel": "Meeting of 28-29 October 2026",
@@ -1098,20 +1434,20 @@
    "datum": 1795696200000
   },
   {
+   "id": "eustartups-1xiyro0",
+   "sourceId": "eustartups",
+   "titel": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors",
+   "link": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+   "snippet": "Starforge, a Munich-based fusion company building smaller fusion reactors on factory production lines rather than one power plant at a time, launched today with a €6.6 million pre-Seed round. The heavily oversubscribed round was raised in eight weeks over the summer and was led by AENU and First Momentum Ventures. A…",
+   "datum": 1795695274000
+  },
+  {
    "id": "bbc-19ayyed",
    "sourceId": "bbc",
    "titel": "New boss appointed to lead Travelodge",
    "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
    "snippet": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
    "datum": 1795694629000
-  },
-  {
-   "id": "guardian-560thn",
-   "sourceId": "guardian",
-   "titel": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-   "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-   "snippet": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed new tariffs on goods from…",
-   "datum": 1795694422000
   },
   {
    "id": "sifted-97teyd",
@@ -1266,6 +1602,22 @@
    "datum": 1795685264000
   },
   {
+   "id": "eustartups-1q4lnp9",
+   "sourceId": "eustartups",
+   "titel": "Swiss startup Synature secures €5.48 million to turn animal sounds into actionable biodiversity data using AI",
+   "link": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/",
+   "snippet": "Synature, the Lausanne-based EPFL spin-off that converts animal sounds into actionable biodiversity data, has announced the first close of its €5.48 million (CHF 5 million) Seed round. The round was led by Geneva-based Anaïs Ventures, with participation from the Bloom Foundation and a group of angel investors, inclu…",
+   "datum": 1795684906000
+  },
+  {
+   "id": "eustartups-1uluxn5",
+   "sourceId": "eustartups",
+   "titel": "Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water using AI and satellite data",
+   "link": "https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/",
+   "snippet": "WaterSense, a Warsaw-based DeepTech startup building Europe’s water intelligence infrastructure, has secured €5.75 million in a pre-Seed funding round to scale its technology across Europe. The funding round comprises a pre-Seed round co-led by b2venture and Movens Capital, with participation from vastpoint, alongsi…",
+   "datum": 1795681942000
+  },
+  {
    "id": "bbc-j55twa",
    "sourceId": "bbc",
    "titel": "Poundland collapses putting 11,000 jobs at risk",
@@ -1330,20 +1682,20 @@
    "datum": 1795672807000
   },
   {
+   "id": "eustartups-1u66336",
+   "sourceId": "eustartups",
+   "titel": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases",
+   "link": "https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/",
+   "snippet": "ARK Capture Solutions, a Louvain-la-Neuve-based CleanTech solutions startup developing fully electric equipment to capture CO2 from industrial flue gases, has raised over €5.4 million in a Seed funding round. The raise comes 20 months after its €2.2 million pre-Seed round, and the startup says it marks its shift fro…",
+   "datum": 1795672802000
+  },
+  {
    "id": "scmp-1554y6i",
    "sourceId": "scmp",
    "titel": "Falling knife or bottom-fishing? Gold investors seek answers from Fed and PBOC",
    "link": "https://www.scmp.com/business/commodities/article/3375873/falling-knife-or-bottom-fishing-gold-investors-seek-answers-fed-and-pboc",
    "snippet": "Gold may face more downside risks, analysts say, as a Federal Reserve interest rate increase looms and stock investors unwind holdings of the metal to meet margin calls from equity losses, despite the tempering effects of a China-led sovereign buying wave. UBS Group cut its year-end target for gold by 6.3 per cent t…",
    "datum": 1795671357000
-  },
-  {
-   "id": "techcabal-7a4xrz",
-   "sourceId": "techcabal",
-   "titel": "Why Nigerian companies are choosing Kenya for their next move",
-   "link": "https://techcabal.com/2026/11/26/nigerian-companies-eyeing-kenya/",
-   "snippet": "Dangote found a pipeline that can carry fuel to customers beyond Kenya. Moniepoint bought a bank that already lends to small businesses. Across energy, banking and capital markets, Nigerian companies are buying in Kenya what would take years to build from scratch.",
-   "datum": 1795671303000
   },
   {
    "id": "scmp-ziryr",
@@ -1418,14 +1770,6 @@
    "datum": 1795662011000
   },
   {
-   "id": "guardian-1rvt43f",
-   "sourceId": "guardian",
-   "titel": "Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
-   "link": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
-   "snippet": "Federal judge Loren L AliKhan grants preliminary injunction in ABC’s favor after network sued FCC in August The federal judge Loren L AliKhan on Wednesday granted a preliminary injunction blocking the Brendan Carr-led Federal Communications Commission (FCC) from taking any action curbing ABC’s ability to renew its b…",
-   "datum": 1795661567000
-  },
-  {
    "id": "nyt-z7y8gq",
    "sourceId": "nyt",
    "titel": "Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.",
@@ -1442,338 +1786,74 @@
    "datum": 1795654811000
   },
   {
-   "id": "bbc-xrss11",
-   "sourceId": "bbc",
-   "titel": "Guitar wars - the transatlantic battle over the Stratocaster",
-   "link": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-   "snippet": "US company Fender is in dispute with a German firm that makes generic versions of its key model.",
-   "datum": 1795651297000
-  },
-  {
-   "id": "scmp-eqod25",
-   "sourceId": "scmp",
-   "titel": "AI turmoil spurs risk-off mode as China government bond yield slides to record low",
-   "link": "https://www.scmp.com/business/china-business/article/3375721/ai-turmoil-spurs-risk-mode-china-government-bond-yield-slides-record-low",
-   "snippet": "Investors are hunkering down for defensive positions, driving down the yield on the benchmark longer-dated Chinese government bond to a record low and loading up on dividend stocks, as the volatility of the artificial intelligence trade sparked widespread risk aversion. The decrease in risk appetite has spurred buyi…",
-   "datum": 1795651213000
-  },
-  {
-   "id": "nyt-1eno8v7",
-   "sourceId": "nyt",
-   "titel": "Empowered Democrats Aim at Weakened Regulation and Corporate Corruption",
-   "link": "https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html",
-   "snippet": "After two years of deregulation, congressional committees led by Democrats will shine the spotlight back on corporate America.",
-   "datum": 1795649092000
-  },
-  {
-   "id": "scmp-5mvbfp",
-   "sourceId": "scmp",
-   "titel": "‘Guaranteed traffic’: SSP Group set to expand Hong Kong airport catering services",
-   "link": "https://www.scmp.com/business/article/3375779/guaranteed-traffic-ssp-group-set-expand-hong-kong-airport-catering-services",
-   "snippet": "London-listed SSP Group is looking to add more restaurants at Hong Kong International Airport (HKIA) as the world’s largest travel food company soft-launches Yung Kee Pop, a quick-service iteration of Central’s Yung Kee restaurant, both of which serve charcoal-roasted goose and other popular Cantonese dishes. SSP, w…",
-   "datum": 1795647608000
-  },
-  {
-   "id": "economist-zsutz6",
-   "sourceId": "economist",
-   "titel": "Can America’s government afford “affordability”?",
-   "link": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
-   "snippet": "Making things cheap is expensive",
-   "datum": 1795646007000
-  },
-  {
-   "id": "cnbc-10fbzzx",
-   "sourceId": "cnbc",
-   "titel": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-   "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-   "snippet": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-   "datum": 1795645616000
-  },
-  {
-   "id": "nyt-1dnbgsr",
-   "sourceId": "nyt",
-   "titel": "Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates",
-   "link": "https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html",
-   "snippet": "Valuable properties belonging to the Russian energy giant will be sold to an American-led consortium. But Middle Eastern business contacts of the two Trump envoys pulled out because of political winds.",
-   "datum": 1795645010000
-  },
-  {
-   "id": "bbc-1um3q1q",
-   "sourceId": "bbc",
-   "titel": "US stocks fall further as fears over AI intensify",
-   "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-   "snippet": "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%.",
-   "datum": 1795642998000
-  },
-  {
-   "id": "nyt-1xsqaan",
-   "sourceId": "nyt",
-   "titel": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-   "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-   "snippet": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-   "datum": 1795642595000
-  },
-  {
-   "id": "nyt-79e751",
-   "sourceId": "nyt",
-   "titel": "A Rumored $300 Million Score on Nvidia’s Stock Surge Isn’t Backed by Trading Records",
-   "link": "https://www.nytimes.com/2026/11/25/business/nvidia-stock-insider-trading-rumor.html",
-   "snippet": "Three data providers say they have no evidence to support the online claim that insider trading generated a 9,000 percent return.",
-   "datum": 1795642585000
-  },
-  {
-   "id": "fed-1qvfcxn",
-   "sourceId": "fed",
-   "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "snippet": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "datum": 1795636800000
-  },
-  {
-   "id": "fed-1qupxve",
-   "sourceId": "fed",
-   "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "snippet": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "datum": 1795636800000
-  },
-  {
-   "id": "bbc-1r11na",
-   "sourceId": "bbc",
-   "titel": "What we know about Trump's Thanksgiving tariffs",
-   "link": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-   "snippet": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
-   "datum": 1795635485000
-  },
-  {
-   "id": "guardian-2771ds",
-   "sourceId": "guardian",
-   "titel": "UK food inflation could hit 5% next year, Bank of England says",
-   "link": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-   "snippet": "Sharp rise expected as cost pressures mount, with experts factoring in energy price cap hike and potential impact of El Niño Food price inflation in the UK could hit 5% next year, the Bank of England has said, despite rising less sharply than feared since the onset of the Iran war. The deputy governor Clare Lombarde…",
-   "datum": 1795634757000
-  },
-  {
-   "id": "ecb-fx58t0",
-   "sourceId": "ecb",
-   "titel": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-   "snippet": "",
-   "datum": 1795627800000
-  },
-  {
-   "id": "euronews-1f4k1al",
-   "sourceId": "euronews",
-   "titel": "Indra unveils Forward2030 plan to more than double revenue to €12bn",
-   "link": "https://www.euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203",
-   "snippet": "The company has unveiled its Forward2030 strategic plan at its Investor Day, targeting over €12 billion in revenue and an EBIT margin above 12.5% by 2030, with €1 billion in investment in in-house product development and a stable workforce of about 56,000 employees.",
-   "datum": 1795626666000
-  },
-  {
-   "id": "mittr-1pbrbcn",
-   "sourceId": "mittr",
-   "titel": "How data centers are driving a US natural-gas boom",
-   "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-   "snippet": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, includ…",
-   "datum": 1795626000000
-  },
-  {
-   "id": "bbc-fj6syw",
-   "sourceId": "bbc",
-   "titel": "Scots react to news of rising energy prices",
-   "link": "https://www.bbc.co.uk/news/videos/cmqlq07d71yko?at_medium=RSS&at_campaign=rss",
-   "snippet": "Scots describe how an increase in energy bills will affect them.",
-   "datum": 1795625807000
-  },
-  {
-   "id": "guardian-1ovug5p",
-   "sourceId": "guardian",
-   "titel": "US inflation hits highest since May after prices climb 3.8% over the last year",
-   "link": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
-   "snippet": "Rise occurs amid soaring energy prices, according to last inflation reading before a crucial Fed board meeting The sell-off in US tech stocks continued on Wednesday as investors reacted to continued concern over the AI trade and fresh data that showed inflation jumped in October. The tech-heavy Nasdaq index was down…",
-   "datum": 1795621575000
-  },
-  {
-   "id": "scmp-1e98xdj",
-   "sourceId": "scmp",
-   "titel": "Shein revenue falls 6% in third quarter as EU trade curbs hit sales hard",
-   "link": "https://www.scmp.com/business/companies/article/3375804/shein-revenue-falls-6-third-quarter-eu-trade-curbs-hit-sales-hard",
-   "snippet": "Shein’s revenue fell 5.9 per cent in the third quarter of the year as European trade restrictions weighed on sales, underscoring the retailer’s difficult start to life as a Hong Kong-listed company. Revenue for the three months ended September 30 dropped to US$10.27 billion, while the number of orders fulfilled fell…",
-   "datum": 1795619565000
-  },
-  {
-   "id": "sifted-1wls82m",
-   "sourceId": "sifted",
-   "titel": "PolyAI’s ex-machine learning chief raises $20m for new robotics startup",
-   "link": "https://sifted.eu/articles/polyais-ex-machine-learning-chief-raises-20m-for-new-robotics-startup/",
-   "snippet": "",
-   "datum": 1795618817000
-  },
-  {
-   "id": "dw-saduc6",
-   "sourceId": "dw",
-   "titel": "German firms eye Africa as global trade shocks hit traditional markets",
-   "link": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.",
-   "datum": 1795617480000
-  },
-  {
-   "id": "cnbc-15gfttn",
-   "sourceId": "cnbc",
-   "titel": "Secondhand shopping is going mainstream this holiday season as consumers seek value",
-   "link": "https://www.cnbc.com/2026/11/25/secondhand-holiday-shopping-grows-as-shoppers-seek-value.html",
-   "snippet": "More consumers are shopping secondhand this holiday season as they emphasize value and uniqueness in their purchases.",
-   "datum": 1795616221000
-  },
-  {
-   "id": "mittr-9dw9pn",
-   "sourceId": "mittr",
-   "titel": "The Download: AI swamping open records, and firefighting for permafrost",
-   "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-   "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $1…",
-   "datum": 1795612200000
-  },
-  {
-   "id": "euronews-1dgik9v",
-   "sourceId": "euronews",
-   "titel": "Greek tourism revenues are up 9.7%, generating almost €22bn in nine months",
-   "link": "https://www.euronews.com/2026/11/25/greek-tourism-revenues-are-up-97-generating-almost-22bn-in-nine-months",
-   "snippet": "Greece's travel receipts reached €21.96 billion in the first nine months of 2026, with visitors from Germany, the UK, Italy and the US providing key revenues for Greek tourism.",
-   "datum": 1795611666000
-  },
-  {
-   "id": "euronews-a19yd5",
-   "sourceId": "euronews",
-   "titel": "Around 3.7 million jobs are at risk in Europe's struggling industry, report says",
-   "link": "https://www.euronews.com/2026/11/25/around-37-million-jobs-are-directly-at-risk-in-europes-struggling-industry-report-says",
-   "snippet": "McKinsey estimates that about 3.7 million jobs are directly at risk in Europe, as almost half of the region's industrial companies were under financial stress or in distress in 2025. Early 2026 data suggest the decline is speeding up, but McKinsey says the problems can be fixed.",
-   "datum": 1795608416000
-  },
-  {
-   "id": "sifted-hldg54",
-   "sourceId": "sifted",
-   "titel": "EU unveils Quantum Act with ‘plans for €50bn fund’ to boost sovereign tech",
-   "link": "https://sifted.eu/articles/au-quantum-act-sovereign-tech-fund/",
-   "snippet": "",
-   "datum": 1795608362000
-  },
-  {
-   "id": "crunchbase-1d8lpar",
-   "sourceId": "crunchbase",
-   "titel": "The Art of The Terrible Startup Name",
-   "link": "https://news.crunchbase.com/startups/bad-startup-name-examples-advice-grok/",
-   "snippet": "What makes for a truly awful startup name?",
-   "datum": 1795608049000
-  },
-  {
-   "id": "crunchbase-i0ahts",
-   "sourceId": "crunchbase",
-   "titel": "Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today",
-   "link": "https://news.crunchbase.com/ma/your-ai-startups-exit-is-being-shaped-by-the-deals-you-sign-today/",
-   "snippet": "When everything moves that fast, the terms of your financings and of your contracts for compute, data and distribution get set early and in a hurry. Some of those terms will later slow a sale, add cost and erode value.",
-   "datum": 1795608009000
-  },
-  {
-   "id": "scmp-1x9phq6",
-   "sourceId": "scmp",
-   "titel": "As profits fall, China’s carmakers pass financial strain on to suppliers, expert says",
-   "link": "https://www.scmp.com/economy/china-economy/article/3375781/profits-fall-chinas-carmakers-pass-financial-strain-suppliers-expert-says",
-   "snippet": "China’s auto industry faces mounting cash-flow pressure as receivables climb and collection periods lengthen amid a price war, an industry expert says, warning that the strain is squeezing suppliers’ finances and undermining long-term investment in innovation. As of the end of September, outstanding receivables in C…",
-   "datum": 1795606254000
-  },
-  {
-   "id": "row-okhog2",
-   "sourceId": "row",
-   "titel": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-   "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "snippet": "With no local safeguards in place, addictive chatbots are testing communal values and hooking children on synthetic love.",
-   "datum": 1795604400000
-  },
-  {
-   "id": "sifted-8zndv",
-   "sourceId": "sifted",
-   "titel": "The best Christmas gifts for founders",
-   "link": "https://sifted.eu/articles/the-best-christmas-gifts-for-founders/",
-   "snippet": "",
-   "datum": 1795603253000
-  },
-  {
-   "id": "ecb-1gt06pg",
-   "sourceId": "ecb",
-   "titel": "Card payments edge past cash in shops; euro area consumers want both",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "snippet": "",
-   "datum": 1795600800000
-  },
-  {
-   "id": "mittr-f4rjuf",
-   "sourceId": "mittr",
-   "titel": "AI is straining America’s open records systems",
-   "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-   "snippet": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also field…",
-   "datum": 1795600800000
-  },
-  {
-   "id": "sifted-ma89bq",
-   "sourceId": "sifted",
-   "titel": "How much do you know about your AI agents?",
-   "link": "https://sifted.eu/articles/how-much-do-you-know-about-your-ai-agents-brnd/",
-   "snippet": "",
-   "datum": 1795597246000
-  },
-  {
-   "id": "dw-bb9z9y",
-   "sourceId": "dw",
-   "titel": "German auto workers on back foot as costs, competition bite",
-   "link": "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "German auto workers profited during the industry's boom years, but are now increasingly being asked to trade past gains for future job security.",
-   "datum": 1795596660000
-  },
-  {
-   "id": "euronews-opc83c",
-   "sourceId": "euronews",
-   "titel": "BYD plans car production in France to boost its push into the European market",
-   "link": "https://www.euronews.com/2026/11/25/byd-plans-car-production-in-france-to-boost-its-push-into-the-european-market",
-   "snippet": "BYD has entered exclusive talks to buy Ineos Automotive's Hambach plant in Moselle. The deal could let the top electric carmaker build in France and boost its European presence.",
-   "datum": 1795592509000
-  },
-  {
-   "id": "euronews-1al5ue",
-   "sourceId": "euronews",
-   "titel": "Spain's economy is booming. Why are real wages still below their 2009 peak?",
-   "link": "https://www.euronews.com/2026/11/25/spains-economy-is-booming-why-are-real-wages-still-below-their-2009-peak",
-   "snippet": "Spain's economy is forecast to grow more than twice as fast as the eurozone's this year, but average pay still buys less than it did in 2009. Rising housing and food costs are putting household budgets under pressure ahead of Sunday's election.",
-   "datum": 1795590625000
-  },
-  {
-   "id": "sifted-1wfvplg",
-   "sourceId": "sifted",
-   "titel": "25 biotech startups to watch, according to VCs",
-   "link": "https://sifted.eu/articles/25-biotech-startups-to-watch-according-to-vcs/",
-   "snippet": "",
-   "datum": 1795582847000
-  },
-  {
-   "id": "sifted-15tdtel",
-   "sourceId": "sifted",
-   "titel": "How to build an AI-native VC fund",
-   "link": "https://sifted.eu/articles/how-to-build-an-ai-native-vc-fund/",
-   "snippet": "",
-   "datum": 1795582806000
-  },
-  {
-   "id": "bbc-1p2umwl",
-   "sourceId": "bbc",
-   "titel": "Why tiny cars are taking off across Europe",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-   "snippet": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
-   "datum": 1795566845000
-  },
-  {
-   "id": "nikkei-s7xuh",
+   "id": "nikkei-cbv4a1",
    "sourceId": "nikkei",
-   "titel": "Taiwan votes for thousands of officials with all eyes on Taipei mayor races",
-   "link": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races",
+   "titel": "From family noodle stall to three Michelin stars",
+   "link": "https://asia.nikkei.com/life-arts/life/eat-drink/from-family-noodle-stall-to-three-michelin-stars",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-nqelad",
+   "sourceId": "nikkei",
+   "titel": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-1t2cp0m",
+   "sourceId": "nikkei",
+   "titel": "Who benefits most from Singapore's Saudi oil deal?",
+   "link": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-114z7zt",
+   "sourceId": "nikkei",
+   "titel": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+   "link": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-14tgyx0",
+   "sourceId": "nikkei",
+   "titel": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal",
+   "link": "https://asia.nikkei.com/business/materials/mitsubishi-corp.-sidesteps-china-risk-with-uzbekistan-tungsten-deal",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-12chl5k",
+   "sourceId": "nikkei",
+   "titel": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+   "link": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-mb24uf",
+   "sourceId": "nikkei",
+   "titel": "Through the Lens: Taiwan's democratic spectacle",
+   "link": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-jp1424",
+   "sourceId": "nikkei",
+   "titel": "Conservatives wipe out Labor in Australian state election",
+   "link": "https://asia.nikkei.com/politics/conservatives-wipe-out-labor-in-australian-state-election",
+   "snippet": "",
+   "datum": 0
+  },
+  {
+   "id": "nikkei-1qj72iz",
+   "sourceId": "nikkei",
+   "titel": "Japan looks to space for security with defense force update",
+   "link": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update",
    "snippet": "",
    "datum": 0
   },
@@ -1944,70 +2024,6 @@
    "link": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-how-will-the-global-chip-game-unfold-in-2027",
    "snippet": "",
    "datum": 0
-  },
-  {
-   "id": "nikkei-ua9jfe",
-   "sourceId": "nikkei",
-   "titel": "Australian LNG exporters must reserve some supply to lower domestic prices",
-   "link": "https://asia.nikkei.com/business/energy/australian-lng-exporters-must-reserve-some-supply-to-lower-domestic-prices",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-102lj81",
-   "sourceId": "nikkei",
-   "titel": "New Zealand ruling coalition misses majority as election results announced",
-   "link": "https://asia.nikkei.com/politics/new-zealand-ruling-coalition-misses-majority-as-election-results-announced",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-10wpo3c",
-   "sourceId": "nikkei",
-   "titel": "Indonesia fund Danantara's debut report spurs doubts over sweeping mandate",
-   "link": "https://asia.nikkei.com/economy/indonesia-fund-danantara-s-debut-report-spurs-doubts-over-sweeping-mandate",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-17zg9w5",
-   "sourceId": "nikkei",
-   "titel": "In Focus: Hokkaido's Hakodate attracts tourists as local population shrinks",
-   "link": "https://asia.nikkei.com/photos/in-focus-hokkaido-s-hakodate-attracts-tourists-as-local-population-shrinks",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-4e4zro",
-   "sourceId": "nikkei",
-   "titel": "Bosch rises in India as tough regulations require more complex auto parts",
-   "link": "https://asia.nikkei.com/business/automobiles/bosch-rises-in-india-as-tough-regulations-require-more-complex-auto-parts",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-ih00jw",
-   "sourceId": "nikkei",
-   "titel": "Humanoids beware! Japan prefers smarter factory machines",
-   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/humanoids-beware!-japan-prefers-smarter-factory-machines",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-1dd38sd",
-   "sourceId": "nikkei",
-   "titel": "Cathay reinforces position in Asian hub fight as parent Swire cashes in",
-   "link": "https://asia.nikkei.com/business/transportation/cathay-reinforces-position-in-asian-hub-fight-as-parent-swire-cashes-in",
-   "snippet": "",
-   "datum": 0
-  },
-  {
-   "id": "nikkei-14plnnx",
-   "sourceId": "nikkei",
-   "titel": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants",
-   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-data-centers-for-anthropic-other-ai-players-near-power-plants",
-   "snippet": "",
-   "datum": 0
   }
  ],
  "status": {
@@ -2015,120 +2031,119 @@
    "ok": false,
    "aantal": 0,
    "fout": "HTTP 404",
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "tijd-ond": {
    "ok": true,
    "aantal": 10,
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "lecho": {
    "ok": true,
    "aantal": 10,
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "vrt": {
    "ok": true,
    "aantal": 30,
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "sifted": {
    "ok": true,
-   "aantal": 17,
-   "at": 1795825028313
+   "aantal": 11,
+   "at": 1795911051437
   },
   "techeu": {
    "ok": false,
    "aantal": 0,
    "fout": "HTTP 403",
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "eustartups": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "HTTP 403",
-   "at": 1795825028313
+   "ok": true,
+   "aantal": 9,
+   "at": 1795911051437
   },
   "ecb": {
    "ok": true,
-   "aantal": 5,
-   "at": 1795825028313
+   "aantal": 4,
+   "at": 1795911051437
   },
   "euronews": {
    "ok": true,
-   "aantal": 19,
-   "at": 1795825028313
+   "aantal": 15,
+   "at": 1795911051437
   },
   "dw": {
    "ok": true,
-   "aantal": 5,
-   "at": 1795825028313
+   "aantal": 3,
+   "at": 1795911051437
   },
   "guardian": {
    "ok": true,
-   "aantal": 7,
-   "at": 1795825028313
+   "aantal": 30,
+   "at": 1795911051437
   },
   "bbc": {
    "ok": true,
-   "aantal": 27,
-   "at": 1795825028313
+   "aantal": 25,
+   "at": 1795911051437
   },
   "economist": {
    "ok": true,
-   "aantal": 4,
-   "at": 1795825028313
+   "aantal": 3,
+   "at": 1795911051437
   },
   "nyt": {
    "ok": true,
-   "aantal": 30,
-   "at": 1795825028313
+   "aantal": 28,
+   "at": 1795911051437
   },
   "cnbc": {
    "ok": true,
-   "aantal": 4,
-   "at": 1795825028313
+   "aantal": 2,
+   "at": 1795911051437
   },
   "techcrunch": {
    "ok": false,
    "aantal": 0,
    "fout": "HTTP 403",
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "crunchbase": {
    "ok": true,
-   "aantal": 2,
-   "at": 1795825028313
+   "aantal": 0,
+   "at": 1795911051437
   },
   "mittr": {
    "ok": true,
-   "aantal": 8,
-   "at": 1795825028313
+   "aantal": 5,
+   "at": 1795911051437
   },
   "fed": {
    "ok": true,
-   "aantal": 2,
-   "at": 1795825028313
+   "aantal": 0,
+   "at": 1795911051437
   },
   "nikkei": {
    "ok": true,
    "aantal": 30,
-   "at": 1795825028313
+   "at": 1795911051437
   },
   "scmp": {
    "ok": true,
-   "aantal": 30,
-   "at": 1795825028313
+   "aantal": 28,
+   "at": 1795911051437
   },
   "row": {
    "ok": true,
-   "aantal": 1,
-   "at": 1795825028313
+   "aantal": 0,
+   "at": 1795911051437
   },
   "techcabal": {
    "ok": true,
    "aantal": 10,
-   "at": 1795825028313
+   "at": 1795911051437
   }
  }
 }
