@@ -1,262 +1,280 @@
 {
- "gemaaktOp": 1795914595814,
+ "gemaaktOp": 1796001000610,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-tijd-ond-1ijubsf",
-   "titel": "CVC en Apollo strijden om deel van Belfius",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "hoog",
-   "watGebeurt": "De investeringsgroepen CVC en Apollo staan tegenover elkaar in de laatste fase van de gedeeltelijke privatisering van Belfius. Dat meldt De Tijd. Volgende week wordt een beslissing verwacht. De federale regering kan de operatie ook nog stopzetten.",
-   "waaromBelangrijk": "Belfius is een grote Belgische bank in handen van de overheid. Wie een deel koopt, krijgt mogelijk invloed op hoe de bank kredieten verleent en waar ze op mikt.",
-   "impactVoorJou": "Op korte termijn verandert er voor jou weinig. Op langere termijn kan een private-equity-aandeelhouder, een investeerder die bedrijven koopt om ze winstgevender te maken, de koers van de bank bijsturen, ook tegenover kmo's en starters die bij Belfius lenen.",
-   "kansen": [],
-   "kanttekening": "De informatie komt van De Tijd, op basis van bronnen. Of de verkoop doorgaat, is nog niet zeker.",
-   "itemIds": [
-    "tijd-ond-1ijubsf",
-    "lecho-122ytzi"
-   ]
-  },
-  {
-   "id": "s1-tijd-ond-1ijucmn",
-   "titel": "Cyberaanval op recyclageparken treft mogelijk 120 gemeenten",
-   "categorie": "tech",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Er zijn meer gemeenten getroffen door een hacking bij recyclageparken dan de 86 waarvan eerder sprake was. Volgens Geert Baudewijns, CEO van cybersecuritybedrijf Secutec, zullen het er meer dan 120 zijn.",
-   "waaromBelangrijk": "Eén aanval op een gedeelde leverancier raakt meteen tientallen lokale besturen. Dat toont hoe kwetsbaar gemeenten zijn die op dezelfde software of dienstverlener steunen.",
-   "impactVoorJou": "Gemeenten en kleinere organisaties hebben vaak weinig eigen beveiligingskennis. Dat zou een markt kunnen zijn voor wie eenvoudige, betaalbare beveiliging voor de publieke sector aanbiedt.",
-   "kansen": [
-    "Beveiligingsaudits van leveranciers voor lokale besturen, als gedeelde dienst voor meerdere gemeenten tegelijk.",
-    "Een draaiboek-als-dienst dat kleine organisaties helpt snel te herstellen na een aanval."
-   ],
-   "kanttekening": "Het aantal van meer dan 120 is een schatting van de CEO van een beveiligingsbedrijf.",
-   "itemIds": [
-    "tijd-ond-1ijucmn"
-   ]
-  },
-  {
-   "id": "s2-tijd-ond-1ijubse",
-   "titel": "Chinese auto's leveren schatkist tot 1 miljard euro per jaar op",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Ondanks de Europese importheffingen gaat de opmars van Chinese automerken door. De Vlaamse havens, de grootste toegangspoort van Europa, staan vol met tienduizenden Chinese wagens. Die invoer levert de schatkist volgens De Tijd al tot 1 miljard euro per jaar op.",
-   "waaromBelangrijk": "Chinese merken winnen terrein in Europa, en Vlaamse havens spelen daarin een centrale rol. Heffingen remmen die opmars blijkbaar niet af.",
-   "impactVoorJou": "Meer Chinese wagens betekent meer concurrentie en mogelijk lagere prijzen. Rond de havens kan ook vraag ontstaan naar logistiek, opslag en dienstverlening voor nieuwe automerken.",
-   "kansen": [
-    "Diensten voor Chinese automerken die de Europese markt betreden: dealernetwerk, onderhoud of klantenservice.",
-    "Logistieke software voor het beheer van grote voorraden wagens in havens."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "tijd-ond-1ijubse"
-   ]
-  },
-  {
-   "id": "s3-lecho-122yuog",
-   "titel": "Google zet bouw van derde datacenter stil",
-   "categorie": "tech",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Google zegt dat het de bouw van zijn derde datacenter heeft opgeschort. Volgens Greenpeace heeft het techbedrijf geen geldige vergunning voor de werf. Er loopt een beroep bij de Raad van State.",
-   "waaromBelangrijk": "Datacenters zijn cruciaal voor AI en clouddiensten, maar botsen steeds vaker op vergunningen, energie en milieubezwaren.",
-   "impactVoorJou": "De vraag naar rekenkracht groeit, terwijl de bouw ervan moeilijker wordt. Dat kan kansen geven aan wie datacenters zuiniger of beter inpasbaar maakt.",
-   "kansen": [
-    "Diensten die vergunningsdossiers voor zware infrastructuur sneller en sterker maken.",
-    "Hergebruik van restwarmte van datacenters voor buurten of bedrijven."
-   ],
-   "kanttekening": "Dat er geen geldige vergunning is, is de stelling van Greenpeace. De zaak ligt nog bij de Raad van State.",
-   "itemIds": [
-    "lecho-122yuog"
-   ]
-  },
-  {
-   "id": "s4-lecho-122xenh",
-   "titel": "Private equity koopt kleine opticiens op",
-   "categorie": "startups",
-   "regio": "belgie",
-   "belang": "laag",
-   "watGebeurt": "Drie investeringsgroepen hebben in enkele jaren meer dan zeventig optiekzaken in België gekocht. Vergrijzing, verziendheid en schermgebruik maken de vooruitzichten in de sector gunstig, schrijft L'Echo.",
-   "waaromBelangrijk": "Dit is een bekend patroon: investeerders kopen veel kleine zelfstandige zaken op en bundelen ze tot een groep. Dat verandert hoe een hele sector werkt.",
-   "impactVoorJou": "Hetzelfde opkoopmodel kan in andere versnipperde sectoren opduiken, zoals tandartsen of dierenartsen. Voor een starter kan het interessant zijn om software of diensten te bouwen voor zulke groeiende ketens.",
-   "kansen": [
-    "Software die tientallen overgenomen zaken samen beheert: voorraad, planning en klantgegevens.",
-    "Een opvolgingsplatform dat zelfstandigen helpt hun zaak te verkopen."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "lecho-122xenh"
-   ]
-  },
-  {
-   "id": "s5-tijd-ond-1ijucnd",
-   "titel": "Europa wil strengere CO₂-regel voor stekkerhybrides uitstellen",
-   "categorie": "beleid",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "De Europese Commissie wil een strengere CO₂-berekening voor bepaalde plug-inhybrides uitstellen tot 2030. Die regel zou normaal op 29 november ingaan.",
-   "waaromBelangrijk": "De berekening bepaalt hoe groen stekkerhybrides op papier zijn. Uitstel geeft autobouwers meer ademruimte, maar vertraagt de druk richting volledig elektrisch.",
-   "impactVoorJou": "Beleid rond auto's schuift vaak op, wat planning lastig maakt voor bedrijven. Wie in mobiliteit wil ondernemen, doet er goed aan niet op één deadline te gokken.",
-   "kansen": [],
-   "kanttekening": "Het gaat om een voorstel van de Commissie; of het uitstel er definitief komt, staat niet in het bericht.",
-   "itemIds": [
-    "tijd-ond-1ijucnd"
-   ]
-  },
-  {
-   "id": "s6-euronews-ht6pyf",
-   "titel": "S&P zet vooruitzicht voor Frankrijk op negatief",
+   "id": "s0-euronews-ht6pyf",
+   "titel": "S&P zet vooruitzicht voor Franse kredietwaardigheid op negatief",
    "categorie": "economie",
    "regio": "europa",
    "belang": "hoog",
-   "watGebeurt": "Ratingbureau S&P Global houdt de kredietscore van Frankrijk op A+, maar verlaagt het vooruitzicht van stabiel naar negatief. De Franse minister van Economie noemt dat een heel duidelijk signaal dat het land een begroting nodig heeft.",
-   "waaromBelangrijk": "Een negatief vooruitzicht betekent dat een verlaging van de kredietscore later mogelijk is. Dat kan lenen duurder maken voor een van de grootste economieën van de eurozone.",
-   "impactVoorJou": "Frankrijk is een belangrijke buur en handelspartner. Hogere rentes daar kunnen doorwerken in de hele eurozone, ook in de kosten van financiering voor bedrijven.",
-   "kansen": [],
-   "kanttekening": "De kredietscore zelf blijft ongewijzigd; enkel het vooruitzicht verandert.",
+   "watGebeurt": "Ratingbureau S&P Global houdt de kredietscore van Frankrijk op A+, maar verlaagt het vooruitzicht van stabiel naar negatief. De Franse minister van Economie noemt dat een waarschuwing en een duidelijk signaal dat het land een begroting moet hebben.",
+   "waaromBelangrijk": "Een negatief vooruitzicht betekent dat een echte verlaging van de score later kan volgen. Dat kan lenen duurder maken voor een van de grootste economieën van de eurozone.",
+   "impactVoorJou": "Als de Franse overheid duurder moet lenen, kan dat via hogere rentes ook bedrijven en buurlanden raken. Voor een startup kan het klimaat voor kapitaal in Europa daardoor voorzichtiger worden.",
+   "kansen": [
+    "Eenvoudige tools die kmo's tonen hoe renteschommelingen hun leningen en cashflow beïnvloeden"
+   ],
+   "kanttekening": "Het gaat om een vooruitzicht, niet om een verlaging van de score zelf.",
    "itemIds": [
     "euronews-ht6pyf"
    ]
   },
   {
-   "id": "s7-dw-1o7eb7i",
-   "titel": "Luchtvaartmaatschappij Norse Atlantic failliet door brandstofkosten",
+   "id": "s1-bbc-kasufu",
+   "titel": "IEA waarschuwt: strenge winter kan energieprijzen in Europa nog opdrijven",
    "categorie": "economie",
    "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "De Noorse lagekostenmaatschappij Norse Atlantic heeft het faillissement aangevraagd. Ze bestond pas enkele jaren en had moeite om winst te maken. De stijging van de kerosineprijzen door de oorlog in Iran gaf de doodsteek.",
-   "waaromBelangrijk": "Hoge energieprijzen door de oorlog in Iran treffen bedrijven met dunne marges het eerst. In het VK stijgen de energiefacturen in januari ook sterk.",
-   "impactVoorJou": "Dit toont hoe kwetsbaar een bedrijfsmodel is dat afhangt van één grote kostenpost. Als ondernemer loont het om na te denken hoe je zulke schokken opvangt.",
-   "kansen": [
-    "Tools die kleine bedrijven helpen energie- en brandstofkosten in te dekken of te voorspellen."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "dw-1o7eb7i"
-   ]
-  },
-  {
-   "id": "s8-euronews-1vr7ykt",
-   "titel": "EU en Indonesië sluiten handelsakkoord",
-   "categorie": "beleid",
-   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Na tien jaar onderhandelen hebben de EU en Indonesië vorige week een handelsakkoord getekend. Volgens de Indonesische minister van Economische Zaken Airlangga Hartarto brachten de Amerikaanse importheffingen beide partijen dichter bij elkaar. Hij verwacht dat de handel binnen drie jaar met 50 procent stijgt.",
-   "waaromBelangrijk": "Door de Amerikaanse heffingen zoeken Europa en andere landen nieuwe handelspartners. Indonesië is een grote, groeiende markt in Zuidoost-Azië.",
-   "impactVoorJou": "Een handelsakkoord kan export naar en import uit Indonesië makkelijker en goedkoper maken. Dat kan een markt openen die weinig Europese starters nu in het vizier hebben.",
+   "watGebeurt": "Een strenge winter in Europa kan de energieprijzen nog hoger duwen, waarschuwt Fatih Birol, topman van het Internationaal Energieagentschap. Volgens hem is het onmogelijk dat het energiesysteem terugkeert naar hoe het was voor de oorlog.",
+   "waaromBelangrijk": "Energieprijzen wegen op de kosten van bedrijven en gezinnen. Als het oude prijsniveau niet terugkomt, moeten bedrijven daar structureel rekening mee houden.",
+   "impactVoorJou": "Hoge energieprijzen kunnen bepaalde businessmodellen onrendabel maken en andere net interessant. Wie een startup plant, doet er goed aan energie als vaste, hoge kost in te rekenen.",
    "kansen": [
-    "Begeleiding voor Europese kmo's die naar Indonesië willen exporteren.",
-    "Import van Indonesische producten die door lagere tarieven concurrerender worden."
+    "Diensten die kmo's helpen hun energieverbruik te meten en te verlagen",
+    "Slimme sturing van verwarming en verbruik op basis van prijzen"
    ],
-   "kanttekening": "De groei van 50 procent is een verwachting van de Indonesische minister.",
+   "kanttekening": "Het is een waarschuwing over wat kan gebeuren, geen voorspelling met cijfers.",
    "itemIds": [
-    "euronews-1vr7ykt"
+    "bbc-kasufu"
    ]
   },
   {
-   "id": "s9-scmp-6pq8hf",
-   "titel": "Chinese bouwmachinereuzen zetten in op zelfrijdende elektrische vloten",
+   "id": "s2-scmp-6a99qd",
+   "titel": "Chinese chipverpakker Xinde wil kloof met Taiwan dichten",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "XCMG en Sany, de twee grootste Chinese bouwmachinebouwers, zetten sterker in op automatisering om hun verkoop in het buitenland op te drijven. Ze zetten zelfrijdende, elektrische vloten in en steunen daarbij op de volledige Chinese toeleveringsketen en vooruitgang in robotica.",
-   "waaromBelangrijk": "China probeert niet alleen met lage prijzen, maar ook met technologie de wereldmarkt van zware machines te veroveren.",
-   "impactVoorJou": "Europese bouwmachinebouwers kunnen meer druk voelen. Tegelijk kan er vraag ontstaan naar diensten rond zelfrijdende machines, zoals veiligheid, opleiding en onderhoud.",
+   "watGebeurt": "Xinde Semiconductor, een Chinees bedrijf dat chips verpakt, maakte een sterke beursstart in Hongkong. Het aandeel steeg meer dan 28 procent. Het bedrijf rekent op strengere Amerikaanse exportbeperkingen en de grote vraag naar AI-hardware om de technologische achterstand op Taiwanese marktleiders in te halen.",
+   "waaromBelangrijk": "Chipverpakking is een cruciale stap om chips bruikbaar te maken. Amerikaanse beperkingen duwen China om die schakel zelf uit te bouwen.",
+   "impactVoorJou": "De chipketen splitst zich verder op in blokken. Dat kan voor Europese bedrijven zowel leveringsrisico's als nieuwe niches opleveren.",
    "kansen": [
-    "Software voor veilige samenwerking tussen mensen en zelfrijdende machines op werven.",
-    "Opleidingen voor operatoren die vloten op afstand aansturen."
+    "Advies of software die bedrijven helpt hun chipleveranciers en de risico's daarvan in kaart te brengen"
    ],
-   "kanttekening": "",
+   "kanttekening": "Dat Xinde de kloof met Taiwan kan dichten, is de verwachting van het bedrijf zelf.",
    "itemIds": [
-    "scmp-6pq8hf"
+    "scmp-6a99qd"
    ]
   },
   {
-   "id": "s10-guardian-15svg6i",
-   "titel": "Experts: AI kan versleuteling van banken bedreigen",
+   "id": "s3-techcabal-1gmsidu",
+   "titel": "Vodacom wil AI-infrastructuur bouwen in Kenia, maar de vraag is onzeker",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Volgens experts zitten AI-bedrijven mogelijk op onthullingen die een hoeksteen van de beveiliging van banken en overheden kunnen verstoren, mogelijk al binnen enkele maanden. AI zou wiskundige problemen hebben gekraakt die aan de basis liggen van versleuteling. Onder meer computerwetenschapper Scott Aaronson wordt geciteerd.",
-   "waaromBelangrijk": "Versleuteling beschermt betalingen, bankgegevens en overheidscommunicatie. Als die basis wankelt, moet veel infrastructuur worden vervangen.",
-   "impactVoorJou": "Of dit klopt, is nog onzeker. Maar de overstap naar nieuwe, sterkere versleuteling zou voor veel bedrijven een groot project kunnen worden.",
+   "watGebeurt": "Telecombedrijf Vodacom wil datacenters bouwen in Kenia om de AI-infrastructuur van het land uit te bouwen. Volgens TechCabal heeft dat plan een vraagprobleem: het is niet duidelijk wie ervoor zal betalen.",
+   "waaromBelangrijk": "Afrika wil niet afhankelijk blijven van datacenters elders. Maar zonder genoeg klanten zijn zulke investeringen moeilijk terug te verdienen.",
+   "impactVoorJou": "Dit toont een klassiek probleem: infrastructuur bouwen voor er vraag is. Voor ondernemers in groeimarkten kan net de vraagkant, de toepassingen, de kans zijn.",
    "kansen": [
-    "Diensten die bedrijven helpen in kaart te brengen waar ze kwetsbare versleuteling gebruiken."
+    "AI-toepassingen voor lokale Afrikaanse bedrijven die op lokale datacenters draaien"
    ],
-   "kanttekening": "Dit is een verwachting van experts, gebracht als exclusief bericht door The Guardian. Er is nog niets bevestigd.",
+   "kanttekening": "De analyse van het vraagprobleem komt van één bron.",
    "itemIds": [
-    "guardian-15svg6i"
+    "techcabal-1gmsidu"
    ]
   },
   {
-   "id": "s11-guardian-1mirnp1",
-   "titel": "AI-assistenten zorgen voor chaos bij reservaties in Britse restaurants",
-   "categorie": "tech",
-   "regio": "europa",
-   "belang": "laag",
-   "watGebeurt": "Britse restauranthouders worstelen met een stroom AI-bots die reserveringen maken, nu nieuwe virtuele assistenten in het VK verschijnen. Sommigen keren terug naar de telefoon in plaats van online boeken. Meta zegt dat zijn assistent Muse het leven van gebruikers makkelijker zal maken.",
-   "waaromBelangrijk": "AI-agenten, programma's die zelfstandig taken uitvoeren, beginnen echte bedrijven te raken. Kleine zaken zijn daar vaak niet op voorbereid.",
-   "impactVoorJou": "Als AI-agenten meer boekingen en aankopen doen, hebben bedrijven systemen nodig die met zulke agenten kunnen omgaan. Dat is een opkomende markt.",
-   "kansen": [
-    "Een reservatiesysteem dat AI-agenten herkent en betrouwbare boekingen onderscheidt van spam.",
-    "Een dienst die kleine zaken helpt hun aanbod leesbaar te maken voor AI-assistenten."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "guardian-1mirnp1"
-   ]
-  },
-  {
-   "id": "s12-techcabal-ordxc5",
-   "titel": "Afrikaanse fintech 80eight verwerkt 18 miljoen dollar per maand",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "laag",
-   "watGebeurt": "80eight begon als makelaarskantoor en groeide uit tot een fintech voor grensoverschrijdende betalingen. Het bedrijf, opgericht door twee broers, verwerkt ongeveer 18 miljoen dollar aan transacties per maand.",
-   "waaromBelangrijk": "Grensoverschrijdende betalingen in Afrika zijn traag en duur, wat ruimte geeft aan nieuwe spelers.",
-   "impactVoorJou": "Het verhaal toont hoe een bestaand dienstenbedrijf kan uitgroeien tot een techbedrijf door een probleem van zijn klanten op te lossen. Dat pad kan ook in Europa werken.",
-   "kansen": [
-    "Betaaldiensten voor diaspora en kmo's die handel drijven met Afrika."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "techcabal-ordxc5"
-   ]
-  },
-  {
-   "id": "s13-nyt-1s8zds7",
-   "titel": "Black Friday-uitgaven in de VS stijgen met 5,8 procent",
+   "id": "s4-nyt-1s8zds7",
+   "titel": "Amerikanen geven op Black Friday meer uit, vooral aan tech",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "De verkoop op Black Friday steeg dit jaar met 5,8 procent, zowel online als in winkels. Consumenten gaven veel uit aan technologie, ondanks krappe budgetten. 'Consumenten zijn wel degelijk aan het winkelen', zei de hoofdeconoom van Mastercard.",
-   "waaromBelangrijk": "De Amerikaanse consument is een motor van de wereldeconomie. Sterke uitgaven wijzen erop dat de vraag ondanks inflatie overeind blijft.",
-   "impactVoorJou": "Weinig directe impact. Het toont wel dat mensen met krappe budgetten toch geld uitgeven aan wat ze echt waardevol vinden.",
-   "kansen": [],
-   "kanttekening": "De cijfers komen van één bron; het bericht vermeldt niet of ze voor inflatie gecorrigeerd zijn.",
+   "watGebeurt": "De verkoop op Black Friday in de VS steeg dit jaar met 5,8 procent, zowel online als in de winkels. Ondanks krappe budgetten gaven consumenten veel uit aan tech. 'Consumenten zijn wel degelijk aan het shoppen', zegt de hoofdeconoom van Mastercard.",
+   "waaromBelangrijk": "De Amerikaanse consument is een motor van de wereldeconomie. Sterke verkopen wijzen erop dat die motor nog draait.",
+   "impactVoorJou": "Wie producten verkoopt, kan hieruit afleiden dat kopers nog geld uitgeven, maar wel selectief. Prijsbewuste consumenten zoeken waar voor hun geld.",
+   "kansen": [
+    "Tools die webwinkels helpen hun aanbod en prijzen af te stemmen op piekmomenten zoals Black Friday"
+   ],
+   "kanttekening": "Het cijfer komt via Mastercard en zegt niets over de winstmarges van winkels.",
    "itemIds": [
     "nyt-1s8zds7"
+   ]
+  },
+  {
+   "id": "s5-nyt-1ddmsrd",
+   "titel": "AI-bedrijven duwen kantoormarkt in Manhattan naar beste jaar sinds 2000",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "De AI-boom is op weg om de kantoormarkt van Manhattan naar haar sterkste jaar sinds 2000 te tillen. Nu de vastgoedmarkt krapper wordt, zoeken AI-bedrijven creatieve oplossingen om ruimte te vinden.",
+   "waaromBelangrijk": "AI-geld vloeit niet alleen naar chips en software, maar ook naar de echte economie, zoals kantoren. Dat toont hoe breed de boom is.",
+   "impactVoorJou": "Waar AI-bedrijven zich vestigen, ontstaat vraag naar diensten rond hen. Dat effect zou zich ook in Europese techsteden kunnen voordoen.",
+   "kansen": [
+    "Flexibele kantoorformules op maat van snelgroeiende techteams"
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "nyt-1ddmsrd"
+   ]
+  },
+  {
+   "id": "s6-lecho-122yuog",
+   "titel": "Google zegt bouw van derde datacenter stilgelegd te hebben",
+   "categorie": "tech",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Google zegt dat het de bouw van zijn derde datacenter heeft opgeschort. Volgens Greenpeace heeft het techbedrijf geen geldige vergunning voor de werf. Er loopt een beroep bij de Raad van State.",
+   "waaromBelangrijk": "Grote techinvesteringen botsen steeds vaker op vergunningen en milieubezwaren. Dat kan projecten vertragen.",
+   "impactVoorJou": "Voor wie in België iets wil bouwen of uitbreiden, toont dit hoe belangrijk vergunningen en lokale steun zijn. Juridische onzekerheid kan zelfs grote spelers afremmen.",
+   "kansen": [
+    "Diensten die bedrijven helpen vergunningsdossiers en milieu-impact sneller en beter voor te bereiden"
+   ],
+   "kanttekening": "Dat er geen geldige vergunning is, is de stelling van Greenpeace; de zaak ligt nog bij de Raad van State.",
+   "itemIds": [
+    "lecho-122yuog"
+   ]
+  },
+  {
+   "id": "s7-tijd-ond-1ijucmn",
+   "titel": "Cyberaanval op recyclageparken treft mogelijk 120 gemeenten",
+   "categorie": "tech",
+   "regio": "belgie",
+   "belang": "hoog",
+   "watGebeurt": "Meer gemeenten zijn getroffen door een hacking bij recyclageparken dan de 86 waarvan eerst sprake was. 'We schatten nu dat het er meer dan 120 zullen zijn', zegt Geert Baudewijns, CEO van cybersecuritybedrijf Secutec.",
+   "waaromBelangrijk": "Eén aanval bij een gedeelde dienst kan in één klap veel gemeenten raken. Dat toont hoe kwetsbaar gedeelde systemen zijn.",
+   "impactVoorJou": "Ook kleine organisaties zijn een doelwit, zeker als ze software of leveranciers delen. Wie een bedrijf start, kan cyberveiligheid beter van in het begin meenemen.",
+   "kansen": [
+    "Betaalbare cyberbeveiliging voor lokale besturen en kmo's",
+    "Controle van leveranciers op cyberrisico's"
+   ],
+   "kanttekening": "Het aantal van meer dan 120 gemeenten is een schatting van Secutec.",
+   "itemIds": [
+    "tijd-ond-1ijucmn"
+   ]
+  },
+  {
+   "id": "s8-lecho-122y74j",
+   "titel": "Oprichter van Hexeko start cyberverzekeraar voor kmo's",
+   "categorie": "startups",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Rodolphe Lechat verkocht eerder zijn startup Hexeko en liet die groeien binnen een wereldwijde groep. Nu begint hij opnieuw met Inqase, een cyberverzekering voor kmo's.",
+   "waaromBelangrijk": "Seriële ondernemers die opnieuw starten, kiezen vaak markten met een duidelijke nood. Cyberrisico's bij kmo's zijn zo'n nood.",
+   "impactVoorJou": "Het verhaal toont dat een eerste exit vaak het begin is van een tweede onderneming. Het kan inspireren om te kijken waar verzekering en technologie samenkomen.",
+   "kansen": [
+    "Preventiediensten die kmo's helpen hun cyberrisico en dus hun verzekeringspremie te verlagen"
+   ],
+   "kanttekening": "Het artikel is een portret; cijfers over Inqase ontbreken.",
+   "itemIds": [
+    "lecho-122y74j"
+   ]
+  },
+  {
+   "id": "s9-tijd-ond-1ijucnd",
+   "titel": "Europese Commissie wil strengere CO₂-berekening voor stekkerhybrides uitstellen",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "De Europese Commissie wil de strengere CO₂-berekening voor bepaalde plug-inhybrides uitstellen tot 2030. Die regel zou normaal op 29 november ingaan.",
+   "waaromBelangrijk": "De berekening bepaalt hoe groen stekkerhybrides op papier zijn. Uitstel geeft autobouwers meer ademruimte.",
+   "impactVoorJou": "Voor bedrijfswagens en fiscale voordelen kan zo'n berekening veel uitmaken. Wie in mobiliteit wil ondernemen, volgt zulke regels best op de voet.",
+   "kansen": [
+    "Tools die vlootbeheerders helpen de echte uitstoot en kosten van hun wagens te vergelijken"
+   ],
+   "kanttekening": "Het gaat om een voorstel van de Commissie; of het uitstel er definitief komt, staat niet in het artikel.",
+   "itemIds": [
+    "tijd-ond-1ijucnd"
+   ]
+  },
+  {
+   "id": "s10-euronews-6weyu6",
+   "titel": "Nieuwe Europese Euro 7-norm richt zich op remmen, banden en batterijen",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "laag",
+   "watGebeurt": "Nieuwe auto's moeten voldoen aan de Euro 7-norm, die nu ingaat. De norm verstrengt de regels voor CO₂-uitstoot uit de uitlaat niet, maar richt zich op slijtage van remmen, banden en batterijen.",
+   "waaromBelangrijk": "Vervuiling komt niet alleen uit de uitlaat. Ook elektrische auto's vallen zo onder de regels.",
+   "impactVoorJou": "Nieuwe regels creëren vaak nieuwe markten voor meten en controleren. Dat kan interessant zijn voor wie in automotive of sensoren denkt.",
+   "kansen": [
+    "Sensoren of diensten die slijtage van banden en remmen meten",
+    "Batterijdiagnose voor tweedehandse elektrische auto's"
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "euronews-6weyu6"
+   ]
+  },
+  {
+   "id": "s11-lecho-122ytwu",
+   "titel": "BASF-topman: klimaatneutrale chemie is mogelijk, maar niemand wil ervoor betalen",
+   "categorie": "economie",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "BASF-topman Markus Kamieth wil de transformatie van de Duitse chemiereus versnellen. Het bedrijf zit gekneld tussen goedkope Chinese concurrenten en een krimpende markt. Volgens hem kunnen de 70.000 producten van BASF koolstofneutraal zijn, maar wil niemand ze. Hij vindt dat het Europese klimaatbeleid het nog moeilijker maakt.",
+   "waaromBelangrijk": "De Europese chemie is een basisindustrie, ook in de haven van Antwerpen. Als groene producten geen kopers vinden, staat de vergroening onder druk.",
+   "impactVoorJou": "Dit toont een gat tussen wat technisch kan en wat klanten willen betalen. Wie een groene startup plant, moet goed nadenken over wie echt betaalt.",
+   "kansen": [
+    "Platformen die de meerprijs van groene grondstoffen verdelen over de keten",
+    "Certificering die groene chemie aantoonbaar en verkoopbaar maakt"
+   ],
+   "kanttekening": "Het gaat om de visie van de BASF-topman zelf in een interview.",
+   "itemIds": [
+    "lecho-122ytwu"
    ]
   }
  ],
  "items": [
+  {
+   "id": "euronews-6weyu6",
+   "sourceId": "euronews",
+   "titel": "New cars to comply with European law regulating brakes, tyres and battery wear",
+   "link": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+   "snippet": "The newly implemented Euro 7 standard doesn't tighten carbon emissions regulations from car exhaust but focuses on brakes, tyres and batteries.",
+   "datum": 1795963901000
+  },
+  {
+   "id": "techcabal-1gmsidu",
+   "sourceId": "techcabal",
+   "titel": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+   "link": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
+   "snippet": "Vodacom's plan to build data centres in Kenya has a demand problem.",
+   "datum": 1795961988000
+  },
+  {
+   "id": "scmp-6a99qd",
+   "sourceId": "scmp",
+   "titel": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+   "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+   "snippet": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged more than 28 per c…",
+   "datum": 1795957211000
+  },
+  {
+   "id": "lecho-122y74j",
+   "sourceId": "lecho",
+   "titel": "Des chèques sport aux cyberattaques, la deuxième vie d’entrepreneur de Rodolphe Lechat, le fondateur d’Hexeko",
+   "link": "https://www.lecho.be/r/t/1/id/10706928",
+   "snippet": "Après avoir vendu sa start-up Hexeko et l’avoir fait grandir au sein d'un groupe mondial, Rodolphe Lechat remet le couvert avec Inqase, une assurance cyber pour les PME. Récit d’une trajectoire entrepreneuriale qui mêle grandeurs, erreurs de jeunesse et plaisir de recommencer.",
+   "datum": 1795948130000
+  },
+  {
+   "id": "bbc-kasufu",
+   "sourceId": "bbc",
+   "titel": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "snippet": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "datum": 1795942460000
+  },
+  {
+   "id": "lecho-122ytwu",
+   "sourceId": "lecho",
+   "titel": "Markus Kamieth (BASF): \"Nos 70.000 produits chimiques peuvent être neutres en carbone. Mais personne n'en veut\"",
+   "link": "https://www.lecho.be/r/t/1/id/10707364",
+   "snippet": "Le CEO de BASF, Markus Kamieth, veut accélérer la transformation du géant allemand de la chimie, pris en étau entre des concurrents chinois à bas prix et un marché en recul. À ses yeux, la politique climatique européenne complique encore la donne.",
+   "datum": 1795937120000
+  },
+  {
+   "id": "nyt-1ddmsrd",
+   "sourceId": "nyt",
+   "titel": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+   "snippet": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+   "datum": 1795921598000
+  },
   {
    "id": "nyt-1s8zds7",
    "sourceId": "nyt",
    "titel": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
    "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
    "snippet": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
-   "datum": 1795905839000
-  },
-  {
-   "id": "guardian-15svg6i",
-   "sourceId": "guardian",
-   "titel": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-   "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "snippet": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-emi…",
-   "datum": 1795891042000
+   "datum": 1795905840000
   },
   {
    "id": "tijd-ond-1ijucnd",
@@ -289,152 +307,49 @@
    "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
    "snippet": "Rating agency S&P Global is keeping France's sovereign rating at A+ but downgrading its outlook from stable to negative. The economy minister calls this 'a very clear signal that we must have a budget'.",
    "datum": 1795872155000
-  },
-  {
-   "id": "techcabal-ordxc5",
-   "sourceId": "techcabal",
-   "titel": "How two brothers turned a brokerage business into a cross-border payments fintech",
-   "link": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
-   "snippet": "80eight began as a brokerage firm and is now a cross border fintech that processes approximately $18 million in monthly transactions.",
-   "datum": 1795862544000
-  },
-  {
-   "id": "guardian-1mirnp1",
-   "sourceId": "guardian",
-   "titel": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-   "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "snippet": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to…",
-   "datum": 1795852834000
-  },
-  {
-   "id": "lecho-122ytzi",
-   "sourceId": "lecho",
-   "titel": "Les géants de l'investissement CVC et Apollo se disputent une part de Belfius",
-   "link": "https://www.lecho.be/r/t/1/id/10707391",
-   "snippet": "Les groupes financiers CVC et Apollo se font face dans la dernière ligne droite de la privatisation partielle de Belfius, a appris De Tijd. La décision doit être prise la semaine prochaine. À moins que le gouvernement fédéral ne décide finalement de stopper l'opération.",
-   "datum": 1795849989000
-  },
-  {
-   "id": "scmp-6pq8hf",
-   "sourceId": "scmp",
-   "titel": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
-   "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
-   "snippet": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggernauts could produc…",
-   "datum": 1795849210000
-  },
-  {
-   "id": "tijd-ond-1ijubsf",
-   "sourceId": "tijd-ond",
-   "titel": "Investeringsreuzen CVC en Apollo strijden om stukje Belfius",
-   "link": "https://www.tijd.be/r/t/1/id/10707338",
-   "snippet": "De financiële groepen CVC en Apollo staan tegenover elkaar in de laatste rechte lijn van de gedeeltelijke privatisering van Belfius. Dat vernam De Tijd. Volgende week wordt er witte rook verwacht. Of zal de federale regering beslissen om de operatie stop te zetten.",
-   "datum": 1795838461000
-  },
-  {
-   "id": "lecho-122xenh",
-   "sourceId": "lecho",
-   "titel": "Comment le private equity rachète les petits opticiens partout en Belgique",
-   "link": "https://www.lecho.be/r/t/1/id/10705860",
-   "snippet": "En quelques années, trois groupes d'investissement ont racheté plus d'une septantaine de magasins d'optique en Belgique. Vieillissement, presbytie, écrans… Les perspectives sont favorables dans le secteur et l'opportunité de cession se révèle \"exceptionnelle\" pour ces indépendants. Mais que se passera-t-il lorsque l…",
-   "datum": 1795838449000
-  },
-  {
-   "id": "tijd-ond-1ijubse",
-   "sourceId": "tijd-ond",
-   "titel": "Toestroom Chinese auto’s levert schatkist tot 1 miljard euro per jaar op",
-   "link": "https://www.tijd.be/r/t/1/id/10707337",
-   "snippet": "Alle Europese importheffingen ten spijt, gaat de opmars van automerken uit China door. De Vlaamse havens, de grootste toegangspoort van Europa, staan vol met tienduizenden Chinese wagens. De auto-invoer levert de schatkist al tot 1 miljard euro per jaar op.",
-   "datum": 1795808646000
-  },
-  {
-   "id": "euronews-1vr7ykt",
-   "sourceId": "euronews",
-   "titel": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
-   "link": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
-   "snippet": "US tariffs brought the EU and Indonesia closer, Indonesia's Coordinating Minister for Economic Affairs Airlangga Hartarto said in an exclusive interview with Euronews. After a decade of talks, the two sides signed a deal last week, and the minister expects it to lift trade by 50% in three years.",
-   "datum": 1795789754000
-  },
-  {
-   "id": "dw-1o7eb7i",
-   "sourceId": "dw",
-   "titel": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy.",
-   "datum": 1795789200000
   }
  ],
  "gezienIds": [
-  "nyt-1s8zds7",
-  "vrt-esuqdi",
-  "vrt-bjn7qs",
-  "guardian-8dodng",
-  "vrt-1ne7uzb",
-  "guardian-15svg6i",
-  "nyt-1m4ftju",
-  "vrt-12y852d",
-  "guardian-6b8oft",
-  "tijd-ond-1ijucnd",
-  "nyt-1ddmsrd",
-  "vrt-1bky7rv",
-  "lecho-122yuog",
-  "vrt-1esxr8a",
-  "vrt-anpq4p",
-  "vrt-fxdqrc",
-  "tijd-ond-1ijucmn",
-  "bbc-14jxlc6",
-  "vrt-rfg90d",
-  "vrt-lc599o",
-  "vrt-e71s4p",
-  "vrt-1f10mpd",
-  "guardian-bfrjjg",
-  "euronews-ht6pyf",
-  "guardian-t89wu4",
-  "bbc-u5frxw",
-  "lecho-122yt5f",
-  "bbc-cw8svt",
-  "guardian-14r3vfr",
-  "tijd-ond-1ijucks",
-  "guardian-1t9x8b3",
-  "techcabal-ordxc5",
-  "guardian-jivb6n",
-  "guardian-32mgbk",
-  "lecho-122yunb",
-  "guardian-1mirnp1",
-  "ecb-khkpwd",
-  "bbc-1v0ctw6",
-  "lecho-122ytzi",
-  "guardian-ofqf8k",
-  "guardian-1msfsek",
-  "scmp-6pq8hf",
-  "dw-2knvqa",
-  "lecho-122yt4b",
-  "lecho-122ys6k",
-  "tijd-ond-1ijubsf",
+  "bbc-1d7syk8",
+  "bbc-ibm7gj",
+  "scmp-18f094m",
+  "vrt-r8fir6",
+  "vrt-1w18lgl",
+  "vrt-xss26w",
+  "vrt-12r96md",
+  "vrt-136qjy8",
+  "vrt-1frl6na",
+  "vrt-l496su",
+  "vrt-q8cqrt",
+  "vrt-1wnii3y",
+  "vrt-1qrvlbj",
+  "vrt-k6sdfi",
+  "vrt-1jlw1x3",
+  "lecho-122ys8h",
+  "euronews-6weyu6",
+  "bbc-1xklkxe",
+  "techcabal-1gmsidu",
+  "scmp-6a99qd",
+  "cnbc-sc1meu",
+  "guardian-7fgr5i",
+  "scmp-1itar2x",
   "lecho-122y74j",
-  "lecho-122xenh",
+  "nyt-1vk1uxf",
+  "nyt-1r6il7o",
+  "scmp-mz3u1u",
+  "bbc-kasufu",
+  "bbc-1isjzdk",
   "lecho-122ytwu",
-  "tijd-ond-1iju9cg",
-  "tijd-ond-1ijua16",
-  "lecho-122ytyo",
-  "tijd-ond-1ijtp90",
-  "scmp-ri8qbu",
-  "nyt-1h365va",
-  "nyt-3tmfjw",
-  "cnbc-1li2jl7",
-  "tijd-ond-1ijubtd",
-  "tijd-ond-1ijubse",
-  "nyt-1j88ihm",
-  "tijd-ond-1ijub3m",
-  "euronews-11aeace",
-  "nyt-mlkp57",
-  "bbc-1bnvx02",
-  "nyt-1puhfdu",
-  "nyt-16fkxpa",
-  "nyt-1vy7kzu",
-  "euronews-1vr7ykt",
-  "dw-1o7eb7i",
-  "ecb-1bi3a8",
-  "euronews-1w515yo",
-  "scmp-84vsm8"
+  "bbc-1oot2je",
+  "bbc-lnxsmx",
+  "scmp-47l9fr",
+  "nyt-1ddmsrd",
+  "scmp-pprc43",
+  "nyt-1s8zds7",
+  "nyt-1m4ftju",
+  "tijd-ond-1ijucnd",
+  "lecho-122yuog",
+  "tijd-ond-1ijucmn",
+  "euronews-ht6pyf"
  ]
 }
