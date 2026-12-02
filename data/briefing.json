@@ -1,308 +1,488 @@
 {
- "gemaaktOp": 1796087387120,
+ "gemaaktOp": 1796173843198,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-tijd-ond-1ijudmc",
-   "titel": "Nvidia laat buitenlandse klanten de locatie van AI-chips traceren",
+   "id": "s0-nyt-c94s14",
+   "titel": "Warren Buffett overleden op 96-jarige leeftijd",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Warren Buffett, de bekende belegger en filantroop, is dinsdag overleden. Hij werd 96. Dat meldde Berkshire Hathaway, het investeringsbedrijf dat hij meer dan 50 jaar leidde. Volgens zijn zoon Howard stierf hij vredig.",
+   "waaromBelangrijk": "Buffett, bijgenaamd het 'Orakel van Omaha', was een van de rijkste mensen ter wereld en een voorbeeld voor generaties beleggers en bedrijfsleiders. Hij riep andere miljardairs op om minstens de helft van hun vermogen weg te geven.",
+   "impactVoorJou": "Voor je dagelijkse leven verandert er weinig. Zijn ideeën over geduldig beleggen en het kiezen van bedrijven met een duurzaam voordeel blijven wel bruikbaar als je later zelf een bedrijf opbouwt of investeerders zoekt. Het kan ook interessant zijn om te volgen hoe Berkshire Hathaway zonder hem verder gaat.",
+   "kansen": [
+    "Educatieve tools die beginnende beleggers helpen om eenvoudig en goedkoop te spreiden, in de geest van Buffetts advies over indexfondsen."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "nyt-c94s14",
+    "dw-g7gmbs",
+    "guardian-u3wuug",
+    "bbc-1gor5r2"
+   ]
+  },
+  {
+   "id": "s1-bbc-hndxd3",
+   "titel": "Nvidia-topman Jensen Huang verhoord door Amerikaans Congres",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Nvidia verplicht niet-Amerikaanse cloudbedrijven om de identiteit en locatie van hun AI-chips permanent traceerbaar te maken. De chipmaker neemt ook een chief compliance officer aan, iemand die toeziet op het naleven van regels. Zo antwoordt Nvidia op kritiek dat het de Amerikaanse exportbeperkingen niet goed naleeft.",
-   "waaromBelangrijk": "De strijd om AI-chips tussen de VS en China verschuift van wetten naar technische controle op de chips zelf. Dat kan de standaard worden voor hoe geavanceerde hardware wereldwijd verkocht wordt.",
-   "impactVoorJou": "Wie later een AI-bedrijf bouwt, zou kunnen merken dat toegang tot rekenkracht meer papierwerk en controles vraagt. Compliance rond hardware kan een vaste kost worden voor cloudspelers buiten de VS.",
+   "watGebeurt": "Nvidia-CEO Jensen Huang is dinsdag ondervraagd door twee commissies van het Amerikaanse Congres, achter gesloten deuren. Het gaat over zijn affaire met Alice Huang, een vrouw die Amerikaanse ambtenaren verdenken van spionage voor China. Huang verklaarde dat hij niet denkt dat hij ooit vertrouwelijke informatie aan haar gaf. Een senior Democraat beschuldigde het Witte Huis van een mogelijke doofpot, terwijl president Trump Huang blijft steunen.",
+   "waaromBelangrijk": "Nvidia maakt de chips waarop een groot deel van de AI-sector draait. Twijfel over de veiligheid van die chips raakt aan de handelsoorlog tussen de VS en China en kan leiden tot strengere exportregels.",
+   "impactVoorJou": "Strengere regels rond AI-chips kunnen rekenkracht duurder of moeilijker beschikbaar maken, ook voor Europese startups die AI-diensten bouwen. Het toont ook hoe een persoonlijke kwestie bij één topman een heel bedrijf onder druk kan zetten.",
    "kansen": [
-    "Software die bedrijven helpt aantonen waar hun hardware staat en wie ze gebruikt (exportcompliance als dienst).",
-    "Advies of tools voor Europese cloudaanbieders die aan Amerikaanse traceerregels moeten voldoen."
+    "Tools die bedrijven helpen nagaan waar hun hardware na verkoop terechtkomt, zodat ze exportregels kunnen naleven."
    ],
-   "kanttekening": "Hoe de tracering technisch werkt en wanneer ze ingaat, staat niet in de aangeleverde artikels.",
+   "kanttekening": "De verklaring komt van Huang zelf; de hoorzitting was niet openbaar. De verdenking van spionage komt van Amerikaanse ambtenaren en is niet bewezen.",
    "itemIds": [
-    "tijd-ond-1ijudmc",
-    "nyt-13kl60k"
+    "bbc-hndxd3",
+    "tijd-ond-1ijuf77",
+    "euronews-teslbl",
+    "guardian-20411h",
+    "euronews-1ktaziv"
    ]
   },
   {
-   "id": "s1-nyt-1bknude",
-   "titel": "Nvidia-topman Jensen Huang moet uitleg geven in Amerikaans Congres",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "Jensen Huang, de opnieuw aangestelde CEO van Nvidia, wordt deze week achter gesloten deuren ondervraagd door Amerikaanse parlementsleden. Ze willen weten hoe geavanceerde Nvidia-chips in China terechtkwamen. Volgens The Guardian gaat het ook over zijn banden met een vrouw die ervan verdacht wordt een Chinese inlichtingenbron te zijn.",
-   "waaromBelangrijk": "Nvidia is het belangrijkste bedrijf in de AI-hardware. Druk uit Washington kan leiden tot strengere regels die de hele chipsector raken.",
-   "impactVoorJou": "Dit verhaal is vooral nuttig als achtergrond: geopolitiek bepaalt steeds vaker wie welke technologie mag kopen. Dat kan prijzen en beschikbaarheid van AI-rekenkracht beïnvloeden.",
-   "kansen": [],
-   "kanttekening": "De verdenking rond de vrouw is een beschuldiging en geen bewezen feit. Wat er precies in de hoorzitting gezegd wordt, is nog niet bekend.",
-   "itemIds": [
-    "nyt-1bknude",
-    "guardian-4tq2i7",
-    "bbc-o1yfx5"
-   ]
-  },
-  {
-   "id": "s2-euronews-bvoits",
-   "titel": "EU vraagt VS om Chinese chipregels niet op Europa op te leggen",
-   "categorie": "beleid",
+   "id": "s2-cnbc-nuk0q1",
+   "titel": "Ford stopt met autoproductie in Keulen",
+   "categorie": "economie",
    "regio": "europa",
    "belang": "hoog",
-   "watGebeurt": "EU-handelscommissaris Maroš Šefčovič verdedigt de Europese exportcontroles als effectief en zegt dat er geen lekken zijn. Een Amerikaans wetsvoorstel dreigt met beperkingen die de Nederlandse chipmachinebouwer ASML zouden kunnen raken.",
-   "waaromBelangrijk": "ASML is een van de weinige Europese techbedrijven met een wereldwijd monopolie. Amerikaanse regels kunnen dus direct een Europese sleutelsector treffen.",
-   "impactVoorJou": "Europese technologische onafhankelijkheid wordt een groter beleidsthema. Dat kan op termijn meer steun opleveren voor Europese tech- en hardwarestartups.",
+   "watGebeurt": "De Amerikaanse autobouwer Ford stopt met de productie van auto's in zijn fabriek in Keulen, zijn Europese hoofdvestiging. Daarmee eindigt een geschiedenis van ongeveer 100 jaar autoproductie in Duitsland. Volgens Ford is de site niet rendabel te maken. Ford rekent op kosten tot 2,2 miljard dollar.",
+   "waaromBelangrijk": "Volgens The Guardian speelt de Chinese concurrentie en een tragere overstap naar elektrische auto's mee. Het is een nieuw teken dat de Europese auto-industrie het moeilijk heeft.",
+   "impactVoorJou": "Als ook grote spelers fabrieken sluiten, kan dat toeleveranciers in de hele regio raken, ook in België. Het toont hoe snel een markt kan kantelen als nieuwe concurrenten goedkoper produceren.",
    "kansen": [
-    "Diensten die Europese bedrijven helpen om met uiteenlopende Amerikaanse en Europese exportregels om te gaan."
+    "Omscholingsprogramma's voor ervaren werknemers uit de autosector richting groeisectoren zoals energie of defensie.",
+    "Herbestemming van grote industriële sites voor nieuwe maakbedrijven."
    ],
-   "kanttekening": "Het Amerikaanse voorstel is nog geen wet. Of en hoe het ASML treft, is onzeker.",
+   "kanttekening": "De bronnen verschillen over het aantal banen: CNBC, The Guardian en de titel van L'Echo spreken van 2.300, De Tijd en de tekst van L'Echo van ongeveer 2.500. Volgens De Tijd en L'Echo gaan de banen vanaf 2028 verloren.",
+   "itemIds": [
+    "cnbc-nuk0q1",
+    "bbc-1lsv1go",
+    "guardian-1al0m42",
+    "lecho-122yx67",
+    "tijd-ond-1ijuegi"
+   ]
+  },
+  {
+   "id": "s3-euronews-162py3r",
+   "titel": "EU-quota op Chinese hybride auto's van kracht, merken geven grote kortingen",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Sinds dinsdag gelden in de EU invoerquota voor hybride auto's uit China. Ze volgen op een akkoord met Peking van oktober. Chinese autobouwers verscheepten vlak voordien nog duizenden extra hybrides naar Europa. Om die voorraad kwijt te raken, geven merken als BYD, Geely en Lynk & Co kortingen tot 8.000 euro.",
+   "waaromBelangrijk": "Volgens Euronews bereidt Brussel nog bredere maatregelen voor om de Europese industrie te beschermen tegen een golf Chinese invoer. Handelsbeleid bepaalt dus mee welke auto's je kan kopen en tegen welke prijs.",
+   "impactVoorJou": "Op korte termijn kunnen kopers profiteren van scherpe prijzen, onder meer rond het Autosalon. Op langere termijn kunnen quota de keuze beperken en prijzen hoger houden.",
+   "kansen": [
+    "Vergelijkingsplatformen die tijdelijke kortingsacties en voorraadwagens overzichtelijk maken voor kopers."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "euronews-162py3r",
+    "tijd-ond-1ijuefj"
+   ]
+  },
+  {
+   "id": "s4-tijd-ond-1ijuf81",
+   "titel": "Elia haalt in recordtijd 1,6 miljard euro op",
+   "categorie": "economie",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Elia Group, de beheerder van het Belgische hoogspanningsnet, haalde maandagavond in één nacht ongeveer 1,6 miljard euro vers kapitaal op via de Brusselse beurs. Het orderboek was snel gevuld en de beurskoers steeg dinsdag fors. Het geld moet een deel van een nieuw investeringsplan van 39 miljard euro financieren.",
+   "waaromBelangrijk": "Volgens L'Echo is een operatie van deze omvang ongezien in België. Het toont dat beleggers veel vertrouwen hebben in investeringen in het stroomnet, dat moet groeien voor de energietransitie.",
+   "impactVoorJou": "Een plan van 39 miljard euro betekent jarenlang werk voor bedrijven die het net helpen uitbouwen. Wie een startup in energie of netbeheer overweegt, ziet hier hoe groot de vraag kan worden.",
+   "kansen": [
+    "Software om netaansluitingen, wachtlijsten en netcapaciteit beter te plannen.",
+    "Diensten voor inspectie en onderhoud van hoogspanningsinfrastructuur, bijvoorbeeld met drones of sensoren."
+   ],
+   "kanttekening": "De bronnen geven licht verschillende bedragen (1,625 en 1,63 miljard euro) en tijden: volgens L'Echo was het doel binnen 30 minuten bereikt, volgens De Tijd was het orderboek binnen het uur gevuld.",
+   "itemIds": [
+    "tijd-ond-1ijuf81",
+    "lecho-122yx4e"
+   ]
+  },
+  {
+   "id": "s5-mittr-yiarda",
+   "titel": "Anthropic meldt theoretische zwaktes in versleuteling",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "AI-bedrijf Anthropic heeft nieuwe bevindingen gepubliceerd over cryptografie, de techniek om gegevens te versleutelen. Ze gaan over algoritmes die data moeten beschermen tegen aanvallen met kwantumcomputers. Volgens Anthropic hebben de resultaten geen gevolgen voor de huidige beveiliging, maar roepen ze vragen op over de toekomst. De publicatie volgde op dagen van speculatie over een 'bombshell'-doorbraak.",
+   "waaromBelangrijk": "Versleuteling beschermt betalingen, berichten en bedrijfsdata. Als AI helpt om zwaktes te vinden, moeten beveiligingsnormen mogelijk sneller mee evolueren.",
+   "impactVoorJou": "Voor jou verandert er nu niets. Het kan wel een groeiende markt aankondigen voor bedrijven die hun beveiliging toekomstbestendig willen maken.",
+   "kansen": [
+    "Advies of software die bedrijven helpt in kaart brengen welke versleuteling ze gebruiken en wat ze later moeten vervangen."
+   ],
+   "kanttekening": "MIT Technology Review noemt de doorbraak na de geruchten 'eigenlijk best meevallend'. De inschatting van de gevolgen komt grotendeels van Anthropic zelf.",
+   "itemIds": [
+    "mittr-yiarda",
+    "bbc-1tm065d"
+   ]
+  },
+  {
+   "id": "s6-nyt-1yal340",
+   "titel": "AI-agents kochten amper iets tijdens Black Friday",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "AI-agents, programma's die zelfstandig taken uitvoeren voor hun gebruiker, kochten tijdens de drukste winkelweek van het jaar voor ongeveer 20 miljoen dollar aan producten. Dat blijkt uit nieuwe cijfers waarover The New York Times bericht.",
+   "waaromBelangrijk": "Er wordt veel verwacht van AI die voor jou winkelt, maar het gebruik blijkt voorlopig heel klein. Tussen de belofte van een technologie en wat consumenten echt doen, zit vaak een grote kloof.",
+   "impactVoorJou": "Wie een startup rond AI-agents overweegt, kan hieruit leren dat vertrouwen en gebruiksgemak waarschijnlijk zwaarder wegen dan technische mogelijkheden. Er is mogelijk nog ruimte voor wie de drempel voor consumenten verlaagt.",
+   "kansen": [
+    "Diensten die webwinkels klaarmaken om door AI-assistenten gevonden en gebruikt te worden.",
+    "Tools die consumenten controle en zekerheid geven over wat een AI-agent namens hen koopt."
+   ],
+   "kanttekening": "Het artikel noemt de bron van de cijfers niet in de samenvatting; het gaat om één bron.",
+   "itemIds": [
+    "nyt-1yal340"
+   ]
+  },
+  {
+   "id": "s7-lecho-122yx69",
+   "titel": "Waalse Semactic haalt 2 miljoen euro op om merken zichtbaar te maken in AI-antwoorden",
+   "categorie": "startups",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Het Waalse bedrijf Semactic helpt merken begrijpen waarom AI-assistenten zoals ChatGPT of Gemini hen wel of niet vermelden. Het haalde 2 miljoen euro op. Met dat geld wil het AI-agents in zijn platform inbouwen en sneller groeien in Frankrijk.",
+   "waaromBelangrijk": "Steeds meer mensen zoeken informatie via AI-chatbots in plaats van via zoekmachines. Daardoor ontstaat een nieuwe vorm van online marketing, naast klassieke zoekmachineoptimalisatie.",
+   "impactVoorJou": "Dit toont dat er ook in België jonge bedrijven investeerders vinden met een antwoord op een nieuw probleem dat AI zelf creëert. Elke verschuiving in hoe mensen zoeken of kopen, kan zo een nieuwe markt openen.",
+   "kansen": [
+    "Een gelijkaardige dienst gericht op kleine lokale handelaars of horeca, die zelden een marketingbudget hebben.",
+    "Opleidingen voor marketeers over zichtbaarheid in AI-antwoorden."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "lecho-122yx69"
+   ]
+  },
+  {
+   "id": "s8-techcabal-jsi40g",
+   "titel": "Nigeriaanse Chowdeck haalt 21 miljoen dollar op voor groei in West-Afrika",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Chowdeck heeft 21 miljoen dollar opgehaald in een Series B, een latere financieringsronde voor startups die al groeien. Het bedrijf wil uitbreiden naar meer steden in West-Afrika en zijn quick-commerce laten groeien, het snel leveren van boodschappen en maaltijden.",
+   "waaromBelangrijk": "Afrikaanse steden groeien snel en hebben een jonge bevolking die vertrouwd is met mobiele apps. Investeerders zien daar ruimte voor diensten die in Europa al bestaan.",
+   "impactVoorJou": "Het toont dat bewezen modellen uit Europa of de VS elders nog een grote markt kunnen hebben, als ze aangepast worden aan lokale omstandigheden. Afrika kan een interessante markt zijn om in de gaten te houden.",
+   "kansen": [
+    "Software voor logistiek en routeplanning in steden met minder goed in kaart gebrachte adressen.",
+    "Diensten voor lokale restaurants en winkels om online bestellingen te beheren."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "techcabal-jsi40g"
+   ]
+  },
+  {
+   "id": "s9-euronews-1w2q7j",
+   "titel": "Amerikaanse aandelen worden bijna de klok rond verhandeld",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Vanaf zondag 6 december kunnen Amerikaanse aandelen 23 uur per dag, vijf dagen per week verhandeld worden op Nasdaq, NYSE Arca en andere Amerikaanse beurzen. Dat gebeurt via een nieuwe nachtelijke handelssessie. Volgens Euronews volgt dit op een jaar waarin getokeniseerde markten, die altijd open zijn, de prijzen bepaalden terwijl Wall Street dicht was.",
+   "waaromBelangrijk": "Europese beleggers kunnen zo tijdens hun eigen dag in Amerikaanse aandelen handelen, zonder op de opening van Wall Street te wachten. Het toont ook hoe nieuwe digitale markten de klassieke beurzen onder druk zetten.",
+   "impactVoorJou": "Als je belegt, kan je mogelijk op meer momenten reageren op nieuws. Dat kan ook leiden tot meer impulsieve beslissingen en minder handel in de nachtelijke uren, wat prijzen grilliger kan maken.",
+   "kansen": [
+    "Apps die Europese particuliere beleggers duidelijk uitleggen wat nachtelijke handel betekent en welke risico's eraan hangen."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "euronews-1w2q7j"
+   ]
+  },
+  {
+   "id": "s10-scmp-75n6x8",
+   "titel": "Chinees kankermiddel van Akeso verslaat Keytruda in grote studie",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Het Chinese biotechbedrijf Akeso zag zijn aandeel 31 procent stijgen. Zijn kankermiddel ivonescimab deed het in een grote wereldwijde klinische studie beter dan Keytruda van Merck, het best verkochte kankermiddel ter wereld. Het aandeel van Akeso's Amerikaanse partner verdubbelde bijna.",
+   "waaromBelangrijk": "Chinese biotech werd lang gezien als navolger van Westerse farmabedrijven. Een resultaat als dit suggereert dat China ook in geneesmiddelenonderzoek een rechtstreekse concurrent wordt.",
+   "impactVoorJou": "Innovatie in de gezondheidszorg komt steeds vaker uit Azië. Wie in life sciences wil ondernemen, kan samenwerking met Aziatische partners mogelijk beter niet uitsluiten.",
+   "kansen": [
+    "Diensten die Europese ziekenhuizen of bedrijven helpen om samen te werken met Aziatische biotechpartners."
+   ],
+   "kanttekening": "Het gaat om één studie, beschreven door één bron. Of het middel ook goedgekeurd en breed gebruikt wordt, staat er niet in.",
+   "itemIds": [
+    "scmp-75n6x8"
+   ]
+  },
+  {
+   "id": "s11-scmp-hmmb7h",
+   "titel": "Hongkong haalt 52 miljard dollar op met beursintroducties",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "laag",
+   "watGebeurt": "In de eerste elf maanden van dit jaar haalden bedrijven 407,8 miljard Hongkongse dollar (52 miljard Amerikaanse dollar) op met beursintroducties in Hongkong. Dat is ruim 56 procent meer dan een jaar eerder, volgens dataleverancier Wind. De groei komt vooral van dubbele noteringen: Chinese bedrijven die zowel op het vasteland als in Hongkong naar de beurs gaan.",
+   "waaromBelangrijk": "Hongkong probeert de tweede grootste markt ter wereld voor beursintroducties te worden. Het toont dat Chinese bedrijven nog volop kapitaal ophalen, ondanks de spanningen met de VS.",
+   "impactVoorJou": "Voor jou verandert er weinig. Het is wel nuttige context voor gesprekken over waar groeibedrijven geld ophalen en hoe Azië daarin meetelt.",
+   "kansen": [],
+   "kanttekening": "",
+   "itemIds": [
+    "scmp-hmmb7h"
+   ]
+  },
+  {
+   "id": "s12-vrt-ungt3g",
+   "titel": "Klantgegevens van HEMA gelekt na hack bij leverancier",
+   "categorie": "tech",
+   "regio": "europa",
+   "belang": "laag",
+   "watGebeurt": "Een leverancier van warenhuisketen HEMA in Nederland werd gehackt, waarbij klantgegevens buitgemaakt zijn. Volgens L'Echo gaat het om persoonlijke gegevens van 500.000 klanten. Volgens een woordvoerder ging het enkel om Nederlandse klanten.",
+   "waaromBelangrijk": "Het lek zat niet bij HEMA zelf maar bij een externe leverancier. Bedrijven zijn zo kwetsbaar als de zwakste partner in hun keten.",
+   "impactVoorJou": "Als je later een bedrijf start, ben je ook verantwoordelijk voor de klantgegevens die je partners verwerken. Het loont om daar van bij het begin op te letten.",
+   "kansen": [
+    "Eenvoudige tools waarmee kleine bedrijven de beveiliging van hun leveranciers kunnen nagaan."
+   ],
+   "kanttekening": "Volgens L'Echo zouden de bankgegevens niet getroffen zijn; dat is nog niet volledig bevestigd.",
+   "itemIds": [
+    "vrt-ungt3g",
+    "lecho-122yxzh"
+   ]
+  },
+  {
+   "id": "s13-euronews-bvoits",
+   "titel": "EU vraagt VS om Amerikaanse chipregels niet op Europa toe te passen",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Europees handelscommissaris Maroš Šefčovič verdedigde de Europese exportcontroles op chips naar China als doeltreffend en zei dat er 'geen lekken' zijn. Hij vroeg Washington om zijn regels niet aan Europa op te leggen. Een Amerikaans wetsvoorstel dreigt met beperkingen die het Nederlandse ASML, maker van machines voor chipproductie, kunnen raken.",
+   "waaromBelangrijk": "ASML is een van de belangrijkste technologiebedrijven van Europa. Amerikaanse beperkingen kunnen Europese bedrijven in de chipruzie tussen de VS en China trekken.",
+   "impactVoorJou": "Het toont hoe geopolitiek steeds vaker bepaalt welke technologie waar verkocht mag worden. Voor een startup in hardware of chips kan dat een risico zijn dat je in je plannen moet meenemen.",
+   "kansen": [
+    "Advies of software die technologiebedrijven helpt exportregels uit verschillende landen tegelijk op te volgen."
+   ],
+   "kanttekening": "Het gaat om een wetsvoorstel; of en hoe het wordt aangenomen, is niet zeker.",
    "itemIds": [
     "euronews-bvoits"
-   ]
-  },
-  {
-   "id": "s3-lecho-122ywdt",
-   "titel": "Elia haalt 1,6 miljard euro op voor investeringsplan van 39 miljard",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "hoog",
-   "watGebeurt": "Hoogspanningsnetbeheerder Elia lanceert een kapitaalverhoging van ongeveer 1,625 miljard euro via een versnelde plaatsing bij beleggers. Het geld moet het nieuwe investeringsplan van 39 miljard euro voor de periode 2027-2031 ondersteunen.",
-   "waaromBelangrijk": "Het elektriciteitsnet is de flessenhals voor elektrificatie, datacenters en hernieuwbare energie. Zo'n groot plan toont hoeveel er in het net moet gebeuren.",
-   "impactVoorJou": "Netinvesteringen van deze omvang kunnen jarenlang werk en opdrachten opleveren voor toeleveranciers. Ze kunnen op termijn ook doorwegen op de nettarieven die gezinnen en bedrijven betalen.",
-   "kansen": [
-    "Software om netcapaciteit slimmer te benutten, zoals flexibel verbruik bij bedrijven afstemmen op drukte op het net.",
-    "Diensten voor installateurs en aannemers die aan netprojecten werken, zoals planning of opleiding."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "lecho-122ywdt",
-    "tijd-ond-1ijueb7"
-   ]
-  },
-  {
-   "id": "s4-vrt-uol810",
-   "titel": "Nike sluit akkoord met Belgische fiscus over mogelijk ontdoken belastingen",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Nike heeft een akkoord gesloten met de Bijzondere Belastinginspectie. Het sportmerk zou jarenlang te weinig invoerrechten en btw betaald hebben op producten uit Azië. Fiscus en douane eisten in totaal 1,5 miljard euro.",
-   "waaromBelangrijk": "Het toont dat België grote internationale bedrijven met logistieke centra hier strenger controleert op douane en btw.",
-   "impactVoorJou": "Wie later goederen van buiten de EU invoert, zou dit kunnen zien als waarschuwing: fouten in invoerrechten en btw kunnen jaren later duur uitvallen.",
-   "kansen": [
-    "Tools die kleine webwinkels en importeurs helpen om invoerrechten en btw correct te berekenen."
-   ],
-   "kanttekening": "Hoeveel Nike uiteindelijk betaalt, staat niet in het aangeleverde artikel. Het bericht spreekt van mogelijk ontdoken belastingen.",
-   "itemIds": [
-    "vrt-uol810"
-   ]
-  },
-  {
-   "id": "s5-sifted-vll2er",
-   "titel": "Brits quantumbedrijf Riverlane haalt 140 miljoen dollar op",
-   "categorie": "startups",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Riverlane, dat technologie maakt voor quantumfoutcorrectie, heeft 140 miljoen dollar opgehaald in een Series D-ronde. De ronde werd geleid door Planet First Partners, met steun van Nvidia en AMD. Het bedrijf is daarmee meer dan 1,2 miljard dollar waard.",
-   "waaromBelangrijk": "Foutcorrectie is een van de grootste obstakels om quantumcomputers bruikbaar te maken. Dat chipreuzen als Nvidia en AMD meestappen, wijst op serieuze interesse.",
-   "impactVoorJou": "Het toont dat Europa in quantumtechnologie scale-ups van wereldformaat kan voortbrengen. Deeptech vraagt wel veel kapitaal en lange adem.",
-   "kansen": [
-    "Opleidingen of tools die softwareontwikkelaars voorbereiden op programmeren voor quantumcomputers."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "sifted-vll2er",
-    "techeu-sfggn0"
-   ]
-  },
-  {
-   "id": "s6-tijd-ond-1ijuea5",
-   "titel": "Duitse cyberdienst onderzoekt gerucht over gekraakte RSA-encryptie",
-   "categorie": "tech",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "De Duitse cyberveiligheidsdienst BSI onderzoekt berichten dat een AI-lab de veelgebruikte encryptiemethode RSA-2048 zou hebben gekraakt. Onder meer Elon Musk verspreidde dat gerucht.",
-   "waaromBelangrijk": "RSA beveiligt veel internetverkeer, betalingen en digitale handtekeningen. Als het echt gekraakt is, moet een groot deel van de digitale beveiliging vervangen worden.",
-   "impactVoorJou": "Ook als het gerucht niet klopt, kan het de overstap naar nieuwere encryptie versnellen. Bedrijven zouden meer budget kunnen vrijmaken om hun beveiliging te vernieuwen.",
-   "kansen": [
-    "Diensten die bedrijven helpen in kaart te brengen waar ze oude encryptie gebruiken en hoe ze kunnen overschakelen."
-   ],
-   "kanttekening": "Dit is een gerucht dat nog onderzocht wordt, niet bevestigd.",
-   "itemIds": [
-    "tijd-ond-1ijuea5"
-   ]
-  },
-  {
-   "id": "s7-lecho-122ywcu",
-   "titel": "Anthropic stelt volgend AI-model uit om veiligheidsredenen",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Minder dan twee weken na de beursgang kondigt Anthropic aan dat het volgende AI-model wordt uitgesteld om veiligheidsredenen. De topman pleit voor strengere Amerikaanse wetgeving.",
-   "waaromBelangrijk": "Het is ongewoon dat een pas beursgenoteerd AI-bedrijf een lancering uitstelt. Het toont dat veiligheid in de AI-race een commerciële afweging wordt.",
-   "impactVoorJou": "Wie bouwt op modellen van één aanbieder, kan afhankelijk zijn van diens planning. Spreiden over meerdere modellen kan dat risico beperken.",
-   "kansen": [
-    "Tools waarmee bedrijven makkelijk kunnen wisselen tussen AI-modellen van verschillende aanbieders."
-   ],
-   "kanttekening": "Over welke veiligheidsredenen het precies gaat, staat niet in het aangeleverde artikel.",
-   "itemIds": [
-    "lecho-122ywcu"
-   ]
-  },
-  {
-   "id": "s8-tijd-ond-1ijucr5",
-   "titel": "China haalt VS in bij klinische studies, Europa verliest terrein",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "China onttroont de Verenigde Staten als koploper in klinische studies met experimentele medicijnen. Europa gaat achteruit. Volgens het artikel wordt de volgende generatie medicijnen grotendeels in de VS en China ontwikkeld.",
-   "waaromBelangrijk": "Klinische studies bepalen waar nieuwe medicijnen eerst op de markt komen en waar kennis en jobs in biotech terechtkomen. Ook België heeft een sterke farmasector.",
-   "impactVoorJou": "Voor wie in biotech of gezondheid wil ondernemen, kan samenwerking met Chinese partners belangrijker worden. Tegelijk kan Europa onder druk komen om studies sneller en goedkoper te maken.",
-   "kansen": [
-    "Diensten die Europese ziekenhuizen helpen sneller patiënten te vinden voor klinische studies.",
-    "Software die de administratie van klinische studies in Europa vereenvoudigt."
-   ],
-   "kanttekening": "Het artikel geeft geen cijfers over hoe groot de voorsprong is.",
-   "itemIds": [
-    "tijd-ond-1ijucr5"
-   ]
-  },
-  {
-   "id": "s9-nyt-1o3tkqy",
-   "titel": "Wall Street sluit derde verliesmaand op rij af",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De Amerikaanse beurs verloor voor de derde maand op rij terrein. De S&P 500 had zijn slechtste maand sinds maart, ondanks een herstel in de laatste week. The New York Times wijt dat aan het afbrokkelen van de AI-handel.",
-   "waaromBelangrijk": "Als beleggers minder vertrouwen hebben in AI-bedrijven, kan het moeilijker worden om geld op te halen voor AI-startups.",
-   "impactVoorJou": "Een afkoelende AI-markt zou kunnen betekenen dat investeerders kritischer kijken naar verdienmodellen. Startups die echte omzet tonen, zouden dan in het voordeel zijn.",
-   "kansen": [],
-   "kanttekening": "De uitleg over de AI-handel is de lezing van één krant.",
-   "itemIds": [
-    "nyt-1o3tkqy"
-   ]
-  },
-  {
-   "id": "s10-nyt-mtmee7",
-   "titel": "Chinese auto's zetten de markt in Argentinië op zijn kop",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Dankzij lagere invoertarieven verkopen Chinese autobouwers veel hybride en elektrische wagens in Argentinië. Consumenten betaalden daar voordien veel voor eenvoudige auto's.",
-   "waaromBelangrijk": "Het toont hoe Chinese merken snel opkomende markten veroveren zodra handelsdrempels dalen. Europese en Amerikaanse merken verliezen daar terrein.",
-   "impactVoorJou": "Waar goedkope elektrische auto's snel instromen, ontstaat vraag naar alles errond. Dit is een patroon om ook in andere landen te volgen.",
-   "kansen": [
-    "Laadinfrastructuur of onderhoud van elektrische auto's in opkomende markten waar Chinese merken snel groeien.",
-    "Tweedehandsplatformen of batterijtesten voor elektrische auto's in landen waar die markt nog jong is."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "nyt-mtmee7"
-   ]
-  },
-  {
-   "id": "s11-techcabal-14nqm88",
-   "titel": "Plan voor datacenter tot 1 miljard dollar in Lagos",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "INFRAGORA heeft een voorlopig akkoord getekend met de Lagos Free Zone voor een datacentercampus geschikt voor AI. Het maakt deel uit van een geplande investering van 650 miljoen tot 1 miljard dollar van AFRIDATA in Nigeria. Het project mikt op 100 megawatt reken- en cloudcapaciteit in Lagos en Asaba.",
-   "waaromBelangrijk": "Afrika heeft weinig eigen datacenters. Meer lokale capaciteit kan digitale diensten er sneller en goedkoper maken.",
-   "impactVoorJou": "Nigeria is een van de snelst groeiende techmarkten. Wie daar ooit diensten wil aanbieden, kan baat hebben bij lokale cloudcapaciteit.",
-   "kansen": [
-    "Koeling of energiebeheer voor datacenters in warme klimaten met een onstabiel stroomnet."
-   ],
-   "kanttekening": "Het gaat om een voorlopig akkoord en een voorgestelde investering, nog geen vaststaand project.",
-   "itemIds": [
-    "techcabal-14nqm88"
-   ]
-  },
-  {
-   "id": "s12-bbc-1ciniu4",
-   "titel": "Klanten gebruiken AI-foto's van kapotte spullen om terugbetaling te eisen",
-   "categorie": "tech",
-   "regio": "europa",
-   "belang": "laag",
-   "watGebeurt": "Kleine bedrijven in het Verenigd Koninkrijk krijgen terugbetalingsclaims met door AI gemaakte foto's van kapotte producten. Volgens experts is het voor bedrijven moeilijk om vermoedelijk AI-gebruik aan te kaarten.",
-   "waaromBelangrijk": "Generatieve AI maakt fraude goedkoper en makkelijker. Vooral kleine webwinkels hebben weinig middelen om zich te verdedigen.",
-   "impactVoorJou": "Wie een webshop start, zou retourfraude met valse beelden moeten inrekenen. Het is een concreet probleem waar kleine ondernemers nu last van hebben.",
-   "kansen": [
-    "Een tool voor webwinkels die foto's bij klachten controleert op tekenen van AI-bewerking.",
-    "Een retourproces waarbij klanten foto's live in de app maken in plaats van een bestand te uploaden."
-   ],
-   "kanttekening": "Het artikel geeft geen cijfers over hoe vaak dit voorkomt.",
-   "itemIds": [
-    "bbc-1ciniu4"
-   ]
-  },
-  {
-   "id": "s13-lecho-122yvo3",
-   "titel": "Chinese zelfrijdende bestelwagens halen afval op in Brussel",
-   "categorie": "startups",
-   "regio": "belgie",
-   "belang": "laag",
-   "watGebeurt": "De vzw Stalem, het Chinese bedrijf Neolix en Espaces-Mobilités starten in Brussel een proefproject met zelfrijdende pendelwagens om afval op te halen. Het project loopt in de Zuidwijk.",
-   "waaromBelangrijk": "Het is een zeldzaam praktijkvoorbeeld van autonome voertuigen op de openbare weg in België, en het komt van een Chinese leverancier.",
-   "impactVoorJou": "Steden testen autonome logistiek eerst in afgebakende toepassingen zoals afval. Dat kan een opstap zijn voor andere diensten op korte afstand.",
-   "kansen": [
-    "Diensten rond autonome logistiek in de stad, zoals routeplanning of onderhoud van zelfrijdende voertuigen."
-   ],
-   "kanttekening": "Het gaat om een proefproject. Duur en schaal staan niet in het artikel.",
-   "itemIds": [
-    "lecho-122yvo3"
    ]
   }
  ],
  "items": [
   {
-   "id": "nyt-1o3tkqy",
+   "id": "nyt-c94s14",
    "sourceId": "nyt",
-   "titel": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-   "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-   "snippet": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week.",
-   "datum": 1796072729000
+   "titel": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+   "snippet": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+   "datum": 1796171839000
   },
   {
-   "id": "vrt-uol810",
-   "sourceId": "vrt",
-   "titel": "Nike sluit akkoord met fiscus over mogelijk ontdoken belastingen",
-   "link": "https://vrtnws.be/p.y317v409W",
-   "snippet": "Nike heeft een akkoord gesloten met de Bijzondere Belastinginspectie over mogelijk ontdoken belastingen. Het sportmerk zou jarenlang te weinig invoerrechten en btw betaald hebben op producten uit Azië. De belastinginspectie en de douane eisten in totaal 1,5 miljard euro van het bedrijf, maar over het grootste deel d…",
-   "datum": 1796067191000
+   "id": "dw-g7gmbs",
+   "sourceId": "dw",
+   "titel": "Warren Buffett: Oracle of Omaha dies",
+   "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf",
+   "snippet": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
+   "datum": 1796171160000
   },
   {
-   "id": "nyt-mtmee7",
+   "id": "bbc-1gor5r2",
+   "sourceId": "bbc",
+   "titel": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "snippet": "The US philanthropist nicknamed the \"the Sage of Omaha\" urged fellow billionaires to donate half their wealth.",
+   "datum": 1796170176000
+  },
+  {
+   "id": "guardian-u3wuug",
+   "sourceId": "guardian",
+   "titel": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+   "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+   "snippet": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+   "datum": 1796169962000
+  },
+  {
+   "id": "nyt-1yal340",
    "sourceId": "nyt",
-   "titel": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
-   "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
-   "snippet": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
-   "datum": 1796065972000
+   "titel": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+   "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+   "snippet": "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.",
+   "datum": 1796164075000
   },
   {
-   "id": "lecho-122ywdt",
-   "sourceId": "lecho",
-   "titel": "Elia lance une augmentation de capital d'environ 1,625 milliard d'euros",
-   "link": "https://www.lecho.be/r/t/1/id/10707646",
-   "snippet": "Elia lance une augmentation de capital d’environ 1,625 milliard d’euros via une constitution accélérée de livre d’ordres. L’opération doit soutenir la phase de croissance et le programme d’investissements 2027-2031 du groupe.",
-   "datum": 1796064843000
+   "id": "bbc-hndxd3",
+   "sourceId": "bbc",
+   "titel": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "snippet": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "datum": 1796159426000
   },
   {
-   "id": "tijd-ond-1ijueb7",
+   "id": "tijd-ond-1ijuf77",
    "sourceId": "tijd-ond",
-   "titel": "Elia zoekt 1,6 miljard euro extra kapitaal voor nieuw investeringsplan van 39 miljard",
-   "link": "https://www.tijd.be/r/t/1/id/10707639",
-   "snippet": "De hoogspanningsnetbeheerder Elia Group gaat een nieuwe kapitaalverhoging van 1,625 miljard euro lanceren. Het bedrijf zegt die middelen te zullen gebruiken voor zijn nieuwe investeringsplan van 39 miljard euro voor de komende vijf jaar.",
-   "datum": 1796063425000
+   "titel": "Nvidia-CEO Jensen Huang in Congres: ‘Ik denk niet dat ik ooit vertrouwelijke info aan Alice Huang heb gegeven’",
+   "link": "https://www.tijd.be/r/t/1/id/10707756",
+   "snippet": "Nvidia-CEO Jensen Huang is dinsdag opgeroepen voor een hoorzitting in het Amerikaanse parlement. Hij verklaart dat hij geen gevoelige informatie heeft doorgespeeld aan Alice Huang, de vermeende Chinese spionne met wie hij een affaire had.",
+   "datum": 1796157839000
   },
   {
-   "id": "nyt-1bknude",
-   "sourceId": "nyt",
-   "titel": "Jensen Huang in the Hot Seat",
-   "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-   "snippet": "Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.",
-   "datum": 1796060508000
-  },
-  {
-   "id": "lecho-122ywcu",
+   "id": "lecho-122yxzh",
    "sourceId": "lecho",
-   "titel": "Anthropic temporise dans la course à l'intelligence artificielle",
-   "link": "https://www.lecho.be/r/t/1/id/10707634",
-   "snippet": "Moins de deux semaines après son introduction en Bourse, Anthropic a annoncé le report de son prochain modèle d'intelligence artificielle pour des raisons de sécurité. Son patron plaide pour un durcissement de l'arsenal législatif américain.",
-   "datum": 1796058407000
+   "titel": "Les données d'environ 500.000 clients Hema exposées lors d'un piratage",
+   "link": "https://www.lecho.be/r/t/1/id/10707813",
+   "snippet": "Une cyberattaque visant l'un des fournisseurs de la chaîne de magasins Hema a exposé les données personnelles de 500.000 clients. Leurs données bancaires ne seraient pas compromises.",
+   "datum": 1796153826000
+  },
+  {
+   "id": "vrt-ungt3g",
+   "sourceId": "vrt",
+   "titel": "Klantgegevens HEMA gelekt na hack bij externe leverancier",
+   "link": "https://vrtnws.be/p.LNWGAaM4k",
+   "snippet": "Een van de leveranciers van warenhuisketen HEMA in Nederland is getroffen door een hack, waarbij klantgegevens zijn buitgemaakt. Enkel de gegevens van Nederlandse klanten werden daarbij bemachtigd, zo verduidelijkt een woordvoerder van de warenhuisketen aan Belga.",
+   "datum": 1796152023000
+  },
+  {
+   "id": "tijd-ond-1ijuf81",
+   "sourceId": "tijd-ond",
+   "titel": "Elia tankt in recordtijd 1,6 miljard: 'In uur was orderboek gevuld'",
+   "link": "https://www.tijd.be/r/t/1/id/10707763",
+   "snippet": "Elia Group tekende maandagavond voor een ongeziene krachttoer op de Brusselse beurs. De beheerder van het hoogspanningsnet haalde overnight 1,625 miljard euro vers kapitaal op en zag de beurskoers dinsdag fors stijgen. Achter dat succes zat een minutieuze voorbereiding. 'Financiering is een essentiële activiteit gew…",
+   "datum": 1796147712000
+  },
+  {
+   "id": "euronews-teslbl",
+   "sourceId": "euronews",
+   "titel": "Jensen Huang tells US lawmakers he 'does not believe' he leaked secrets to suspected spy",
+   "link": "https://www.euronews.com/2026/12/01/jensen-huang-tells-us-lawmakers-he-does-not-believe-he-leaked-secrets-to-suspected-spy",
+   "snippet": "A senior Democrat accused the White House of a possible cover-up, while Trump continues to show support for the chipmaker's boss.",
+   "datum": 1796147464000
+  },
+  {
+   "id": "lecho-122yx4e",
+   "sourceId": "lecho",
+   "titel": "\"En 30 minutes, l'objectif était atteint\": retour sur la levée de fonds éclair d'1,6 milliard d'euros d'Elia Group",
+   "link": "https://www.lecho.be/r/t/1/id/10707706",
+   "snippet": "Elia Group a encaissé 1,63 milliard d'euros via une levée de fonds éclair ce lundi afin de financer une partie de son nouveau plan d'investissement de 39 milliards d'euros. Une opération d'une ampleur inédite en Belgique.",
+   "datum": 1796145254000
+  },
+  {
+   "id": "guardian-20411h",
+   "sourceId": "guardian",
+   "titel": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+   "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "snippet": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips Jensen Huang , the CEO of Nvidia , is appearing before two congressional committees on Tuesday in closed-door sessions where he is expected to say that he does not believe he gave confidential or sensitive inf…",
+   "datum": 1796143568000
+  },
+  {
+   "id": "tijd-ond-1ijuefj",
+   "sourceId": "tijd-ond",
+   "titel": "Chinese merken strooien plots met kortingen tot 8.000 euro: 'Condities voor Autosalon worden next level'",
+   "link": "https://www.tijd.be/r/t/1/id/10707680",
+   "snippet": "Chinese automakers verscheepten nog duizenden extra hybrides naar Europa voordat vandaag invoerquota van kracht werden. Om die voorraden kwijt te raken, smijten merken als BYD, Geely en Lynk & Co met kortingen. 'En de condities voor het Autosalon worden next level.'",
+   "datum": 1796140469000
+  },
+  {
+   "id": "cnbc-nuk0q1",
+   "sourceId": "cnbc",
+   "titel": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+   "snippet": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+   "datum": 1796137666000
+  },
+  {
+   "id": "bbc-1lsv1go",
+   "sourceId": "bbc",
+   "titel": "Ford to end car production in Germany after more than 100 years",
+   "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "snippet": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "datum": 1796133249000
+  },
+  {
+   "id": "lecho-122yx69",
+   "sourceId": "lecho",
+   "titel": "Semactic lève 2 millions d’euros pour aider les marques à se faire recommander par les IA",
+   "link": "https://www.lecho.be/r/t/1/id/10707727",
+   "snippet": "La société wallonne Sematic aide les marques à comprendre pourquoi ChatGPT ou Gemini les citent. Avec cette levée de fonds, elle veut intégrer des agents IA à sa plateforme et accélérer en France.",
+   "datum": 1796130672000
+  },
+  {
+   "id": "guardian-1al0m42",
+   "sourceId": "guardian",
+   "titel": "Ford to end car production in Germany after nearly a century",
+   "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "snippet": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta. The US carmaker had cut back production last year, citing weak demand…",
+   "datum": 1796129577000
+  },
+  {
+   "id": "lecho-122yx67",
+   "sourceId": "lecho",
+   "titel": "Ford va arrêter la production de voitures à Cologne d’ici 2028, 2.300 emplois menacés",
+   "link": "https://www.lecho.be/r/t/1/id/10707725",
+   "snippet": "Ford s’apprête à mettre fin à la production automobile sur son principal site européen, à Cologne, rapportent des médias allemands. Environ 2.500 emplois sont ainsi menacés à partir de 2028.",
+   "datum": 1796126995000
+  },
+  {
+   "id": "euronews-162py3r",
+   "sourceId": "euronews",
+   "titel": "EU quotas on hybrid cars come into force following China trade deal",
+   "link": "https://www.euronews.com/2026/12/01/eu-quotas-on-hybrid-cars-come-into-force-following-china-trade-deal",
+   "snippet": "The restrictions follow an October deal with Beijing as Brussels prepares more sweeping trade defence measures to protect European industry from a surge in Chinese imports.",
+   "datum": 1796121706000
+  },
+  {
+   "id": "tijd-ond-1ijuegi",
+   "sourceId": "tijd-ond",
+   "titel": "Ford sluit autofabriek in Keulen, amper drie jaar na miljardeninvestering",
+   "link": "https://www.tijd.be/r/t/1/id/10707692",
+   "snippet": "De Amerikaanse autobouwer Ford stopt met de autoproductie op zijn Europese hoofdvestiging in het Duitse Keulen. Dat kost ongeveer 2.500 mensen hun baan vanaf 2028.",
+   "datum": 1796121246000
+  },
+  {
+   "id": "mittr-yiarda",
+   "sourceId": "mittr",
+   "titel": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will c…",
+   "datum": 1796120716000
+  },
+  {
+   "id": "euronews-1ktaziv",
+   "sourceId": "euronews",
+   "titel": "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
+   "link": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks",
+   "snippet": "Nvidia's reinstated chief executive Jensen Huang is expected on Capitol Hill on Tuesday for the first of two appearances this week as lawmakers probe the potential national security risks of his affair with a woman US officials suspect was spying for China.",
+   "datum": 1796116890000
+  },
+  {
+   "id": "techcabal-jsi40g",
+   "sourceId": "techcabal",
+   "titel": "Chowdeck raises $21 million to accelerate its West African expansion",
+   "link": "https://techcabal.com/2026/12/01/chowdeck-raises-21-million-for-expansion/",
+   "snippet": "Chowdeck has raised $21 million in Series B to expand into more cities across West Africa and grow its quick-commerce business.",
+   "datum": 1796115645000
+  },
+  {
+   "id": "bbc-1tm065d",
+   "sourceId": "bbc",
+   "titel": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "snippet": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "datum": 1796114434000
+  },
+  {
+   "id": "euronews-1w2q7j",
+   "sourceId": "euronews",
+   "titel": "What 23-hour trading of US stocks means for European investors",
+   "link": "https://www.euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors",
+   "snippet": "US stocks are set to trade 23 hours a day, five days a week, on Nasdaq, NYSE Arca and other US exchanges once a new overnight session opens on Sunday 6 December. The change follows a year in which tokenised markets, open around the clock, set prices while Wall Street was closed.",
+   "datum": 1796108488000
+  },
+  {
+   "id": "scmp-hmmb7h",
+   "sourceId": "scmp",
+   "titel": "Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot",
+   "link": "https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot",
+   "snippet": "Driven by a wave of A+H dual listings, total funds raised through initial public offerings (IPOs) in Hong Kong surged more than 56.6 per cent year on year to HK$407.8 billion (US$52 billion) in the first 11 months of the year, according to financial data provider Wind. New listings on the Hong Kong stock exchange ju…",
+   "datum": 1796104811000
+  },
+  {
+   "id": "scmp-75n6x8",
+   "sourceId": "scmp",
+   "titel": "‘Global efficacy’: Akeso’s cancer therapy sends its share price, US partner’s skyrocketing",
+   "link": "https://www.scmp.com/business/china-business/article/3376363/global-efficacy-akesos-cancer-therapy-drives-share-price-us-partners-skyrocketing",
+   "snippet": "Chinese firm Akeso jumped 31 per cent after its flagship cancer therapy outperformed the world’s top-selling cancer drug in a major global clinical trial, nearly doubling its US partner’s shares overnight and boosting sentiment across China’s biotechnology sector. Akeso’s ivonescimab beat Merck’s Keytruda in a large…",
+   "datum": 1796091552000
   },
   {
    "id": "euronews-bvoits",
@@ -311,208 +491,128 @@
    "link": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe",
    "snippet": "EU trade Commissioner Maroš Šefčovič defended the bloc’s “effective” export controls, insisting there was “no leakage”, as a US bill threatens restrictions that could hit Dutch semiconductor equipment giant ASML.",
    "datum": 1796057861000
-  },
-  {
-   "id": "lecho-122yvo3",
-   "sourceId": "lecho",
-   "titel": "Des robovans chinois déployés au cœur de l'économie bruxelloise",
-   "link": "https://www.lecho.be/r/t/1/id/10707594",
-   "snippet": "L'ASBL Stalem, la société chinoise Neolix et Espaces-Mobilités lancent un projet pilote de navettes autonomes à Bruxelles pour la collecte de déchets. Un bond vers l'avenir, en plein quartier du Midi.",
-   "datum": 1796056683000
-  },
-  {
-   "id": "tijd-ond-1ijuea5",
-   "sourceId": "tijd-ond",
-   "titel": "Duitse cyberwaakhond onderzoekt geruchten over gekraakte RSA-encryptie",
-   "link": "https://www.tijd.be/r/t/1/id/10707624",
-   "snippet": "De Duitse cyberveiligheidsdienst BSI onderzoekt berichten dat een AI-lab de veelgebruikte encryptiemethode RSA-2048 zou hebben gekraakt. Onder meer Elon Musk verspreidde dat gerucht.",
-   "datum": 1796055505000
-  },
-  {
-   "id": "nyt-13kl60k",
-   "sourceId": "nyt",
-   "titel": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
-   "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
-   "snippet": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
-   "datum": 1796054928000
-  },
-  {
-   "id": "tijd-ond-1ijudmc",
-   "sourceId": "tijd-ond",
-   "titel": "Nvidia verplicht cloudbedrijven om hun AI-chips te laten traceren",
-   "link": "https://www.tijd.be/r/t/1/id/10707595",
-   "snippet": "Nvidia verplicht niet-Amerikaanse cloudbedrijven om de identiteit en de locatie van hun AI-chips permanent traceerbaar te maken. Zo antwoordt de Amerikaanse chipmaker op de kritiek dat hij de exportbeperkingen op zijn chips niet goed naleeft.",
-   "datum": 1796050290000
-  },
-  {
-   "id": "tijd-ond-1ijucr5",
-   "sourceId": "tijd-ond",
-   "titel": "China nieuwe wereldleider in medicijnenstudies, Europa verliest terrein",
-   "link": "https://www.tijd.be/r/t/1/id/10707484",
-   "snippet": "China onttroont de Verenigde Staten als koploper in klinische studies met experimentele medicijnen. Europa boert achteruit. 'De volgende generatie medicijnen wordt grotendeels ontwikkeld in de VS en in China.'",
-   "datum": 1796042673000
-  },
-  {
-   "id": "guardian-4tq2i7",
-   "sourceId": "guardian",
-   "titel": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-   "link": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
-   "snippet": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelligence asset, amid concerns ove…",
-   "datum": 1796036458000
-  },
-  {
-   "id": "bbc-o1yfx5",
-   "sourceId": "bbc",
-   "titel": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "snippet": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "datum": 1796033830000
-  },
-  {
-   "id": "sifted-vll2er",
-   "sourceId": "sifted",
-   "titel": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-   "link": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-   "snippet": "",
-   "datum": 1796029215000
-  },
-  {
-   "id": "techeu-sfggn0",
-   "sourceId": "techeu",
-   "titel": "Riverlane secures $140M Series D to scale its quantum error correction technology",
-   "link": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/",
-   "snippet": "Quantum error correction (QEC) technology company Riverlanehas raised $140 million in a Series D funding round led by Planet First Partners, bringing its valuation to more than $1.2 billion.The round ...",
-   "datum": 1796029200000
-  },
-  {
-   "id": "techcabal-14nqm88",
-   "sourceId": "techcabal",
-   "titel": "AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project",
-   "link": "https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/",
-   "snippet": "INFRAGORA has signed a preliminary agreement with Lagos Free Zone to develop an AI-ready data centre campus as part of AFRIDATA’s proposed $650 million–$1 billion investment in Nigeria’s digital infrastructure. The project targets 100MW of computing and cloud capacity across Lagos and Asaba, with the first phase exp…",
-   "datum": 1796025384000
-  },
-  {
-   "id": "bbc-1ciniu4",
-   "sourceId": "bbc",
-   "titel": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-   "snippet": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-   "datum": 1796018865000
   }
  ],
  "gezienIds": [
+  "nyt-6ejuzm",
+  "nyt-8ncvjb",
+  "bbc-gz3jmu",
+  "nyt-c94s14",
+  "nyt-1hvo317",
+  "dw-g7gmbs",
+  "bbc-1gor5r2",
+  "guardian-u3wuug",
+  "scmp-17db7nl",
+  "tijd-ond-1iju96t",
+  "nyt-105oj8l",
+  "nyt-8cb9hd",
+  "scmp-1a8s3la",
+  "vrt-k7kegg",
+  "nyt-8sqe90",
+  "nyt-1yal340",
+  "bbc-1qesqs",
+  "nyt-x22t04",
+  "nyt-1t2vjvm",
+  "lecho-122yxzm",
+  "bbc-hndxd3",
+  "vrt-1wiza9t",
+  "scmp-1saar07",
+  "fed-5riq2c",
+  "euronews-128l4mj",
+  "tijd-ond-1ijufxt",
+  "nyt-1866h61",
+  "tijd-ond-1ijuf77",
+  "vrt-t6md8t",
+  "economist-11kgx2f",
+  "nyt-lmoos",
+  "lecho-122yxzj",
+  "vrt-h8rctj",
+  "vrt-1tljpt2",
+  "economist-kjo10u",
+  "vrt-v79i4j",
+  "lecho-122yxzh",
+  "vrt-i1th3o",
+  "vrt-ungt3g",
+  "vrt-amdozu",
+  "guardian-x770xf",
+  "vrt-tg54wo",
+  "vrt-9a3zrp",
+  "cnbc-1j2vywo",
+  "tijd-ond-1ijufws",
+  "vrt-uuypti",
+  "tijd-ond-1ijuf81",
+  "euronews-teslbl",
+  "tijd-ond-1ijuefp",
+  "lecho-122yx90",
+  "lecho-122yx4e",
+  "sifted-1l72hlj",
+  "bbc-gv0htq",
+  "guardian-20411h",
+  "cnbc-1e775e4",
+  "tijd-ond-1ijuf8w",
+  "tijd-ond-1ijuefj",
+  "lecho-122ywhk",
+  "cnbc-nuk0q1",
+  "lecho-122yx73",
+  "mittr-a08js4",
+  "bbc-1q3kgzo",
+  "bbc-1lsv1go",
+  "techcabal-1uctydg",
+  "techcabal-e86w9w",
+  "euronews-2672x5",
+  "techcabal-19q9ymk",
+  "lecho-122yx69",
+  "mittr-8gd9lw",
+  "mittr-3x9ml8",
+  "guardian-1al0m42",
+  "lecho-122yx4b",
+  "lecho-122yx67",
+  "techcabal-1gr34z0",
+  "crunchbase-10elb1",
+  "mittr-os6t99",
+  "bbc-1vv5xbe",
+  "scmp-1dhs4us",
+  "techcabal-16jgdh7",
+  "sifted-1umqdd2",
+  "guardian-1lrupsb",
+  "guardian-8ct960",
+  "scmp-tfutzh",
+  "bbc-1yilwxu",
+  "euronews-162py3r",
+  "tijd-ond-1ijuegi",
+  "tijd-ond-1ijucp9",
+  "mittr-yiarda",
   "bbc-65zvjd",
-  "scmp-1ohhdiy",
-  "nyt-duzcti",
-  "scmp-p4tb66",
-  "vrt-ghi9bz",
-  "nyt-ucph89",
-  "tijd-ond-1ijuecy",
-  "vrt-18j2l7c",
-  "vrt-19mqfu2",
-  "lecho-122ywep",
-  "nyt-9qw0ne",
-  "nyt-1o3tkqy",
+  "scmp-1ujdh6f",
+  "guardian-9yqsq6",
+  "scmp-1kqc7mr",
+  "techcabal-1dgb2m",
+  "euronews-1ktaziv",
+  "techcabal-jsi40g",
+  "bbc-1tm065d",
+  "ecb-vlum12",
+  "techcabal-14pgahu",
+  "techcabal-17nxyol",
+  "euronews-1w2q7j",
+  "scmp-1ty5wkx",
+  "techcabal-xhf47y",
+  "bbc-12tqlpr",
+  "scmp-hmmb7h",
+  "sifted-ca5nm4",
+  "sifted-1o42qul",
+  "sifted-8nvu9b",
+  "scmp-19hzl4n",
+  "scmp-1se2gq6",
+  "guardian-1bzgzdt",
+  "scmp-75n6x8",
   "cnbc-15tajwj",
-  "vrt-126a9m1",
-  "vrt-12l5mz0",
-  "vrt-ztr5no",
-  "vrt-12kxd2k",
-  "nyt-1vk1uxf",
-  "vrt-uol810",
-  "vrt-w2vha2",
   "economist-153ohce",
-  "nyt-32v8sx",
-  "nyt-mtmee7",
-  "vrt-pu0ft7",
-  "lecho-122ywdt",
-  "bbc-bb747y",
-  "tijd-ond-1ijueb7",
-  "bbc-ds8ihk",
-  "vrt-p5hnxr",
   "mittr-omu39f",
-  "vrt-1dnjzyn",
-  "nyt-1bknude",
   "euronews-157f2rp",
-  "tijd-ond-1i2xt16",
-  "lecho-122ywcu",
   "euronews-bvoits",
-  "nyt-1jjxm5g",
+  "guardian-ddeqcc",
   "mittr-1ycuxpz",
-  "lecho-122yvo3",
-  "techeu-th0ykm",
-  "tijd-ond-1ijuea5",
-  "nyt-13kl60k",
-  "tijd-ond-1ijue94",
-  "bbc-38ram8",
-  "guardian-yejyuu",
-  "techeu-eruc1u",
-  "techcabal-gh1js",
-  "bbc-ll1bzd",
-  "techcabal-v6rgqb",
-  "tijd-ond-1ijudmc",
-  "techcabal-1avkku4",
-  "tijd-ond-1ijudlg",
   "ecb-ozxojm",
-  "techcabal-ysssqu",
-  "techeu-4ywosj",
-  "techeu-ft9u8l",
-  "scmp-bu35fv",
-  "mittr-6e6gaa",
-  "techeu-1tjnlsg",
-  "mittr-wu45x1",
-  "euronews-1db0q18",
-  "tijd-ond-1ijucpd",
-  "euronews-1yrxmfn",
-  "techcabal-199vo6",
-  "tijd-ond-1ijucr5",
-  "tijd-ond-1ijudim",
-  "dw-1k24ns9",
-  "scmp-3no4kj",
-  "lecho-122yust",
-  "guardian-17f1k52",
-  "crunchbase-yh3gv1",
-  "techcabal-tfcpvf",
-  "sifted-17cv29k",
-  "lecho-122yvfu",
-  "guardian-4tq2i7",
-  "row-bo8kgm",
-  "scmp-jqmlsu",
-  "techeu-109192f",
-  "techeu-1t8xcua",
-  "techeu-dqk42e",
-  "bbc-o1yfx5",
-  "bbc-1dt5tu0",
-  "nyt-1dmg2au",
-  "nyt-3cxifn",
-  "scmp-112cm70",
-  "techeu-1umtqwo",
-  "ecb-174l7w3",
-  "mittr-qze348",
-  "bbc-ibm7gj",
-  "bbc-1ymmoi1",
-  "scmp-tgxogz",
-  "scmp-yms5jb",
-  "sifted-vll2er",
-  "scmp-1qkn18q",
-  "techeu-sfggn0",
-  "techeu-1rnwzz2",
-  "techeu-19erqla",
-  "scmp-kuloff",
-  "lecho-122yur3",
-  "techcabal-14nqm88",
-  "techcabal-t45l9c",
-  "bbc-1ciniu4",
-  "scmp-454goi",
-  "bbc-jix617",
-  "scmp-raylio",
-  "sifted-1bl5euj",
-  "bbc-1vriz5t",
-  "cnbc-14kp33z",
-  "lecho-122ys8h",
-  "guardian-8x7y5m",
-  "euronews-6weyu6",
-  "techcabal-1gmsidu"
+  "mittr-6e6gaa"
  ]
 }
