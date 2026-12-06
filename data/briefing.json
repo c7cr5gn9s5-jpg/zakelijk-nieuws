@@ -1,261 +1,350 @@
 {
- "gemaaktOp": 1796433021999,
+ "gemaaktOp": 1796519402508,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-bbc-1kadqpd",
-   "titel": "Nvidia-topman Jensen Huang zwaar ondervraagd in Amerikaanse Senaat",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "Nvidia-CEO Jensen Huang werd in de Amerikaanse Senaat ongeveer drie uur lang stevig ondervraagd. Volgens BBC erkende hij dat AI-chips naar China werden gesmokkeld. Senatoren stelden ook vragen over zijn relatie met een vrouw die van spionage voor China wordt beschuldigd en over hoe Nvidia verkoop via Singapore rapporteert. Volgens de South China Morning Post ontbrak een eerdere waarschuwing over Huawei in zijn voorbereide verklaring.",
-   "waaromBelangrijk": "Nvidia levert de chips waarop een groot deel van de AI-sector draait. Twijfel over exportcontroles en bestuur bij dit bedrijf raakt dus de hele AI-keten en de spanning tussen de VS en China.",
-   "impactVoorJou": "Als je later een AI-bedrijf bouwt, kan dit tonen hoe afhankelijk je bent van een handvol chipleveranciers en van geopolitiek. Regels rond wie welke chips mag kopen kunnen strenger worden, ook voor kleinere klanten. Het loont om nu al te begrijpen hoe exportcontroles werken.",
-   "kansen": [
-    "Software die bedrijven helpt nagaan of hun hardware- en softwareleveringen aan exportregels voldoen (compliance voor exportcontrole).",
-    "Diensten die AI-startups helpen hun rekenkracht over meerdere chipleveranciers te spreiden."
-   ],
-   "kanttekening": "De beschuldiging van spionage en de details van de smokkel komen uit lopende onderzoeken en hoorzittingen; er is geen eindoordeel. Verschillende media leggen andere accenten.",
-   "itemIds": [
-    "bbc-1kadqpd",
-    "nyt-feaozb",
-    "euronews-8t3ufs",
-    "scmp-9nmg5b",
-    "lecho-122zkus"
-   ]
-  },
-  {
-   "id": "s1-guardian-1ytc2p8",
-   "titel": "Nvidia stelt kwartaalverslag uit, aandeel en Wall Street zakken",
+   "id": "s0-bbc-uvdi6e",
+   "titel": "Amerikaanse economie verliest onverwacht 6.000 banen in november",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Nvidia meldde vrijdag dat het zijn kwartaalverslag niet tijdig bij de Amerikaanse beurswaakhond indient. Het bedrijf verwijst naar het lopende onderzoek van de raad van bestuur naar CEO Jensen Huang en naar mogelijke kwesties rond exportcontrole. Het aandeel verloor 8 procent tijdens de beursdag en nog 2 procent nabeurs. Ook de bredere Amerikaanse markt ging onderuit, mee door zwakker dan verwachte arbeidsmarktcijfers.",
-   "waaromBelangrijk": "Een uitgesteld kwartaalverslag is voor beleggers een alarmsignaal, zeker bij een van de grootste bedrijven ter wereld. Omdat Nvidia zo zwaar weegt in de beursindexen, trekt het de rest van de markt mee.",
-   "impactVoorJou": "Voor startups kan een nerveuze beurs betekenen dat investeerders voorzichtiger worden met AI-dossiers. Volg je eigen of toekomstige financieringsplannen dus met een slag om de arm. Het toont ook hoe goed bestuur (governance) de waarde van een bedrijf kan maken of breken.",
-   "kansen": [],
-   "kanttekening": "Waarom het verslag precies wordt uitgesteld en hoe lang, is niet duidelijk uit de berichtgeving.",
-   "itemIds": [
-    "guardian-1ytc2p8",
-    "bbc-1k4pyrk",
-    "nyt-19elu5q"
-   ]
-  },
-  {
-   "id": "s2-bbc-uvdi6e",
-   "titel": "VS verliest onverwacht 6.000 banen in november",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "De Amerikaanse economie verloor in november 6.000 banen, terwijl economen 90.000 nieuwe jobs verwachtten. De werkloosheid daalde toch licht tot 4,0 procent. De cijfers van de twee vorige maanden werden samen met 78.000 jobs naar beneden bijgesteld. Volgens de New York Times speelt een krimpende beroepsbevolking mee: er wordt weinig aangeworven, maar er zijn ook minder arbeidskrachten.",
-   "waaromBelangrijk": "Het is de eerste keer sinds juli dat de VS banen verliest, vlak voor een rentebeslissing van de Federal Reserve. Zwakke jobcijfers kunnen de centrale bank richting lagere rente duwen.",
-   "impactVoorJou": "Een krappe arbeidsmarkt met weinig nieuwe jobs is een interessant signaal: werkgevers vinden moeilijk mensen, ook al groeit de economie traag. Dat kan de vraag naar automatisering en productiviteitstools aanwakkeren. Ook in Europa vergrijst de bevolking, dus vergelijkbare tekorten liggen voor de hand.",
+   "watGebeurt": "De VS verloren in november 6.000 banen, terwijl economen 90.000 extra banen verwachtten. Het is het eerste banenverlies sinds juli. De werkloosheid daalde wel licht tot 4,0 procent, en de cijfers van de twee vorige maanden werden samen met 78.000 banen naar beneden bijgesteld. Volgens The New York Times wijst dat op een krimpende beroepsbevolking die samengaat met minder aanwervingen.",
+   "waaromBelangrijk": "De cijfers komen vlak voor een rentebeslissing van de Federal Reserve, de Amerikaanse centrale bank. Een zwakkere arbeidsmarkt kan de verwachtingen over de rente en de groei van de grootste economie ter wereld beïnvloeden.",
+   "impactVoorJou": "Een afkoelende Amerikaanse economie kan doorwerken in Europese export, beurskoersen en de bereidheid van investeerders om risico te nemen. Wie een startup plant, doet er goed aan te volgen hoe de rente evolueert, want die bepaalt mee hoe makkelijk je aan kapitaal raakt.",
    "kansen": [
-    "Tools die kleine bedrijven helpen repetitief werk te automatiseren als ze geen personeel vinden.",
-    "Platformen die oudere werknemers of herintreders koppelen aan flexibele jobs."
+    "Tools die kleine bedrijven helpen aanwerven en personeel inzetten in een krappe arbeidsmarkt met weinig beschikbare werknemers"
    ],
-   "kanttekening": "Maandelijkse Amerikaanse jobcijfers worden vaak achteraf herzien, zoals ook nu met de vorige maanden gebeurde.",
+   "kanttekening": "Een daling van het aantal banen en een dalende werkloosheid tegelijk is ongewoon; bronnen verklaren dat met een kleinere beroepsbevolking. Maandcijfers worden vaak nog bijgesteld.",
    "itemIds": [
     "bbc-uvdi6e",
     "guardian-14cqq8l",
-    "nyt-1ve0mil",
-    "nyt-7vyhko"
+    "nyt-1ve0mil"
    ]
   },
   {
-   "id": "s3-vrt-17bgz77",
-   "titel": "Bitcoin zakt onder 50.000 dollar na waarschuwingen over AI en encryptie",
-   "categorie": "economie",
+   "id": "s1-nyt-wdkksj",
+   "titel": "Nvidia-topman Huang urenlang ondervraagd door Amerikaans Congres",
+   "categorie": "tech",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Bitcoin is onder de grens van 50.000 dollar gezakt, het laagste peil sinds augustus 2024. Sinds de recordkoers van midden 2025 is de waarde meer dan gehalveerd. De verkoopgolf volgde op waarschuwingen van Amerikaanse veiligheidsdiensten, waaronder volgens de South China Morning Post de NSA, en van techbedrijven over de bedreiging van AI voor de encryptie waarop cryptomunten steunen.",
-   "waaromBelangrijk": "Encryptie, het versleutelen van gegevens, is de basis van cryptomunten en van veilig internetverkeer. Als beleggers twijfelen aan die basis, raakt dat meer dan alleen de koers van bitcoin.",
-   "impactVoorJou": "Dit kan een kantelpunt zijn waarbij beveiliging tegen nieuwe aanvallen, zoals 'post-quantum'-cryptografie, plots dringend wordt. Bedrijven en overheden zullen mogelijk hun systemen moeten vernieuwen. Wie de basis van cryptografie begrijpt, kan daar in gesprekken het verschil maken.",
+   "watGebeurt": "Nvidia-CEO Jensen Huang werd door Amerikaanse parlementsleden urenlang ondervraagd, in openbare en besloten hoorzittingen. Het Huis van Afgevaardigden publiceerde een transcript van zijn bijna 11 uur durende getuigenis achter gesloten deuren. President Trump verdedigde Huang een dag later en noemde chips 'het machtigste wapen ter wereld'. In China reageerden commentatoren met sympathie en verontwaardiging; analisten zien een groeiende consensus in beide Amerikaanse partijen voor strengere exportcontroles op geavanceerde chips.",
+   "waaromBelangrijk": "Nvidia levert de chips waarop een groot deel van de AI-sector draait. Strengere exportregels kunnen de wereldwijde handel in AI-chips en de verhouding tussen de VS en China verder onder spanning zetten.",
+   "impactVoorJou": "AI-chips worden steeds meer een geopolitiek product. Voor een toekomstige ondernemer die op AI bouwt, kan dat betekenen dat rekenkracht duurder of minder voorspelbaar wordt, afhankelijk van waar je klanten en leveranciers zitten.",
    "kansen": [
-    "Advies of software die bedrijven helpt in kaart te brengen welke systemen kwetsbare versleuteling gebruiken.",
-    "Opleidingen over nieuwe vormen van cryptografie voor IT-teams van kmo's."
+    "Advies of software die bedrijven helpt exportregels voor technologie op te volgen",
+    "Diensten die AI-toepassingen efficiënter maken zodat ze minder dure chips nodig hebben"
    ],
-   "kanttekening": "De bronnen geven verschillende momenten en percentages voor de daling (ruim 7 procent op vrijdag, meer dan 11 procent op donderdag). Hoe reëel de dreiging voor encryptie op korte termijn is, blijkt niet uit de artikels.",
+   "kanttekening": "De bronnen geven geen volledig beeld van wat Huang precies verklaarde; de inhoud van de getuigenis wordt hier niet samengevat.",
    "itemIds": [
-    "vrt-17bgz77",
-    "scmp-13nb6af",
-    "dw-o6g2qr"
+    "nyt-wdkksj",
+    "bbc-76xqmf",
+    "bbc-1afvpk1",
+    "nyt-1y3ylda"
    ]
   },
   {
-   "id": "s4-guardian-nbz6gj",
-   "titel": "OESO waarschuwt voor AI-beurscrash en gevolgen van oorlog in Midden-Oosten",
-   "categorie": "economie",
+   "id": "s2-guardian-1ytc2p8",
+   "titel": "Nvidia stelt kwartaalrapport uit en meldt tekortkomingen in financiële controle",
+   "categorie": "tech",
    "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De OESO, de denktank van rijke industrielanden, waarschuwt dat de wereldeconomie meer risico loopt op een beurscrash rond AI. Ook energieprijsschokken door de oorlog met Iran kunnen volgens de organisatie de groei drukken.",
-   "waaromBelangrijk": "Als een internationale instelling openlijk spreekt over een mogelijke AI-crash, is dat een teken dat de hoge waarderingen in de sector serieus genomen worden als risico.",
-   "impactVoorJou": "Voor een toekomstige ondernemer is dit een herinnering dat financieringsklimaten kunnen omslaan. Een startup die niet afhankelijk is van eindeloos nieuw kapitaal staat sterker als het sentiment keert. Bouw daarom liefst iets dat vroeg eigen inkomsten heeft.",
-   "kansen": [],
-   "kanttekening": "Het gaat om een waarschuwing over risico's, niet om een voorspelling dat een crash zal gebeuren.",
+   "belang": "hoog",
+   "watGebeurt": "Nvidia meldde dat het zijn kwartaalrapport niet tijdig zal indienen bij de Amerikaanse beurswaakhond SEC. Het bedrijf verwijst naar een lopend onderzoek van de raad van bestuur naar CEO Jensen Huang en naar mogelijke kwesties rond exportcontrole. In een document bij de SEC erkent Nvidia ook 'ernstige tekortkomingen' in zijn procedures voor financiële controle. Het aandeel verloor 8 procent tijdens de beurssessie en nog 2 procent nabeurs.",
+   "waaromBelangrijk": "Nvidia is een van de belangrijkste bedrijven van de AI-hausse. Problemen met de financiële controle en een onderzoek naar de topman kunnen het vertrouwen van beleggers in de hele AI-sector raken.",
+   "impactVoorJou": "Dit toont dat ook de grootste groeibedrijven kwetsbaar zijn als bestuur en controle niet op orde zijn. Voor wie later een bedrijf opbouwt, is het een herinnering dat goede boekhouding en interne controle geen bijzaak zijn.",
+   "kansen": [
+    "Software die groeibedrijven helpt hun interne financiële controle op orde te houden"
+   ],
+   "kanttekening": "Waar het onderzoek naar de CEO precies over gaat, staat niet in de aangeleverde artikels.",
    "itemIds": [
-    "guardian-nbz6gj"
+    "guardian-1ytc2p8",
+    "tijd-ond-1ijv3lf"
    ]
   },
   {
-   "id": "s5-lecho-122zjxm",
-   "titel": "D'Ieteren verlaagt winstverwachting, Chinese automerken winnen terrein",
-   "categorie": "economie",
+   "id": "s3-tijd-ond-1ijv2s0",
+   "titel": "Gents cyberbedrijf Aikido nu 4 miljard dollar waard",
+   "categorie": "startups",
    "regio": "belgie",
    "belang": "hoog",
-   "watGebeurt": "D'Ieteren Group, de Belgische invoerder van Volkswagen, verlaagt zijn winstverwachtingen voor dit jaar door grotere problemen in de autodivisie. Het aandeel ging fors onderuit op de Brusselse beurs. Volgens De Tijd zit daarachter een steeds grotere opmars van Chinese automerken, die nu ook de leasewagenmarkt veroveren met forse kortingen.",
-   "waaromBelangrijk": "De Belgische automarkt draait sterk op bedrijfswagens. Als Chinese merken daar doorbreken, verschuift een grote en lucratieve markt.",
-   "impactVoorJou": "Nieuwe spelers op de automarkt hebben vaak nog geen netwerk van dealers, onderhoud en dienstverlening in België. Daar kunnen gaten ontstaan. Ook leasemaatschappijen en fleetmanagers moeten zich aanpassen aan nieuwe merken.",
+   "watGebeurt": "De waardering van het Gentse Aikido Security is verviervoudigd tot 4 miljard dollar. Het bedrijf is amper vier jaar oud. Volgens De Tijd positioneerde het zich goed voor de golf van AI die door de cybersecuritywereld raast. Het bedrijf zegt veel concurrenten te zien afhaken omdat ze niet meer kunnen volgen.",
+   "waaromBelangrijk": "Het is een zeldzaam snel Belgisch groeiverhaal en toont dat Europese scale-ups in cyberbeveiliging hoge waarderingen kunnen halen.",
+   "impactVoorJou": "Aikido laat zien dat timing en een duidelijke positionering in een snel veranderende markt het verschil kunnen maken. Het kan ook betekenen dat er in Gent en omgeving een groeiend netwerk van ervaren mensen in cybersecurity ontstaat, interessant als je daar later wilt starten of werken.",
    "kansen": [
-    "Onafhankelijke onderhouds- of servicenetwerken voor nieuwe (Chinese) elektrische automerken.",
-    "Vergelijkingstools voor fleetmanagers die leasewagens van nieuwe merken willen inschatten op totale kost."
+    "Beveiligingstools voor kleine bedrijven die door AI-aanvallen geraakt worden maar geen eigen securityteam hebben"
    ],
-   "kanttekening": "",
+   "kanttekening": "Een waardering is een prijs uit een financieringsronde, geen omzet of winst.",
    "itemIds": [
-    "lecho-122zjxm",
-    "tijd-ond-1ijv2rz"
+    "tijd-ond-1ijv2s0",
+    "techeu-n9bw2t"
    ]
   },
   {
-   "id": "s6-tijd-ond-1ijv2s0",
-   "titel": "Gentse cyberbeveiliger Aikido in vier jaar 4 miljard dollar waard",
+   "id": "s4-tijd-ond-1ijv0zs",
+   "titel": "Belgische start-ups halen dit jaar 1,3 miljard euro op",
    "categorie": "startups",
    "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Aikido Security uit Gent is amper vier jaar oud en al 4 miljard dollar waard. Volgens De Tijd positioneerde het bedrijf zich sterk voor de AI-golf die door de cybersecuritywereld raast. Het bedrijf zegt veel concurrenten te zien wegvallen omdat ze niet kunnen volgen.",
-   "waaromBelangrijk": "Het is een zeldzaam Belgisch voorbeeld van een startup die op wereldschaal razendsnel groeit, in een sector waar de vraag door AI sterk toeneemt.",
-   "impactVoorJou": "Dit toont dat je vanuit België een wereldspeler kan bouwen als je vroeg op een trend inspeelt. Het is ook een goed gespreksonderwerp: wat deed Aikido anders dan concurrenten? De les kan zijn dat timing en focus op één groot probleem veel gewicht hebben.",
+   "watGebeurt": "Jonge Belgische groeibedrijven trokken dit jaar 1,3 miljard euro vers kapitaal aan, blijkt uit gegevens van De Tijd. Zo'n bedrag is sinds de coronacrisis het nieuwe normaal. De voorbije tien jaar ging ruim 10 miljard euro naar honderden start-ups.",
+   "waaromBelangrijk": "Het toont dat er in België structureel meer geld beschikbaar is voor jonge bedrijven dan tien jaar geleden.",
+   "impactVoorJou": "Als je later een startup opricht, is de kans redelijk dat er in eigen land investeerders zijn. Het loont om nu al te kijken welke fondsen actief zijn en in welke sectoren ze investeren.",
    "kansen": [
-    "Beveiligingstools voor een specifieke niche, zoals kmo's of zorginstellingen, die grote spelers links laten liggen."
+    "Diensten die beginnende ondernemers helpen hun eerste financieringsronde voor te bereiden"
    ],
-   "kanttekening": "De waardering en de uitleg over concurrenten komen uit één artikel en grotendeels van het bedrijf zelf.",
+   "kanttekening": "Het cijfer komt van één bron en zegt niets over hoe het geld verdeeld is over sectoren of fasen.",
    "itemIds": [
-    "tijd-ond-1ijv2s0"
+    "tijd-ond-1ijv0zs"
    ]
   },
   {
-   "id": "s7-tijd-ond-1ijv3gp",
-   "titel": "Belgische tak van spraakbedrijf Cerence AI krijgt bescherming tegen schuldeisers",
+   "id": "s5-sifted-1y7wjbv",
+   "titel": "Durfkapitalist Dawn Capital schrapt plannen voor nieuw fonds",
    "categorie": "startups",
-   "regio": "belgie",
-   "belang": "laag",
-   "watGebeurt": "De Belgische tak van het Amerikaanse spraaktechnologiebedrijf Cerence AI krijgt tijdelijk bescherming tegen zijn schuldeisers. Dat gebeurt in afwachting van een eventuele overname. Het Gentse bedrijf is een erfgenaam van het ter ziele gegane Lernout & Hauspie.",
-   "waaromBelangrijk": "Spraaktechnologie was ooit een Vlaamse paradepaardje. Dit toont hoe moeilijk het is voor zo'n bedrijf om overeind te blijven nu grote AI-modellen veel kunnen.",
-   "impactVoorJou": "Als er een overname komt, kan er talent en kennis over spraaktechnologie vrijkomen in de regio Gent. Voor wie iets met stem en taal wil doen, is dat een netwerk om in de gaten te houden.",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Het durfkapitaalfonds Dawn Capital schrapt volgens Sifted zijn plannen voor een volgend fonds.",
+   "waaromBelangrijk": "Wanneer een durfkapitalist geen nieuw fonds ophaalt, is er minder geld beschikbaar voor nieuwe investeringen in startups.",
+   "impactVoorJou": "Het kan een signaal zijn dat niet elke investeerder in Europa makkelijk geld ophaalt. Voor een toekomstige oprichter loont het om te weten welke fondsen nog actief investeren.",
    "kansen": [],
-   "kanttekening": "Of er effectief een overname komt, is nog onzeker.",
+   "kanttekening": "Het gaat om een exclusief bericht van één bron zonder verdere uitleg over de redenen.",
    "itemIds": [
-    "tijd-ond-1ijv3gp"
+    "sifted-1y7wjbv"
    ]
   },
   {
-   "id": "s8-dw-1hub9ez",
-   "titel": "Christine Lagarde gekozen tot hoofd van het Wereld Economisch Forum",
+   "id": "s6-lecho-122zj3h",
+   "titel": "Belgische chemie en farma verliezen 2.500 banen in drie maanden",
+   "categorie": "economie",
+   "regio": "belgie",
+   "belang": "hoog",
+   "watGebeurt": "Sinds september kondigden zes grote spelers in de chemie en farma in België herstructureringen aan: Syngenta, Evonik, GSK, Covestro, Vynova en 3M. Samen gaat het om 2.500 banen. Vakbond ABVV-FGTB vindt dat 'de oplossingen van de werkgevers niet werken'.",
+   "waaromBelangrijk": "Chemie en farma zijn pijlers van de Belgische industrie. Een reeks banenverliezen kan wijzen op een zwakkere concurrentiepositie van die sector.",
+   "impactVoorJou": "Er komen mogelijk veel ervaren technische profielen op de arbeidsmarkt. Voor een jonge ondernemer kan dat een kans zijn om talent aan te trekken, maar het zegt ook iets over hoe moeilijk zware industrie het momenteel heeft.",
+   "kansen": [
+    "Begeleiding of platformen die ervaren industriële profielen naar startups of nieuwe sectoren leiden"
+   ],
+   "kanttekening": "De oorzaak van de banenverliezen wordt in het artikel niet uitgelegd; de vakbond geeft haar eigen lezing.",
+   "itemIds": [
+    "lecho-122zj3h"
+   ]
+  },
+  {
+   "id": "s7-dw-1hub9ez",
+   "titel": "Christine Lagarde verkozen tot hoofd van het World Economic Forum",
    "categorie": "beleid",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Het Wereld Economisch Forum, de organisatie achter het jaarlijkse forum in Davos, heeft Christine Lagarde gekozen als nieuwe leider. Zij is nu nog voorzitter van de Europese Centrale Bank. Volgens de New York Times begint ze wellicht in maart. Volgens Deutsche Welle moet de ECB nog akkoord gaan.",
-   "waaromBelangrijk": "Davos is een van de belangrijkste ontmoetingsplaatsen voor topbestuurders en politici. Met Lagarde krijgt het forum een zwaargewicht uit het Europese monetaire beleid aan het hoofd.",
-   "impactVoorJou": "Weinig directe impact, maar het is nuttige achtergrond voor gesprekken: ook de opvolging aan het hoofd van de ECB komt hiermee in beeld. Wie daar komt, bepaalt mee de rente waartegen bedrijven in Europa lenen.",
+   "watGebeurt": "Het World Economic Forum, de organisatie achter de bijeenkomst in Davos, heeft Christine Lagarde gekozen als nieuwe voorzitter. Zij is nu voorzitter van de Europese Centrale Bank. Volgens Deutsche Welle moet de ECB nog akkoord gaan.",
+   "waaromBelangrijk": "Haar vertrek bij de ECB zou betekenen dat de Europese centrale bank, die de rente in de eurozone bepaalt, een nieuwe voorzitter nodig heeft.",
+   "impactVoorJou": "Wie de ECB leidt, heeft invloed op de rente in de eurozone, en dus op leningen en investeringen. Het kan nuttig zijn om op te volgen wie haar opvolgt.",
    "kansen": [],
-   "kanttekening": "De startdatum en het akkoord van de ECB zijn nog niet definitief.",
+   "kanttekening": "Bronnen verschillen in formulering: Euronews meldt de verkiezing als feit, Deutsche Welle zegt dat de ECB nog moet instemmen.",
    "itemIds": [
     "dw-1hub9ez",
-    "euronews-a0o405",
-    "nyt-1f9tz15",
-    "vrt-8s0pph"
+    "euronews-a0o405"
    ]
   },
   {
-   "id": "s9-euronews-1j8kidq",
-   "titel": "Frankrijk en Italië willen verplicht herkomstlabel op import",
+   "id": "s8-scmp-4xb4nh",
+   "titel": "Crypto verliest 200 miljard dollar na waarschuwing over AI en encryptie",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Digitale munten verloren samen 200 miljard dollar aan waarde na een waarschuwing van de Amerikaanse inlichtingendienst NSA, meldt de South China Morning Post. De vrees is dat nieuwe AI-toepassingen de encryptie, de versleuteling die crypto beveiligt, kunnen bedreigen. Cryptobedrijven haasten zich om hun systemen te verbeteren en beleggers gerust te stellen.",
+   "waaromBelangrijk": "Als versleuteling minder veilig wordt, raakt dat niet alleen crypto maar alle digitale systemen die op encryptie steunen, zoals bankieren en online betalen.",
+   "impactVoorJou": "Dit kan een groeiende markt openen voor beveiliging die bestand is tegen nieuwe aanvalstechnieken. Tegelijk toont het hoe snel waarde kan verdampen in een markt die op vertrouwen draait.",
+   "kansen": [
+    "Diensten die bedrijven helpen hun versleuteling te controleren en te vernieuwen",
+    "Opleidingen over digitale beveiliging voor financiële bedrijven"
+   ],
+   "kanttekening": "Het bericht komt van één bron. De precieze inhoud van de NSA-waarschuwing staat niet in het artikel.",
+   "itemIds": [
+    "scmp-4xb4nh"
+   ]
+  },
+  {
+   "id": "s9-scmp-t9hb8v",
+   "titel": "Europees batterijpaspoort zet Chinese makers onder druk",
    "categorie": "beleid",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Frankrijk en Italië pleiten voor verplichte labels die tonen uit welk land ingevoerde producten komen. Volgens Parijs en Rome zou dat Europese fabrikanten helpen concurreren met Amerikaanse en Chinese rivalen. Consumenten zouden ook beter geïnformeerde keuzes kunnen maken.",
-   "waaromBelangrijk": "Het past in een bredere Europese beweging om eigen industrie te beschermen. Als dit EU-regel wordt, raakt het veel producten en bedrijven.",
-   "impactVoorJou": "Nieuwe etiketteringsregels betekenen administratief werk voor producenten en handelaars. Dat schept vaak vraag naar eenvoudige oplossingen. Het kan ook 'made in Europe' als verkoopargument versterken.",
+   "watGebeurt": "Vanaf 18 februari volgend jaar moet elke afzonderlijke batterij in onder meer elektrische auto's in Europa een batterijpaspoort hebben. Volgens analisten in de South China Morning Post brengt dat hogere kosten en risico's rond gegevensbeveiliging mee voor Chinese batterijmakers. Die sector kampt al met overcapaciteit.",
+   "waaromBelangrijk": "Europa gebruikt regels om meer zicht te krijgen op wat het invoert. Dat kan de concurrentie tussen Europese en Chinese batterijmakers beïnvloeden.",
+   "impactVoorJou": "Nieuwe Europese verplichtingen scheppen vaak vraag naar bedrijven die helpen eraan te voldoen. Wie interesse heeft in duurzaamheid of logistiek, kan hier een niche vinden.",
    "kansen": [
-    "Software die herkomstgegevens over de hele toeleveringsketen bijhoudt en labels automatisch genereert.",
-    "Merken of marktplaatsen die bewust inzetten op aantoonbaar Europese productie."
+    "Software die batterijgegevens verzamelt en beheert voor het batterijpaspoort",
+    "Advies voor buitenlandse producenten die aan de Europese regels moeten voldoen"
    ],
-   "kanttekening": "Dit is een voorstel van twee landen, geen beslist beleid.",
+   "kanttekening": "Het gaat om inschattingen van analisten, niet om vastgestelde gevolgen.",
+   "itemIds": [
+    "scmp-t9hb8v"
+   ]
+  },
+  {
+   "id": "s10-euronews-u4gzbc",
+   "titel": "Qatar meldt miljardenverlies door crisis in Straat van Hormuz",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "De energieminister van Qatar zegt dat het land 'miljarden en miljarden' verloor door de crisis rond de Straat van Hormuz. Hij bevestigde vertragingen bij grote projecten voor vloeibaar aardgas (LNG). Hij waarschuwde ervoor de situatie niet als het nieuwe normaal te zien en riep op tot betere relaties met Iran.",
+   "waaromBelangrijk": "Qatar is een belangrijke leverancier van vloeibaar aardgas. Vertragingen daar kunnen doorwerken in de energieprijzen, ook in Europa.",
+   "impactVoorJou": "Hoge en onzekere energieprijzen raken bijna elk bedrijf. Dat kan de vraag naar energiebesparing en alternatieve energie verder doen groeien.",
+   "kansen": [
+    "Diensten die kmo's helpen hun energieverbruik en -kosten te verlagen"
+   ],
+   "kanttekening": "Het artikel noemt geen precies bedrag voor het verlies.",
+   "itemIds": [
+    "euronews-u4gzbc"
+   ]
+  },
+  {
+   "id": "s11-euronews-1j8kidq",
+   "titel": "Frankrijk en Italië willen verplicht label met land van herkomst",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Frankrijk en Italië pleiten voor een verplicht label met het land van herkomst op ingevoerde producten. Volgens Parijs en Rome zou dat Europese producenten helpen concurreren met Amerikaanse en Chinese rivalen, en consumenten beter informeren.",
+   "waaromBelangrijk": "Als zo'n verplichting er komt, verandert dat de manier waarop producten in Europa verkocht en verpakt worden.",
+   "impactVoorJou": "Herkomst kan een verkoopargument worden. Voor een ondernemer die in Europa produceert, kan dat een voordeel zijn.",
+   "kansen": [
+    "Tools die de herkomst van producten en grondstoffen in kaart brengen voor kleine merken"
+   ],
+   "kanttekening": "Het gaat om een voorstel van twee landen, niet om beslist Europees beleid.",
    "itemIds": [
     "euronews-1j8kidq"
    ]
   },
   {
-   "id": "s10-scmp-1gequqw",
-   "titel": "Chinese rechtbank blokkeert Amerikaanse claim met beroep op datasoevereiniteit",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Een rechtbank in Shanghai heeft voor het eerst in een publiek gemaakte uitspraak datasoevereiniteit ingeroepen om de uitvoering van een Amerikaanse arbitrage-uitspraak van 70 miljoen dollar te blokkeren. Datasoevereiniteit betekent dat een land zeggenschap claimt over gegevens op zijn grondgebied. Ook het Chinese Hooggerechtshof bekeek de zaak.",
-   "waaromBelangrijk": "De uitspraak schept een precedent voor grensoverschrijdende techgeschillen met China. Contracten met Chinese partners kunnen daardoor moeilijker af te dwingen zijn.",
-   "impactVoorJou": "Als je ooit zaken doet met China, kan dit betekenen dat een buitenlandse uitspraak niet zomaar geldt daar. Het onderstreept het belang van goed juridisch advies over waar data staat en welk recht van toepassing is.",
-   "kansen": [
-    "Juridisch-technisch advies voor bedrijven die data en contracten tussen Europa, de VS en China moeten afstemmen."
-   ],
-   "kanttekening": "Het gaat om één zaak; hoe vaak dit precedent zal worden gevolgd, is nog niet duidelijk.",
-   "itemIds": [
-    "scmp-1gequqw"
-   ]
-  },
-  {
-   "id": "s11-scmp-qd46w8",
-   "titel": "Chinese AI-firma MiniMax lanceert model voor eigen Chinese chips",
+   "id": "s12-nyt-1ig2e28",
+   "titel": "Ongewone bestellingen bij tweedehandsboekhandels doen vermoeden dat AI wordt getraind",
    "categorie": "tech",
    "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Het aandeel van het Chinese AI-bedrijf MiniMax steeg tot 42 procent na de lancering van zijn M4-model. Volgens het bedrijf werkt het model volledig en efficiënt op Chinese chips, waaronder Huawei's Ascend 950DT. Het toont hoe Chinese AI-ontwikkelaars hun modellen herwerken voor binnenlandse hardware.",
-   "waaromBelangrijk": "China bouwt zo een eigen AI-keten op, los van Amerikaanse chips zoals die van Nvidia. Dat kan de wereldmarkt voor AI op termijn in twee blokken splitsen.",
-   "impactVoorJou": "Een opgesplitste AI-wereld kan betekenen dat software op meerdere soorten hardware moet draaien. Voor ondernemers die internationaal willen werken, wordt het kiezen van een technologieplatform zo ook een geopolitieke keuze.",
+   "belang": "laag",
+   "watGebeurt": "Tweedehandsboekhandelaars in de VS krijgen ongewone bestellingen die hen helpen overleven. Sommigen vermoeden dat hun boeken gebruikt worden om AI-modellen te trainen, modellen die ze als een bedreiging voor hun broodwinning zien.",
+   "waaromBelangrijk": "Het toont dat de vraag naar trainingsdata voor AI onverwachte markten raakt.",
+   "impactVoorJou": "Hoogwaardige data wordt een handelswaar. Wie toegang heeft tot unieke inhoud of data, kan daar mogelijk waarde uit halen.",
    "kansen": [
-    "Tools die AI-modellen eenvoudig laten overstappen tussen verschillende chiptypes."
+    "Platformen die rechthebbenden helpen hun inhoud tegen een eerlijke vergoeding aan te bieden voor AI-training"
    ],
-   "kanttekening": "De claims over compatibiliteit en efficiëntie komen van MiniMax zelf.",
+   "kanttekening": "Dat de boeken voor AI-training dienen, is een vermoeden van verkopers en niet bevestigd.",
    "itemIds": [
-    "scmp-qd46w8"
+    "nyt-1ig2e28"
    ]
   },
   {
-   "id": "s12-techcabal-7yvt12",
-   "titel": "Stablecoin-uitgever Circle mikt op Keniaanse kapitaalmarkt",
+   "id": "s13-tijd-ond-1ijtniu",
+   "titel": "Grootste gambakwekerij van Europa start in Oostende",
    "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Circle, uitgever van een stablecoin, sloot een akkoord met de beurs van Nairobi en richt zich op de Keniaanse kapitaalmarkt. Een stablecoin is een cryptomunt waarvan de waarde gekoppeld is aan bijvoorbeeld de dollar. Volgens TechCabal wijst dit op een groeiende commerciële kans voor stablecoin-uitgevers in Afrika.",
-   "waaromBelangrijk": "In Afrika zijn betalingen over grenzen heen vaak traag en duur. Digitale munten en mobiele betalingen kunnen daar sneller doorbreken dan in Europa.",
-   "impactVoorJou": "Afrika is een markt waar fintech-innovatie vaak sneller gaat dan hier, denk aan mobiel betalen. Ideeën die daar werken, kunnen ook inspiratie bieden voor Europa of voor diaspora-gemeenschappen. Het is een regio om te volgen als je kansen zoekt die anderen missen.",
+   "regio": "belgie",
+   "belang": "laag",
+   "watGebeurt": "Het Britse 360 Aquaculture bouwt in Oostende de grootste gambakwekerij van Europa. De kweek gebeurt binnen, met nanobubbels en antistressverlichting. Het project moet een tegengewicht bieden voor de massale invoer van diepgevroren gamba's uit Ecuador.",
+   "waaromBelangrijk": "Lokale, gecontroleerde voedselproductie kan de afhankelijkheid van verre invoer verminderen.",
+   "impactVoorJou": "Voedseltechnologie en aquacultuur zijn sectoren waar België ruimte en havens voor heeft. Dit kan een voorbeeld zijn van hoe technologie een traditionele markt verandert.",
    "kansen": [
-    "Diensten die Afrikaanse diaspora in Europa goedkoper geld laten sturen naar familie.",
-    "Tools die Europese kmo's helpen veilig te handelen en te betalen met Afrikaanse partners."
-   ],
-   "kanttekening": "Wat het akkoord concreet inhoudt, staat niet in de samenvatting.",
-   "itemIds": [
-    "techcabal-7yvt12"
-   ]
-  },
-  {
-   "id": "s13-crunchbase-1tevswo",
-   "titel": "Financiering van biotech-startups met AI op hoogste niveau ooit",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Bedrijven op het snijvlak van biotech en AI haalden dit jaar ongeveer 15 miljard dollar op, volgens Crunchbase News. Dat is meer dan het dubbele van vorig jaar en veruit het hoogste bedrag ooit. Biotechfinanciering in het algemeen staat op het hoogste peil in vier jaar.",
-   "waaromBelangrijk": "Investeerders zetten zwaar in op AI om nieuwe geneesmiddelen sneller te vinden. Dat kan de manier waarop medicijnen ontwikkeld worden ingrijpend veranderen.",
-   "impactVoorJou": "Je hoeft geen bioloog te zijn om hier een rol te spelen: veel van die startups zoeken mensen die data, software en zaken kunnen combineren. België heeft een sterke farma- en biotechsector, dus de combinatie met AI kan hier extra kansen geven.",
-   "kansen": [
-    "Diensten die kleine biotechbedrijven helpen hun labodata klaar te maken voor AI.",
-    "Software die klinische studies efficiënter plant of rekruteert."
+    "Lokale verkoop of verwerking van vers gekweekte zeevruchten richting horeca"
    ],
    "kanttekening": "",
    "itemIds": [
-    "crunchbase-1tevswo"
+    "tijd-ond-1ijtniu"
    ]
   }
  ],
  "items": [
+  {
+   "id": "nyt-1ig2e28",
+   "sourceId": "nyt",
+   "titel": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+   "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+   "snippet": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+   "datum": 1796478599000
+  },
+  {
+   "id": "euronews-u4gzbc",
+   "sourceId": "euronews",
+   "titel": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
+   "link": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
+   "snippet": "Qatar's energy minister has outlined the financial cost of the Hormuz crisis and confirmed delays to major LNG projects. He also warned against treating the current situation as the new normal and called for better relations with Iran.",
+   "datum": 1796473254000
+  },
+  {
+   "id": "nyt-1y3ylda",
+   "sourceId": "nyt",
+   "titel": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+   "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+   "snippet": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+   "datum": 1796464543000
+  },
+  {
+   "id": "nyt-wdkksj",
+   "sourceId": "nyt",
+   "titel": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+   "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+   "snippet": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+   "datum": 1796458957000
+  },
+  {
+   "id": "tijd-ond-1ijv3lf",
+   "sourceId": "tijd-ond",
+   "titel": "Nvidia erkent ‘ernstige tekortkomingen’ in financiële controle",
+   "link": "https://www.tijd.be/r/t/1/id/10708368",
+   "snippet": "De Amerikaanse chipreus Nvidia heeft ernstige tekortkomingen vastgesteld in zijn procedures voor financiële controle. Dat staat in een document van het bedrijf bij de Amerikaanse beurswaakhond SEC.",
+   "datum": 1796456290000
+  },
+  {
+   "id": "scmp-t9hb8v",
+   "sourceId": "scmp",
+   "titel": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+   "link": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+   "snippet": "Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs), light means of…",
+   "datum": 1796454008000
+  },
+  {
+   "id": "scmp-4xb4nh",
+   "sourceId": "scmp",
+   "titel": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+   "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+   "snippet": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence advancements pose a n…",
+   "datum": 1796450413000
+  },
+  {
+   "id": "lecho-122zj3h",
+   "sourceId": "lecho",
+   "titel": "En trois mois, la Belgique a perdu 2.500 emplois dans la chimie et la pharma",
+   "link": "https://www.lecho.be/r/t/1/id/10708056",
+   "snippet": "Six grands acteurs de la chimie et de la pharma ont annoncé des plans sociaux depuis septembre, en Belgique: Syngenta, Evonik, GSK, Covestro, Vynova et 3M. «Les solutions patronales ne fonctionnent pas», estime la FGTB.",
+   "datum": 1796443333000
+  },
+  {
+   "id": "tijd-ond-1ijtniu",
+   "sourceId": "tijd-ond",
+   "titel": "Grootste gambakwekerij van Europa start in Oostende",
+   "link": "https://www.tijd.be/r/t/1/id/10706778",
+   "snippet": "Nog even en Oostende heeft de grootste gambakwekerij van Europa, met dank aan het Britse 360 Aquaculture. De indoorkweek – met nanobubbels en antistressverlichting – vormt een tegengewicht voor de massale invoer van diepgevroren exemplaren uit Ecuador. ‘Gamba’s groeien sneller als ze gelukkig zijn.’",
+   "datum": 1796443325000
+  },
+  {
+   "id": "tijd-ond-1ijv0zs",
+   "sourceId": "tijd-ond",
+   "titel": "10 miljard in 10 jaar: geld vloeit massaal naar Belgische start-ups",
+   "link": "https://www.tijd.be/r/t/1/id/10708033",
+   "snippet": "Jonge Belgische groeibedrijven hebben dit jaar 1,3 miljard euro vers kapitaal aangetrokken. Zo’n hoog bedrag is sinds de coronacrisis het nieuwe normaal in ons land. De afgelopen tien jaar stroomde ruim 10 miljard naar honderden start-ups, blijkt uit de gegevens van De Tijd.",
+   "datum": 1796443314000
+  },
+  {
+   "id": "bbc-1afvpk1",
+   "sourceId": "bbc",
+   "titel": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "datum": 1796438055000
+  },
+  {
+   "id": "bbc-76xqmf",
+   "sourceId": "bbc",
+   "titel": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "snippet": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "datum": 1796436506000
+  },
   {
    "id": "guardian-1ytc2p8",
    "sourceId": "guardian",
@@ -271,22 +360,6 @@
    "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
    "snippet": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
    "datum": 1796421665000
-  },
-  {
-   "id": "bbc-1k4pyrk",
-   "sourceId": "bbc",
-   "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "datum": 1796418882000
-  },
-  {
-   "id": "nyt-19elu5q",
-   "sourceId": "nyt",
-   "titel": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-   "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-   "snippet": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
-   "datum": 1796418312000
   },
   {
    "id": "tijd-ond-1ijv2s0",
@@ -305,14 +378,6 @@
    "datum": 1796414580000
   },
   {
-   "id": "vrt-17bgz77",
-   "sourceId": "vrt",
-   "titel": "Bitcoin duikt voor het eerst sinds 2024 onder de 50.000 dollar",
-   "link": "https://vrtnws.be/p.lObqR9KGB",
-   "snippet": "De bitcoin is onder de symbolische grens van 50.000 dollar gezakt. Rond 19.10 uur noteerde de cryptomunt 49.851 dollar, een verlies van ruim 7 procent. Dat is het laagste peil sinds augustus 2024. Sinds de recordkoers van midden 2025 is de waarde van de bitcoin meer dan gehalveerd.",
-   "datum": 1796411580000
-  },
-  {
    "id": "euronews-a0o405",
    "sourceId": "euronews",
    "titel": "Christine Lagarde elected as head of World Economic Forum",
@@ -321,52 +386,20 @@
    "datum": 1796409587000
   },
   {
-   "id": "nyt-1f9tz15",
-   "sourceId": "nyt",
-   "titel": "Christine Lagarde Lands a New Job Running the Davos Forum",
-   "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-   "snippet": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
-   "datum": 1796408270000
+   "id": "techeu-n9bw2t",
+   "sourceId": "techeu",
+   "titel": "Aikido Security’s valuation quadruples to $4BN, Vilnius takes on Paris, and UK unlock s£500M for defencetech scaleups",
+   "link": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/",
+   "snippet": "This week, we tracked more than 70 tech funding deals worth over €1.7 million and over 10 exits, M&A transactions, rumours, and related news stories across Europe.Today we released our November mo...",
+   "datum": 1796407032000
   },
   {
-   "id": "vrt-8s0pph",
-   "sourceId": "vrt",
-   "titel": "Christine Lagarde (70) verkozen tot voorzitter van het Wereld Economisch Forum",
-   "link": "https://vrtnws.be/p.nwvN9p1nN",
-   "snippet": "Christine Lagarde is verkozen tot voorzitter van het Wereld Economisch Forum (WEF). Dat heeft de organisatie achter het jaarlijkse Forum van Davos bekendgemaakt. Lagarde is voorlopig nog voorzitter van de Europese Centrale Bank (ECB).",
-   "datum": 1796406670000
-  },
-  {
-   "id": "lecho-122zkus",
-   "sourceId": "lecho",
-   "titel": "Les trois jours où Jensen Huang a perdu la main",
-   "link": "https://www.lecho.be/r/t/1/id/10708288",
-   "snippet": "Dix jours après avoir retrouvé la tête de Nvidia, Jensen Huang devait rendre des comptes au Congrès. Pourquoi des puces de son groupe ont-elles fini en Chine malgré les restrictions américaines? Que savait-il de la femme avec qui il entretenait une liaison? Récit de trois jours sous tension à Washington, où une bête…",
-   "datum": 1796406034000
-  },
-  {
-   "id": "tijd-ond-1ijv3gp",
-   "sourceId": "tijd-ond",
-   "titel": "Gentse opvolger Lernout & Hauspie krijgt bescherming tegen schuldeisers",
-   "link": "https://www.tijd.be/r/t/1/id/10708313",
-   "snippet": "De Belgische tak van het Amerikaanse spraaktechnologiebedrijf Cerence AI, een erfgenaam van het ter ziele gegane Lernout & Hauspie, krijgt tijdelijk bescherming tegen zijn schuldeisers, in afwachting van een eventuele overname.",
-   "datum": 1796403242000
-  },
-  {
-   "id": "nyt-7vyhko",
-   "sourceId": "nyt",
-   "titel": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
-   "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
-   "snippet": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
-   "datum": 1796401379000
-  },
-  {
-   "id": "nyt-feaozb",
-   "sourceId": "nyt",
-   "titel": "The Public Interrogation of Jensen Huang",
-   "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-   "snippet": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
-   "datum": 1796396931000
+   "id": "sifted-1y7wjbv",
+   "sourceId": "sifted",
+   "titel": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
+   "link": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
+   "snippet": "",
+   "datum": 1796400053000
   },
   {
    "id": "bbc-uvdi6e",
@@ -375,14 +408,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "snippet": "Economists had expected the economy to add 90,000 in the month.",
    "datum": 1796396382000
-  },
-  {
-   "id": "tijd-ond-1ijv2rz",
-   "sourceId": "tijd-ond",
-   "titel": "Chinese automerken vreten aan verkoop gevestigde constructeurs",
-   "link": "https://www.tijd.be/r/t/1/id/10708274",
-   "snippet": "Achter de winstwaarschuwing van Volkswagen-importeur D’Ieteren schuilt een steeds grotere opmars van Chinese automerken. Die veroveren nu ook de leasewagenmarkt en strooien met forse kortingen.",
-   "datum": 1796394192000
   },
   {
    "id": "euronews-1j8kidq",
@@ -399,211 +424,86 @@
    "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
    "snippet": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The labor dep…",
    "datum": 1796391667000
-  },
-  {
-   "id": "bbc-1kadqpd",
-   "sourceId": "bbc",
-   "titel": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "snippet": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "datum": 1796388068000
-  },
-  {
-   "id": "crunchbase-1tevswo",
-   "sourceId": "crunchbase",
-   "titel": "Biotech Startup Funding Hits Highest Level In Four Years",
-   "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
-   "snippet": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
-   "datum": 1796385639000
-  },
-  {
-   "id": "scmp-1gequqw",
-   "sourceId": "scmp",
-   "titel": "In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim",
-   "link": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
-   "snippet": "In a first publicly reported ruling of its kind, a Chinese court has cited data sovereignty to block the enforcement of a US$70 million American arbitration award, setting a precedent for cross-border tech disputes. Handed down by the Shanghai No 1 Intermediate People’s Court and reviewed by the Supreme People’s Cou…",
-   "datum": 1796385614000
-  },
-  {
-   "id": "lecho-122zjxm",
-   "sourceId": "lecho",
-   "titel": "D’Ieteren revoit ses prévisions pour 2026, l’action chute lourdement à Bruxelles",
-   "link": "https://www.lecho.be/r/t/1/id/10708152",
-   "snippet": "D’Ieteren Group rabat ses ambitions de bénéfices pour cette année. En cause: des difficultés plus lourdes qu'anticipé dans l’automobile, sa division historique. De quoi faire lourdement chuter son action à la Bourse de Bruxelles.",
-   "datum": 1796380656000
-  },
-  {
-   "id": "guardian-nbz6gj",
-   "sourceId": "guardian",
-   "titel": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-   "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-   "snippet": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a…",
-   "datum": 1796378442000
-  },
-  {
-   "id": "euronews-8t3ufs",
-   "sourceId": "euronews",
-   "titel": "What’s next for Nvidia after Jensen Huang’s Senate grilling?",
-   "link": "https://www.euronews.com/2026/12/04/whats-next-for-nvidia-after-jensen-huangs-senate-grilling",
-   "snippet": "Nvidia shares recovered most of their losses as Jensen Huang faced questions in the US Senate over how the company's chips reach China. Nvidia's quarterly filing is due on Friday as lawmakers press the company to explain how it reports sales through Singapore.",
-   "datum": 1796370075000
-  },
-  {
-   "id": "scmp-9nmg5b",
-   "sourceId": "scmp",
-   "titel": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-   "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-   "snippet": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page statement prepar…",
-   "datum": 1796359787000
-  },
-  {
-   "id": "scmp-qd46w8",
-   "sourceId": "scmp",
-   "titel": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
-   "link": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
-   "snippet": "Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Huawei Technologies’ Ascend 950DT. The release underscores how Chinese AI developers are re-engineer…",
-   "datum": 1796356854000
-  },
-  {
-   "id": "scmp-13nb6af",
-   "sourceId": "scmp",
-   "titel": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
-   "link": "https://www.scmp.com/business/cryptocurrency/article/3376790/bitcoin-plunges-2-year-low-ai-encryption-warnings-spark-panic",
-   "snippet": "Escalating US warnings about artificial intelligence’s threat to encryption have fuelled a cryptocurrency sell-off, pushing bitcoin to a new two-year low amid a broader market rout. The world’s largest cryptocurrency token fell more than 11 per cent on Thursday afternoon after the US National Security Agency (NSA) a…",
-   "datum": 1796349640000
-  },
-  {
-   "id": "techcabal-7yvt12",
-   "sourceId": "techcabal",
-   "titel": "Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse",
-   "link": "https://techcabal.com/2026/12/03/circle-nse-stock-market/",
-   "snippet": "Circle’s interest in Kenya’s capital markets signals a widening commercial opportunity for global stablecoin issuers in Africa.",
-   "datum": 1796308663000
-  },
-  {
-   "id": "dw-o6g2qr",
-   "sourceId": "dw",
-   "titel": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-   "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-bus-2091-rdf",
-   "snippet": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.",
-   "datum": 1796305500000
   }
  ],
  "gezienIds": [
+  "bbc-nv384h",
+  "scmp-zenvau",
+  "nyt-1kvq9xl",
+  "nyt-496hmf",
+  "nyt-1u9wfb8",
+  "nyt-o3j3op",
+  "vrt-jgbeib",
+  "nyt-1r38pgk",
+  "vrt-2vyqku",
+  "vrt-1i8n72c",
+  "vrt-1ikfrqa",
+  "lecho-122yxbs",
+  "vrt-kgi2sx",
+  "vrt-vtdzr",
+  "vrt-14fgeem",
+  "vrt-ufxiyv",
+  "lecho-122zk0e",
+  "techcabal-53bvu2",
+  "vrt-v1cq1i",
+  "vrt-9yvno",
+  "vrt-kdjf8r",
+  "nyt-1ig2e28",
+  "vrt-jd83q3",
+  "euronews-u4gzbc",
+  "bbc-aszlv6",
+  "dw-jqys9b",
+  "lecho-122zjuu",
+  "nyt-mphcu0",
+  "nyt-i8xffq",
+  "guardian-1qz49ia",
+  "nyt-1y3ylda",
+  "tijd-ond-1ijv3m5",
+  "nyt-wdkksj",
+  "tijd-ond-1ijv3lf",
+  "bbc-tuhm91",
+  "scmp-t9hb8v",
+  "scmp-4xb4nh",
+  "lecho-122zkrt",
+  "lecho-122zj3h",
+  "tijd-ond-1ijtniu",
+  "lecho-122zk1f",
+  "tijd-ond-1ijv0zs",
+  "lecho-122yysv",
+  "tijd-ond-1ijtky5",
+  "tijd-ond-1ijtp1q",
+  "lecho-122y1ah",
+  "lecho-122zjwu",
+  "lecho-122zkp7",
+  "scmp-1bx6pgx",
+  "bbc-1afvpk1",
+  "bbc-76xqmf",
+  "bbc-1gn9d43",
   "guardian-1ytc2p8",
   "nyt-1ve0mil",
-  "lecho-122zln6",
   "fed-z3delg",
-  "vrt-tfxd45",
   "bbc-1k4pyrk",
-  "bbc-1afvpk1",
   "nyt-54aw7z",
-  "vrt-1bgfloa",
-  "nyt-19elu5q",
   "tijd-ond-1ijv2s0",
   "bbc-1t8xxft",
   "tijd-ond-1ijv2sy",
-  "vrt-voccjx",
   "dw-1hub9ez",
   "cnbc-1f2rzkm",
-  "vrt-rfufdj",
   "bbc-pe9okr",
-  "vrt-a8gapz",
-  "vrt-17bgz77",
   "crunchbase-1ff1tm7",
   "euronews-a0o405",
   "guardian-x29b2s",
-  "vrt-ktzhka",
-  "vrt-1vl9xho",
   "tijd-ond-1ijv3gq",
-  "nyt-1f9tz15",
   "tijd-ond-1ijv2q6",
-  "lecho-122zlle",
   "bbc-rvhw1c",
-  "vrt-i4u86o",
-  "vrt-8s0pph",
-  "lecho-122zkus",
-  "nyt-145l71o",
-  "tijd-ond-1ijv1zk",
-  "nyt-1hxseot",
-  "vrt-1tkbhtj",
-  "nyt-1vkby8",
-  "nyt-kdqcjg",
-  "tijd-ond-1ijv2rv",
-  "tijd-ond-1ijv10u",
-  "vrt-tqwq1r",
-  "lecho-122zljd",
-  "tijd-ond-1ijv3gp",
-  "nyt-o7oqof",
-  "lecho-122zkut",
-  "nyt-7vyhko",
-  "tijd-ond-1ijv2tr",
-  "lecho-122zkpz",
+  "techeu-n9bw2t",
   "sifted-1y7wjbv",
   "guardian-1vrvmnu",
   "bbc-e61e9h",
-  "nyt-feaozb",
   "scmp-z6bp5p",
   "bbc-uvdi6e",
-  "tijd-ond-1ijv2rz",
   "euronews-1j8kidq",
-  "nyt-1pc1ff3",
-  "lecho-122zkq3",
   "guardian-14cqq8l",
-  "bbc-1tuunkk",
-  "mittr-kt0bin",
-  "ecb-1w26839",
-  "bbc-1kadqpd",
-  "bbc-162rdii",
-  "bbc-12p97by",
-  "guardian-15k9szz",
-  "crunchbase-1tevswo",
-  "crunchbase-193p1sx",
-  "scmp-1gequqw",
-  "bbc-1ilbtnk",
-  "techcabal-1m3y2vu",
-  "guardian-3sf36i",
-  "scmp-1gaw4b9",
-  "row-ab9wz8",
-  "lecho-122zjxm",
-  "scmp-1tcuorx",
-  "guardian-nbz6gj",
-  "mittr-13tjh46",
-  "mittr-zay3ig",
-  "techcabal-1a9fm63",
-  "scmp-ovlq51",
-  "sifted-1mtsn7f",
-  "lecho-122zjzg",
-  "ecb-18zb0sa",
-  "scmp-1j9wx51",
-  "euronews-8t3ufs",
-  "euronews-1bqh3ey",
-  "scmp-1k7tchi",
-  "lecho-122zjyk",
-  "techcabal-1w0hwav",
-  "scmp-1re54af",
-  "sifted-1fg8ik7",
-  "guardian-1btdraf",
-  "sifted-13wfig0",
-  "sifted-103fs2v",
-  "scmp-9nmg5b",
-  "scmp-sckbdl",
-  "scmp-qd46w8",
-  "cnbc-rxumyn",
-  "scmp-13nb6af",
-  "cnbc-1bqy7qz",
-  "dw-1a94oa8",
-  "cnbc-1tlk6ws",
-  "cnbc-1ej84f6",
-  "dw-5dtkso",
-  "cnbc-1nqai8n",
-  "techcabal-z7djyd",
-  "euronews-bif05a",
-  "techcabal-7yvt12",
-  "crunchbase-1q3qdw9",
-  "mittr-mmv6gy",
-  "mittr-iyrp7",
-  "dw-o6g2qr",
-  "mittr-1byizyd"
+  "mittr-kt0bin"
  ]
 }
