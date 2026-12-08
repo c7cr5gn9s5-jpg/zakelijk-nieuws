@@ -1,260 +1,425 @@
 {
- "gemaaktOp": 1796605801239,
+ "gemaaktOp": 1796692146341,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-nyt-ejo9cm",
-   "titel": "Wall Street gaat bijna de klok rond handelen",
+   "id": "s0-nyt-drlazd",
+   "titel": "Tesla en SpaceX stoppen fusiegesprekken",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "De New York Stock Exchange en de Nasdaq laten beleggers voortaan 23 uur per dag handelen, vijf dagen per week. Volgens The Guardian komt die stap er door de populariteit van internationale beleggingsapps voor particulieren en door de 24-urenhandel in crypto en valuta. De openings- en slotbel, al meer dan honderd jaar het ritme van Wall Street, wordt daardoor minder belangrijk.",
-   "waaromBelangrijk": "De grootste aandelenbeurzen ter wereld passen zich aan aan beleggers in andere tijdzones en aan de gewoonten van crypto. Dat kan de manier veranderen waarop koersen reageren op nieuws dat 's nachts binnenkomt.",
-   "impactVoorJou": "Als je in Europa belegt in Amerikaanse aandelen, zou je die mogelijk op je eigen werkuren kunnen verhandelen in plaats van 's avonds. Tegelijk kan nachtelijke handel met weinig volume voor grotere schommelingen zorgen. Voor iemand die een fintech overweegt, toont dit dat de grens tussen klassieke beurs en crypto-ervaring vervaagt.",
+   "watGebeurt": "Tesla en SpaceX, twee bedrijven van Elon Musk, hebben hun gesprekken over een fusie stopgezet. Volgens documenten bij de Amerikaanse beurstoezichthouder raakten ze het niet eens over de waardering. Euronews spreekt van een fusie van 3.400 miljard dollar.",
+   "waaromBelangrijk": "Het zou een van de grootste fusies ooit geweest zijn. Tesla moet nu op eigen kracht verder met robotica, zelfrijdende auto's en groeiende concurrentie.",
+   "impactVoorJou": "Weinig directe impact. Het toont wel dat zelfs bij bedrijven met dezelfde eigenaar de prijs per aandeel een deal kan breken. Dat kan een nuttige les zijn voor latere gesprekken over waardering met investeerders.",
+   "kansen": [],
+   "kanttekening": "Het bedrag van 3.400 miljard dollar komt van Euronews. L'Echo noemt Tesla de grote verliezer, dat is een analyse en geen vaststaand feit.",
+   "itemIds": [
+    "nyt-drlazd",
+    "guardian-a55g7l",
+    "tijd-ond-1ijv4he",
+    "bbc-n6b84h",
+    "euronews-pmrpwb",
+    "lecho-122zmj5"
+   ]
+  },
+  {
+   "id": "s1-bbc-kk4ygw",
+   "titel": "Nvidia meldt zwaktes in interne controle na affaire topman",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Nvidia zegt dat het 'materiële zwaktes' vond in zijn interne controle op de financiële verslaggeving, in verband met de affaire van topman Jensen Huang. Daardoor wordt een financieel verslag uitgesteld en zakte het aandeel verder. De Tijd schrijft dat Nvidia mogelijk boekhoudkundige regels schond.",
+   "waaromBelangrijk": "Nvidia is een van de belangrijkste bedrijven achter de AI-golf. Problemen met bestuur en controle kunnen het vertrouwen van beleggers raken.",
+   "impactVoorJou": "Het toont hoe sterk één persoon aan de top een bedrijf kan raken. Wie later een bedrijf opricht, kan hieruit leren dat goed bestuur en onafhankelijke controle vroeg geregeld moeten worden.",
    "kansen": [
-    "Tools die particuliere beleggers waarschuwen voor dunne nachtelijke handel en grote koersverschillen buiten de gewone uren",
-    "Diensten die Europese beleggingsapps helpen om de verlengde Amerikaanse handelsuren goed te ondersteunen"
+    "Tools die jonge bedrijven helpen om interne controles en compliance vanaf de start op orde te zetten."
+   ],
+   "kanttekening": "Of er effectief regels geschonden zijn, is nog niet vastgesteld.",
+   "itemIds": [
+    "bbc-kk4ygw",
+    "tijd-ond-1ijv4fg"
+   ]
+  },
+  {
+   "id": "s2-lecho-122zmgj",
+   "titel": "OpenAI en Anthropic versnellen overstap naar post-kwantumcryptografie",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "OpenAI en Anthropic ontdekten elk afzonderlijk wiskundige zwaktes in bepaalde versleutelingssystemen die gegevens beschermen. Ze kondigen aan dat ze vanaf de eerste helft van 2027 versneld overstappen op 'post-kwantum'-cryptografie.",
+   "waaromBelangrijk": "Versleuteling beschermt onder meer bankgegevens. Als AI zwaktes kan vinden, kunnen veel organisaties sneller moeten overstappen op nieuwe technieken.",
+   "impactVoorJou": "Dit kan een grote vraag naar beveiligingsexpertise doen ontstaan, ook bij kleinere bedrijven die niet weten waar te beginnen. Het onderwerp zal mogelijk vaak terugkomen in gesprekken over AI en risico.",
+   "kansen": [
+    "Een dienst die kmo's helpt in kaart te brengen welke versleuteling ze gebruiken en wat vervangen moet worden.",
+    "Opleidingen over post-kwantumcryptografie voor IT-teams."
+   ],
+   "kanttekening": "Welke systemen precies zwak zijn en hoe ernstig, staat niet in het artikel.",
+   "itemIds": [
+    "lecho-122zmgj"
+   ]
+  },
+  {
+   "id": "s3-lecho-122znak",
+   "titel": "Blue Origin haalt meer dan 10 miljard dollar op",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Ruimtevaartbedrijf Blue Origin heeft meer dan 10 miljard dollar opgehaald, tegen een waardering van 140 miljard dollar. Coatue, Goldman Sachs, JPMorganChase, Amazon, Nvidia, OpenAI en Jeff Bezos doen mee.",
+   "waaromBelangrijk": "Zulke bedragen tonen dat investeerders ruimtevaart als een groeimarkt zien. Dat AI-bedrijven meedoen, wijst mogelijk op interesse in infrastructuur in de ruimte.",
+   "impactVoorJou": "Ruimtevaart wordt steeds meer een commerciële markt. Er kunnen kansen ontstaan bij toeleveranciers en diensten rond satellieten, ook voor kleinere spelers.",
+   "kansen": [
+    "Diensten die satellietgegevens omzetten in bruikbare informatie voor bedrijven of overheden."
+   ],
+   "kanttekening": "Alleen L'Echo brengt dit nieuws in deze selectie.",
+   "itemIds": [
+    "lecho-122znak"
+   ]
+  },
+  {
+   "id": "s4-cnbc-1vfuuhw",
+   "titel": "New York Times koopt filmplatform Letterboxd",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "The New York Times Company koopt Letterboxd, een sociaal platform om films te loggen en te beoordelen, voor 330 miljoen dollar. De deal moet begin 2027 rond zijn. Het platform blijft gratis toegankelijk, met betaalde abonnementen.",
+   "waaromBelangrijk": "Mediabedrijven kopen communities met trouwe gebruikers om hun abonnementsmodel te versterken.",
+   "impactVoorJou": "Een nicheplatform rond een passie kan veel waard worden. Dat kan inspireren om te kijken welke hobby's of interesses nog geen goede community-app hebben.",
+   "kansen": [
+    "Een community-app rond een andere passie (boeken, podcasts, wijn) met een gratis basis en betaalde extra's."
    ],
    "kanttekening": "",
    "itemIds": [
-    "nyt-ejo9cm",
+    "cnbc-1vfuuhw",
+    "guardian-928lcf"
+   ]
+  },
+  {
+   "id": "s5-cnbc-1k3lswt",
+   "titel": "Nieuw obesitasmiddel van Eli Lilly verslaat Zepbound in studie",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Een nieuw obesitasmiddel van Eli Lilly is het eerste dat in een directe studie in een late fase meer gewichtsverlies geeft dan Zepbound. Lilly wil in het eerste kwartaal van 2027 goedkeuring aanvragen bij de Amerikaanse FDA.",
+   "waaromBelangrijk": "Obesitasmiddelen zijn een van de grootste groeimarkten in de farma. Een sterker middel kan die markt nog groter maken.",
+   "impactVoorJou": "De opgang van zulke medicijnen kan andere sectoren raken, zoals voeding en fitness. Wie daar een zaak wil starten, houdt hier best rekening mee.",
+   "kansen": [
+    "Begeleiding of voedingsapps voor mensen die zulke medicijnen gebruiken."
+   ],
+   "kanttekening": "Het middel is nog niet goedgekeurd.",
+   "itemIds": [
+    "cnbc-1k3lswt"
+   ]
+  },
+  {
+   "id": "s6-bbc-vbsrnn",
+   "titel": "Wall Street start met handel 23 uur per dag",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "De Amerikaanse aandelenmarkt is begonnen met handel gedurende 23 uur per dag. Beleggers in Aziatische financiële centra kunnen zo makkelijker Amerikaanse aandelen verhandelen tijdens hun eigen werkdag. Volgens The Guardian komt de stap door de populariteit van handelsapps en de 24-uurshandel in crypto en valuta.",
+   "waaromBelangrijk": "Beurzen passen zich aan aan beleggers over de hele wereld die altijd willen kunnen handelen.",
+   "impactVoorJou": "Wie belegt, kan straks op meer momenten handelen. Dat kan ook meer schommelingen buiten de klassieke uren geven.",
+   "kansen": [
+    "Tools die particuliere beleggers waarschuwen bij grote koersbewegingen buiten de gewone beursuren."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "bbc-vbsrnn",
     "guardian-10vb18b"
    ]
   },
   {
-   "id": "s1-tijd-ond-1ijv3n5",
-   "titel": "Thierry Peugeot wil andere leiding bij Stellantis",
+   "id": "s7-euronews-kqzksg",
+   "titel": "EU versoepelt fusieregels voor 'Europese kampioenen'",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "hoog",
+   "watGebeurt": "De Europese Unie versoepelt haar regels voor fusies, zodat bedrijven kunnen uitgroeien tot wereldspelers. Duitsland en Frankrijk drongen aan op de wijziging. Toezichthouders zeggen dat consumenten beschermd blijven tegen hogere prijzen.",
+   "waaromBelangrijk": "Grotere Europese bedrijven kunnen beter concurreren met Amerikaanse en Chinese spelers, maar minder concurrentie kan ook nadelen hebben.",
+   "impactVoorJou": "Meer fusies kunnen betekenen dat grote bedrijven sneller startups overnemen. Dat kan een kans zijn om te verkopen, maar ook een markt moeilijker maken voor nieuwkomers.",
+   "kansen": [],
+   "kanttekening": "Of consumenten echt beschermd blijven, is een claim van de toezichthouders.",
+   "itemIds": [
+    "euronews-kqzksg"
+   ]
+  },
+  {
+   "id": "s8-euronews-1haakpb",
+   "titel": "Lufthansa biedt 2,55 miljard euro voor TAP",
    "categorie": "economie",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Thierry Peugeot roept op tot een managementwijziging bij autobouwer Stellantis, waarvan de beurskoers fors gedaald is. Daarmee gaat hij in tegen de rest van de familie Peugeot, die publiek achter CEO Antonio Filosa blijft staan. Volgens L'Echo verhoogt de koersval de druk op de topman.",
-   "waaromBelangrijk": "Stellantis is een van de grootste autobouwers van Europa. Onenigheid bij een belangrijke aandeelhoudersfamilie kan wijzen op diepere twijfels over de koers van het bedrijf in een moeilijke automarkt.",
-   "impactVoorJou": "Weinig directe impact. Het is wel een goed voorbeeld van hoe familieaandeelhouders invloed uitoefenen op een beursgenoteerd bedrijf, nuttig gespreksmateriaal over governance en de Europese autosector.",
+   "watGebeurt": "Lufthansa wil 2,55 miljard euro betalen voor de Portugese luchtvaartmaatschappij TAP. De Portugese regering wil een volledige en snelle privatisering. Linkse partijen en werknemersverenigingen vragen uitleg en garanties.",
+   "waaromBelangrijk": "De Europese luchtvaart consolideert verder: grote groepen kopen kleinere nationale maatschappijen.",
+   "impactVoorJou": "Beperkte directe impact. Minder concurrenten kan op termijn invloed hebben op ticketprijzen.",
    "kansen": [],
-   "kanttekening": "Het gaat om de oproep van één familielid. De rest van de familie steunt de CEO publiek, en of er effectief iets verandert, is onduidelijk.",
+   "kanttekening": "De deal is nog niet rond en er is politiek verzet.",
    "itemIds": [
-    "tijd-ond-1ijv3n5",
-    "lecho-122zlpw"
+    "euronews-1haakpb"
    ]
   },
   {
-   "id": "s2-tijd-ond-1ijv4a1",
-   "titel": "Standard Chartered legt digitaal bankieren tijdelijk stil voor cyberbeveiliging",
-   "categorie": "tech",
+   "id": "s9-scmp-m8yeeg",
+   "titel": "Hongkong schorst vierde bedrijf om vermoedelijk gemanipuleerde beursgang",
+   "categorie": "beleid",
    "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "De Britse grootbank Standard Chartered schort tijdelijk digitale bankdiensten op voor duizenden klanten. De bank wil zo in allerijl haar cyberbeveiliging versterken. Volgens De Tijd is het een voorsmaakje van wat bankklanten wereldwijd mogelijk te wachten staat nu AI de veiligheidssystemen in de financiële sector bedreigt.",
-   "waaromBelangrijk": "Een grote bank die haar eigen digitale kanalen dichtzet om veiligheidsredenen is uitzonderlijk. Het toont hoe ernstig de sector de dreiging van aanvallen met AI inschat.",
-   "impactVoorJou": "Als bankklant kan je vaker storingen of extra controles zien wanneer banken hun beveiliging opdrijven. Voor een toekomstige ondernemer is cyberbeveiliging in de financiële sector een groeiende markt, zeker als oude systemen onder druk komen te staan door nieuwe AI-technieken.",
-   "kansen": [
-    "Beveiligingsdiensten die banken helpen hun systemen te testen tegen aanvallen met AI",
-    "Oplossingen die bij een tijdelijke stillegging de klant toch toegang geven tot basisdiensten"
-   ],
-   "kanttekening": "De link met AI-dreiging is de duiding van De Tijd. Het uittreksel zegt niet welke kwetsbaarheid precies de aanleiding was.",
+   "belang": "middel",
+   "watGebeurt": "De beurstoezichthouder van Hongkong heeft de handel in ContiOcean Environment Tech Group laten schorsen. Het is het vierde bedrijf in drie maanden dat geschorst wordt wegens vermoedelijke manipulatie bij een beursgang.",
+   "waaromBelangrijk": "Hongkong kent veel beursgangen, maar fraude kan het vertrouwen van beleggers ondermijnen.",
+   "impactVoorJou": "Het toont dat een beursgang niet automatisch een teken van kwaliteit is. Goed onderzoek blijft nodig voor wie belegt in nieuwe noteringen.",
+   "kansen": [],
+   "kanttekening": "Het gaat om vermoedens; schuld is niet bewezen.",
    "itemIds": [
-    "tijd-ond-1ijv4a1"
+    "scmp-m8yeeg"
    ]
   },
   {
-   "id": "s3-tijd-ond-1ijv3jd",
-   "titel": "Amerikaanse beurswaakhond klaagt topman Freedom Holding aan voor fraude",
+   "id": "s10-tijd-ond-1ijv575",
+   "titel": "Action opent deel van Belgische winkels op zondag",
    "categorie": "economie",
-   "regio": "wereld",
+   "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "De Amerikaanse beurstoezichthouder heeft de Kazachse ondernemer Timor Turlov aangeklaagd voor fraude met zijn beleggersplatform Freedom Holding. Turlov, ook voorzitter van de wereldwijde schaakbond FIDE, zou voor 4 miljard dollar gesjoemeld hebben.",
-   "waaromBelangrijk": "Een fraudezaak van deze omvang rond een beleggersplatform kan het vertrouwen in snelgroeiende brokers en beleggingsapps raken.",
-   "impactVoorJou": "Als je via een minder bekend platform belegt, is dit een herinnering om na te gaan wie erachter zit en onder welk toezicht het valt. Voor wie een fintech wil bouwen, toont het hoe zwaar toezichthouders kijken naar transparantie.",
+   "watGebeurt": "Een deel van de Belgische winkels van Action gaat vanaf april op zondagochtend open, tot uiterlijk 12.30 uur. Action sloot daarvoor een nieuwe cao met vakbond SETCa, met betere loon- en arbeidsvoorwaarden vanaf januari. Eerder gingen al de meeste supermarkten op zondag open.",
+   "waaromBelangrijk": "Zondagsopening wordt in België stilaan de norm in de handel.",
+   "impactVoorJou": "Als winkels op zondag opengaan, verschuift het koopgedrag. Dat kan kansen geven voor diensten die op dat ritme inspelen.",
    "kansen": [
-    "Diensten die particuliere beleggers helpen de betrouwbaarheid en het toezicht van een beleggingsplatform te controleren"
-   ],
-   "kanttekening": "Het gaat om een aanklacht. De beschuldigingen zijn nog niet bewezen.",
-   "itemIds": [
-    "tijd-ond-1ijv3jd"
-   ]
-  },
-  {
-   "id": "s4-techcabal-1yqcltg",
-   "titel": "Nigeriaanse bezorger Chowdeck haalt 21 miljoen dollar op",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Chowdeck, een maaltijdbezorger uit Lagos, heeft een financieringsronde van 21 miljoen dollar afgerond. Hoe meer bestellingen het bedrijf in een buurt krijgt, hoe goedkoper elke levering wordt. De ronde moet uitwijzen of boodschappen die routes drukker kunnen maken en of Chowdeck hetzelfde voordeel kan opbouwen in steden waar concurrenten al een voorsprong hebben.",
-   "waaromBelangrijk": "Bezorging draait op dichtheid, het principe dat elke extra bestelling op dezelfde route de kost per levering verlaagt. Investeerders blijven daar in Afrika geld in steken, ook al staat het model elders onder druk.",
-   "impactVoorJou": "Het is een leerrijk voorbeeld van hoe een startup groeit door eerst één stad te domineren voor ze uitbreidt. Wie een platform wil bouwen, kan hier zien waarom lokale dichtheid vaak belangrijker is dan snel naar veel steden gaan.",
-   "kansen": [
-    "Boodschappen of andere producten toevoegen aan bestaande bezorgroutes om de kost per rit te verlagen",
-    "Software die kleine lokale bezorgers helpt hun routes te bundelen"
+    "Diensten voor flexibele personeelsplanning in de handel, nu meer winkels op zondag openen."
    ],
    "kanttekening": "",
    "itemIds": [
-    "techcabal-1yqcltg"
+    "tijd-ond-1ijv575",
+    "lecho-122zn8z"
    ]
   },
   {
-   "id": "s5-bbc-12qe2iw",
-   "titel": "Duurdere brandstof zet lagekostenmaatschappijen onder druk",
+   "id": "s11-tijd-ond-1ijv576",
+   "titel": "Weinig wind en zon zet Belgisch stroomnet onder druk",
    "categorie": "economie",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Luchtvaartmaatschappijen worstelen met een diepe en aanhoudende stijging van de brandstofkosten. Volgens de BBC komt die stijging door het conflict in het Midden-Oosten. De BBC stelt de vraag of meer budgetmaatschappijen failliet zullen gaan en of tickets duurder worden.",
-   "waaromBelangrijk": "Budgetmaatschappijen werken met kleine marges, waardoor hogere brandstofprijzen hen hard kunnen raken. Dat kan gevolgen hebben voor ticketprijzen en het aanbod van goedkope vluchten.",
-   "impactVoorJou": "Goedkoop vliegen zou duurder of beperkter kunnen worden, wat ook reisplannen of zakenreizen kan raken. Het toont hoe gevoelig sommige sectoren zijn voor energieprijzen.",
-   "kansen": [
-    "Diensten die reizigers helpen goedkope alternatieven te vinden, zoals trein of gecombineerde reizen, als vliegen duurder wordt"
-   ],
-   "kanttekening": "Faillissementen en hogere prijzen zijn een vraag die de BBC stelt, geen vaststelling.",
-   "itemIds": [
-    "bbc-12qe2iw"
-   ]
-  },
-  {
-   "id": "s6-scmp-10yfors",
-   "titel": "Speculatie over Tesla-fabriek in Shanghai bij mogelijke fusie met SpaceX",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Er is opnieuw speculatie over de toekomst van de Gigafactory van Tesla in Shanghai, nu er sprake is van een mogelijke fusie tussen Tesla en SpaceX. Elon Musk is bezig zijn bedrijven samen te brengen. Volgens industriemensen en analisten die de South China Morning Post sprak, is de kans klein dat hij de fabriek sluit of verkoopt, gezien het belang ervan.",
-   "waaromBelangrijk": "Een fusie tussen een autobouwer en een ruimtevaartbedrijf met defensiebanden kan vragen oproepen over activiteiten in China. Dat raakt aan de spanning tussen techbedrijven, geopolitiek en productieketens.",
-   "impactVoorJou": "Weinig directe impact, maar het is een nuttig voorbeeld van hoe geopolitiek de strategie van grote techbedrijven kan sturen. Wie later internationaal wil produceren, ziet hier hoe afhankelijkheid van één land een risico kan worden.",
-   "kansen": [],
-   "kanttekening": "Het gaat om speculatie en een mogelijke fusie, niet om een beslissing.",
-   "itemIds": [
-    "scmp-10yfors"
-   ]
-  },
-  {
-   "id": "s7-bbc-1b9kld6",
-   "titel": "Britse minister waarschuwt voor wetten die AI afremmen",
-   "categorie": "beleid",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "De Britse minister van Economie, Jonathan Reynolds, waarschuwt tegen wetten die de ontwikkeling van AI vertragen. Volgens hem zou het Verenigd Koninkrijk de toegang tot nieuwe AI-modellen verliezen als het de vooruitgang in de sector blokkeert.",
-   "waaromBelangrijk": "Het VK kiest duidelijk voor een lichtere aanpak van AI-regels. Dat kan het verschil met de strengere Europese aanpak groter maken.",
-   "impactVoorJou": "Als je een AI-startup overweegt, kunnen verschillen in regelgeving tussen het VK en de EU meespelen bij de keuze waar je eerst lanceert. Het is goed om die verschillen te volgen.",
-   "kansen": [
-    "Advies of software die startups helpt te voldoen aan verschillende AI-regels in het VK en de EU"
-   ],
-   "kanttekening": "Het is het standpunt van één minister, geen nieuwe wet.",
-   "itemIds": [
-    "bbc-1b9kld6"
-   ]
-  },
-  {
-   "id": "s8-bbc-8tun20",
-   "titel": "Jensen Huang onder vuur in de Senaat, techsector bereidt zich voor op meer controle",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Nvidia-topman Jensen Huang werd stevig ondervraagd in de Amerikaanse Senaat. Volgens de BBC hadden grote techbedrijven zich verbonden met de Republikeinen van Trump. Binnenkort controleren de Democraten het Congres, en topmannen herdenken hun aanpak.",
-   "waaromBelangrijk": "Een verschuiving van de macht in het Congres kan leiden tot strengere controle op grote techbedrijven. Dat kan regels rond AI, chips en China beïnvloeden.",
-   "impactVoorJou": "Veranderende Amerikaanse politiek rond tech kan op termijn ook Europese startups raken, bijvoorbeeld via exportregels voor chips of strengere eisen voor AI. Het is goed gespreksmateriaal over de band tussen politiek en big tech.",
-   "kansen": [],
-   "kanttekening": "Dat de ondervraging een voorbode is van meer druk, is de analyse van de BBC.",
-   "itemIds": [
-    "bbc-8tun20"
-   ]
-  },
-  {
-   "id": "s9-euronews-1cq18qu",
-   "titel": "Jonge Zuid-Koreanen kopen online zonder dat er iets geleverd wordt",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "laag",
-   "watGebeurt": "Jonge Zuid-Koreanen 'kopen' afhaalmaaltijden, kleding en zelfs luxetassen op parodiesites die nooit leveren. Deze trend van 'dopamine shopping' belooft het gevoel van een koopsessie zonder de rekening. Een verslavingsexpert waarschuwt dat het verlangen kan blijven of zelfs sterker kan worden.",
-   "waaromBelangrijk": "De trend toont hoe sterk het gevoel van kopen los kan staan van het product zelf. Dat zegt iets over koopgedrag en over de psychologie achter e-commerce.",
-   "impactVoorJou": "Voor wie later een consumentenproduct bouwt, is dit een inzicht in wat mensen echt zoeken bij online winkelen. Tegelijk is het een waarschuwing: inspelen op impulsen kan ethische vragen oproepen.",
-   "kansen": [
-    "Apps die mensen helpen impulsaankopen te beperken door het koopgevoel te geven zonder uitgave, met aandacht voor gezond gebruik"
-   ],
-   "kanttekening": "De expert wijst op een risico dat de verslaving sterker wordt.",
-   "itemIds": [
-    "euronews-1cq18qu"
-   ]
-  },
-  {
-   "id": "s10-vrt-k3nyzb",
-   "titel": "Proefmetingen in Lommel moeten aardwarmte voor warmtenet in kaart brengen",
-   "categorie": "beleid",
    "regio": "belgie",
-   "belang": "laag",
-   "watGebeurt": "De Vlaamse onderzoeksorganisatie VITO en het Nederlandse Seismic Mechatronics voeren proeftrillingen uit in de bodem van Lommel, tot 4 kilometer diep. Tractoren met seismische meetapparatuur rijden daarvoor door de straten. De metingen moeten uitwijzen hoeveel aardwarmte er is en of een warmtenet mogelijk is.",
-   "waaromBelangrijk": "Aardwarmte kan een lokale bron van verwarming zijn die minder afhangt van olie en gas. Dat is relevant nu energieprijzen onder druk staan.",
-   "impactVoorJou": "Als warmtenetten met aardwarmte doorbreken, kan er in Vlaanderen een nieuwe markt ontstaan voor installatie, onderhoud en meting. Het project zit nog in de onderzoeksfase, dus de impact is voorlopig klein.",
+   "belang": "middel",
+   "watGebeurt": "Netbeheerder Elia moest maandagavond een uitzonderlijk hoge prijs betalen om het elektriciteitsnet in evenwicht te houden. Kort na 17 uur lag het verbruik veel hoger dan verwacht, bij weinig wind en zon en koud weer.",
+   "waaromBelangrijk": "Hoe meer stroom uit wind en zon komt, hoe belangrijker het wordt om vraag en aanbod goed op elkaar af te stemmen.",
+   "impactVoorJou": "Flexibiliteit in het stroomnet kan geld waard worden. Dat kan een interessante markt zijn voor starters in energie en software.",
    "kansen": [
-    "Diensten rond aansluiting en beheer van woningen op lokale warmtenetten"
+    "Software die verbruik van bedrijven of gezinnen automatisch verschuift naar goedkope momenten.",
+    "Batterijopslag voor kmo's die zo op onbalansprijzen kunnen inspelen."
    ],
-   "kanttekening": "Het gaat om metingen. Of een warmtenet er effectief komt, is nog niet beslist.",
+   "kanttekening": "",
    "itemIds": [
-    "vrt-k3nyzb"
+    "tijd-ond-1ijv576"
    ]
   },
   {
-   "id": "s11-lecho-122zkrt",
-   "titel": "Laadsector worstelt met snelle groei van elektrische wagens",
-   "categorie": "economie",
-   "regio": "europa",
+   "id": "s12-techcabal-1ovbyp",
+   "titel": "Shekel Mobility haalt 40 miljoen dollar op voor Afrikaanse autodealers",
+   "categorie": "startups",
+   "regio": "wereld",
    "belang": "laag",
-   "watGebeurt": "Volgens L'Echo staat de sector van laadpalen voor uitdagingen: toegang tot stroomvermogen, en verkopen en wetgeving die niet altijd voorspelbaar zijn. De sector kijkt tien jaar vooruit en blijft zijn netwerk van laadpalen uitbreiden.",
-   "waaromBelangrijk": "Zonder voldoende laadpunten en netcapaciteit kan de overstap naar elektrische wagens vertragen. Netcapaciteit wordt zo een knelpunt voor een hele sector.",
-   "impactVoorJou": "Laadinfrastructuur blijft een groeimarkt, maar wel een met afhankelijkheid van netbeheerders en regelgeving. Wie hierin wil ondernemen, kan beter mikken op het oplossen van de knelpunten dan op meer palen.",
+   "watGebeurt": "Shekel Mobility heeft 40 miljoen dollar aan financieringsfaciliteiten verzekerd. Daarmee wil het autodealers op het Afrikaanse continent helpen om meer voertuigen te kopen en uit te breiden.",
+   "waaromBelangrijk": "Financiering voor kleine handelaars is in veel opkomende markten een groot knelpunt.",
+   "impactVoorJou": "Dit toont een model dat ook elders kan werken: kapitaal verstrekken aan een specifieke groep handelaars, op basis van kennis van hun sector.",
    "kansen": [
-    "Software die laadpunten slim verdeelt over het beschikbare netvermogen",
-    "Diensten die bedrijven helpen hun laadbehoefte te plannen ondanks onzekere regelgeving"
+    "Gespecialiseerde voorraadfinanciering voor een niche van handelaars die banken slecht bedienen."
    ],
-   "kanttekening": "Het uittreksel noemt geen cijfers of specifieke markt.",
+   "kanttekening": "Het gaat om financieringsfaciliteiten, niet noodzakelijk om eigen vermogen.",
    "itemIds": [
-    "lecho-122zkrt"
+    "techcabal-1ovbyp"
+   ]
+  },
+  {
+   "id": "s13-row-168ucbu",
+   "titel": "Golfstaten testen AI-modellen op lokale taal en gewoonten",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "laag",
+   "watGebeurt": "De Verenigde Arabische Emiraten, Qatar en Saudi-Arabië zijn begonnen met examens voor chatbots die in het Arabisch werken. Volgens Rest of World bepalen de resultaten mee wat de regio verder ontwikkelt.",
+   "waaromBelangrijk": "Landen willen AI die hun taal en cultuur goed begrijpt, en niet alleen Engelstalige modellen.",
+   "impactVoorJou": "Ook voor kleinere talen, zoals het Nederlands, kan er vraag zijn naar tests en aanpassingen van AI-modellen.",
+   "kansen": [
+    "Een testbank die AI-modellen beoordeelt op een kleinere taal en lokale context."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "row-168ucbu"
    ]
   }
  ],
  "items": [
   {
-   "id": "bbc-12qe2iw",
-   "sourceId": "bbc",
-   "titel": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "snippet": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "datum": 1796601938000
+   "id": "nyt-drlazd",
+   "sourceId": "nyt",
+   "titel": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "snippet": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+   "datum": 1796686374000
   },
   {
-   "id": "scmp-10yfors",
-   "sourceId": "scmp",
-   "titel": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
-   "link": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
-   "snippet": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire. Industry officials and analysts said chances were slim that the world’s richest man would close down or sell the assembly given its importan…",
-   "datum": 1796601616000
-  },
-  {
-   "id": "tijd-ond-1ijv4a1",
-   "sourceId": "tijd-ond",
-   "titel": "Britse grootbank Standard Chartered schort digitaal bankieren op om cyberveiligheid op te lappen",
-   "link": "https://www.tijd.be/r/t/1/id/10708403",
-   "snippet": "De Britse grootbank geeft een voorsmaakje van wat bankenklanten wereldwijd mogelijk te wachten staat nu AI de veiligheidssystemen in de financiële sector bedreigt. Ze schort tijdelijk digitale bankdiensten voor duizenden klanten op om in allerijl haar cyberbeveiliging te versterken.",
-   "datum": 1796579567000
-  },
-  {
-   "id": "vrt-k3nyzb",
-   "sourceId": "vrt",
-   "titel": "Proeftrillingen tot 4 kilometer diep in Lommel moeten uitwijzen of een warmtenet met aardwarmte mogelijk is",
-   "link": "https://vrtnws.be/p.dLReZQKdP",
-   "snippet": "Binnenkort zien de Lommelaren tractoren met seismische meetapparatuur door hun straten rijden. Dat komt omdat de Vlaamse onderzoeksorganisatie VITO en het Nederlandse Seismic Mechatronics proeftrillingen uitvoeren in de bodem, tot wel 4 kilometer diep. Het doel van deze metingen is in kaart te brengen hoeveel aardwa…",
-   "datum": 1796579221000
-  },
-  {
-   "id": "lecho-122zkrt",
+   "id": "lecho-122znak",
    "sourceId": "lecho",
-   "titel": "Face au boom de la voiture électrique, faut-il s’inquiéter pour la recharge?",
-   "link": "https://www.lecho.be/r/t/1/id/10708250",
-   "snippet": "L’accès à la puissance, la prédictibilité, pas toujours simple, des ventes et de la législation défient le secteur de la recharge. Mais celui-ci regarde à dix ans et continuera d’étendre son réseau de bornes.",
-   "datum": 1796576756000
+   "titel": "Blue Origin lève 10 milliards de dollars, à une valorisation de 140 milliards",
+   "link": "https://www.lecho.be/r/t/1/id/10708550",
+   "snippet": "Blue Origin annonce avoir levé plus de 10 milliards de dollars, valorisant l’entreprise à 140 milliards. Le tour de table réunit Coatue, Goldman Sachs, JPMorganChase, Amazon, Nvidia, OpenAI et Jeff Bezos.",
+   "datum": 1796680704000
   },
   {
-   "id": "bbc-1b9kld6",
+   "id": "bbc-kk4ygw",
    "sourceId": "bbc",
-   "titel": "Business secretary warns against laws to slow AI development",
-   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-   "datum": 1796568217000
+   "titel": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+   "datum": 1796678190000
+  },
+  {
+   "id": "tijd-ond-1ijv575",
+   "sourceId": "tijd-ond",
+   "titel": "Ook Action opent op zondag deel van zijn winkels",
+   "link": "https://www.tijd.be/r/t/1/id/10708537",
+   "snippet": "Nadat de meeste supermarkten hun winkels op zondag hebben geopend, volgt nu ook de budgetwinkelketen Action dat voorbeeld.",
+   "datum": 1796668281000
+  },
+  {
+   "id": "lecho-122zn8z",
+   "sourceId": "lecho",
+   "titel": "Une partie des magasins Action belges ouvriront le dimanche à partir d’avril",
+   "link": "https://www.lecho.be/r/t/1/id/10708539",
+   "snippet": "Une partie des magasins Action en Belgique ouvriront le dimanche matin à partir d’avril, au plus tard jusqu’à 12h30. Action a signé une nouvelle CCT avec le SETCa, avec des conditions salariales et de travail améliorées dès janvier.",
+   "datum": 1796667750000
+  },
+  {
+   "id": "tijd-ond-1ijv576",
+   "sourceId": "tijd-ond",
+   "titel": "Amper wind of zon en ook nog eens koud: Belgisch elektriciteitsnet onder druk",
+   "link": "https://www.tijd.be/r/t/1/id/10708538",
+   "snippet": "Transmissienetbeheerder Elia heeft maandagavond een uitzonderlijk hoge prijs moeten betalen om het elektriciteitsnet in evenwicht te houden. Kort na 17 uur lag het verbruik fors hoger dan vooraf ingeschat. Ook de rest van de avond was de onbalans groot.",
+   "datum": 1796666969000
+  },
+  {
+   "id": "guardian-a55g7l",
+   "sourceId": "guardian",
+   "titel": "Elon Musk’s Tesla and SpaceX end merger talks",
+   "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+   "snippet": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange…",
+   "datum": 1796666922000
+  },
+  {
+   "id": "cnbc-1vfuuhw",
+   "sourceId": "cnbc",
+   "titel": "New York Times to acquire film review platform Letterboxd",
+   "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+   "snippet": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+   "datum": 1796663751000
+  },
+  {
+   "id": "lecho-122zmgj",
+   "sourceId": "lecho",
+   "titel": "OpenAI et Anthropic passent à la cryptographie post-quantique",
+   "link": "https://www.lecho.be/r/t/1/id/10708458",
+   "snippet": "Après avoir découvert séparément des faiblesses mathématiques dans certains systèmes de chiffrement protégeant les données, OpenAI et Anthropic ont annoncé accélérer leur passage à la cryptographie «post-quantique» dès le premier semestre 2027.",
+   "datum": 1796662907000
+  },
+  {
+   "id": "tijd-ond-1ijv4he",
+   "sourceId": "tijd-ond",
+   "titel": "Elon Musk ziet droom van fusie Tesla en SpaceX uit elkaar spatten",
+   "link": "https://www.tijd.be/r/t/1/id/10708484",
+   "snippet": "Er komt tot nader order geen megafusie van de twee grootste bedrijven uit het imperium van Elon Musk. Tesla en SpaceX raakten het niet eens over de waardering. Daardoor moet Musk zijn droom van meer vrijheid bij het uitbouwen van zijn techvisie opbergen.",
+   "datum": 1796661727000
+  },
+  {
+   "id": "lecho-122zmj5",
+   "sourceId": "lecho",
+   "titel": "Pourquoi Tesla serait le grand perdant de l’échec d’une fusion avec SpaceX",
+   "link": "https://www.lecho.be/r/t/1/id/10708483",
+   "snippet": "SpaceX n’a pas cédé sur la question du prix des actions Tesla. La fusion pourrait ne pas avoir lieu. En attendant, Tesla retourne à ses propres défis faits de robotique, conduite autonome et concurrence croissante.",
+   "datum": 1796657764000
+  },
+  {
+   "id": "tijd-ond-1ijv4fg",
+   "sourceId": "tijd-ond",
+   "titel": "Escapades Jensen Huang werpen vraag op of Nvidia boekhoudkundige regels schond",
+   "link": "https://www.tijd.be/r/t/1/id/10708460",
+   "snippet": "CEO Jensen Huang is na zijn comeback bij de chipreus Nvidia allerminst op het droge. Door zijn romantische escapades pleegde Nvidia mogelijk ook inbreuken op de boekhoudkundige regels.",
+   "datum": 1796657472000
+  },
+  {
+   "id": "bbc-n6b84h",
+   "sourceId": "bbc",
+   "titel": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "snippet": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "datum": 1796655045000
+  },
+  {
+   "id": "guardian-928lcf",
+   "sourceId": "guardian",
+   "titel": "New York Times agrees to acquire film platform Letterboxd for $330m",
+   "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+   "snippet": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on Monday. Founded in 2011, Letterboxd, whic…",
+   "datum": 1796654196000
+  },
+  {
+   "id": "techcabal-1ovbyp",
+   "sourceId": "techcabal",
+   "titel": "Shekel Mobility secures $40 million to finance Africa’s car dealerships",
+   "link": "https://techcabal.com/2026/12/07/shekel-mobility-40-million-financing/",
+   "snippet": "Shekel Mobility has secured $40 million in financing facilities to help car dealerships buy more vehicles and expand their operations across the continent.",
+   "datum": 1796648541000
+  },
+  {
+   "id": "scmp-m8yeeg",
+   "sourceId": "scmp",
+   "titel": "Hong Kong suspends trading in ContiOcean as IPO manipulation crackdown widens",
+   "link": "https://www.scmp.com/business/markets/article/3377174/hong-kong-suspends-trading-contiocean-ipo-manipulation-crackdown-widens",
+   "snippet": "Hong Kong’s Securities and Futures Commission (SFC) has ordered the stock exchange to suspend trading in ContiOcean Environment Tech Group, the fourth company the watchdog has suspended in three months over suspected IPO manipulation. “The SFC has serious concerns that ContiOcean’s IPO may have been rigged to create…",
+   "datum": 1796647169000
+  },
+  {
+   "id": "euronews-pmrpwb",
+   "sourceId": "euronews",
+   "titel": "SpaceX and Tesla walk away from $3.4 trillion merger",
+   "link": "https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger",
+   "snippet": "Negotiations to consolidate Elon Musk's aerospace and electric-vehicle empires collapsed following a deadlock over how to value the combined entity.",
+   "datum": 1796645643000
+  },
+  {
+   "id": "bbc-vbsrnn",
+   "sourceId": "bbc",
+   "titel": "New 23-hour-a-day Wall Street trading kicks off",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+   "datum": 1796644604000
+  },
+  {
+   "id": "cnbc-1k3lswt",
+   "sourceId": "cnbc",
+   "titel": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "snippet": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+   "datum": 1796643001000
+  },
+  {
+   "id": "euronews-kqzksg",
+   "sourceId": "euronews",
+   "titel": "EU loosens merger rules to help companies become 'global champions'",
+   "link": "https://www.euronews.com/2026/12/07/eu-loosens-merger-rules-to-help-companies-become-global-champions",
+   "snippet": "Germany and France have pushed for changes but regulators insist that shoppers will still be protected from higher prices.",
+   "datum": 1796641323000
+  },
+  {
+   "id": "row-168ucbu",
+   "sourceId": "row",
+   "titel": "The Gulf is putting AI models to the test on local customs and language",
+   "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "snippet": "The UAE, Qatar, and Saudi Arabia have started setting exams for chatbots that work in Arabic, and the marks are shaping what the region builds next.",
+   "datum": 1796641200000
+  },
+  {
+   "id": "euronews-1haakpb",
+   "sourceId": "euronews",
+   "titel": "Lufthansa offers €2.55 billion for TAP as Portuguese government urges full and immediate privatisation",
+   "link": "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio",
+   "snippet": "Lufthansa is ready to pay €2.55 billion for Portuguese airline TAP, in a deal the government wants resolved soon. Political parties on the left and worker associations have demanded explanations and safeguards about the privatisation process.",
+   "datum": 1796631575000
   },
   {
    "id": "guardian-10vb18b",
@@ -263,119 +428,111 @@
    "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
    "snippet": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But those chimes will become less significant as the US stock market embraces roun…",
    "datum": 1796567973000
-  },
-  {
-   "id": "techcabal-1yqcltg",
-   "sourceId": "techcabal",
-   "titel": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
-   "link": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/",
-   "snippet": "The more orders Chowdeck gets in a Lagos neighbourhood, the less it costs to deliver each one. Its $21 million round will test whether groceries can make those routes busier and whether Chowdeck can build the same advantage in cities where rivals already have a head start.",
-   "datum": 1796566656000
-  },
-  {
-   "id": "lecho-122zlpw",
-   "sourceId": "lecho",
-   "titel": "La chute en bourse de Stellantis fait monter la pression sur le patron",
-   "link": "https://www.lecho.be/r/t/1/id/10708396",
-   "snippet": "Thierry Peugeot appelle à un changement de management au sein du constructeur automobile. Une prise de position qui tranche avec celle du reste de sa famille.",
-   "datum": 1796566130000
-  },
-  {
-   "id": "tijd-ond-1ijv3jd",
-   "sourceId": "tijd-ond",
-   "titel": "Amerikaanse beurswaakhond klaagt topman wereldwijde schaakbond aan voor miljardenfraude",
-   "link": "https://www.tijd.be/r/t/1/id/10708340",
-   "snippet": "De Amerikaanse beurstoezichthouder heeft de omstreden Kazachse ondernemer Timor Turlov aangeklaagd voor fraude met zijn beleggersplatform Freedom Holding. Turlov, die ook voorzitter is van de wereldwijde schaakbond FIDE, zou voor liefst 4 miljard dollar hebben gesjoemeld.",
-   "datum": 1796560906000
-  },
-  {
-   "id": "nyt-ejo9cm",
-   "sourceId": "nyt",
-   "titel": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-   "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-   "snippet": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
-   "datum": 1796551255000
-  },
-  {
-   "id": "tijd-ond-1ijv3n5",
-   "sourceId": "tijd-ond",
-   "titel": "Thierry Peugeot roert zich bij krasselend Stellantis",
-   "link": "https://www.tijd.be/r/t/1/id/10708384",
-   "snippet": "De Peugeot-telg gaat met zijn oproep tot een managementwijziging bij de autobouwer lijnrecht in tegen zijn eigen familie, die publiek wel achter CEO Antonio Filosa blijft staan.",
-   "datum": 1796548325000
-  },
-  {
-   "id": "euronews-1cq18qu",
-   "sourceId": "euronews",
-   "titel": "Fake orders, real thrills: Why young South Koreans are turning to 'dopamine shopping'",
-   "link": "https://www.euronews.com/2026/12/06/fake-orders-real-thrills-why-young-south-koreans-are-turning-to-dopamine-shopping",
-   "snippet": "Young South Koreans are \"buying\" takeaways, clothes and even luxury bags on parody sites that never deliver. The \"dopamine shopping\" trend promises the rush of a spree without the bill. An addiction expert warns that cravings may persist or even grow stronger.",
-   "datum": 1796540086000
-  },
-  {
-   "id": "bbc-8tun20",
-   "sourceId": "bbc",
-   "titel": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-   "snippet": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-   "datum": 1796519076000
   }
  ],
  "gezienIds": [
-  "bbc-12qe2iw",
-  "bbc-1vf0lh5",
-  "scmp-10yfors",
-  "scmp-gcswbz",
-  "vrt-1txf6n0",
-  "vrt-1gwezuc",
-  "scmp-1jo573g",
-  "nyt-1rpoari",
-  "vrt-kcs6rd",
-  "vrt-1cqfytk",
-  "bbc-fy9fij",
-  "nyt-i8xffq",
-  "vrt-bfpk85",
-  "vrt-1xpmg2m",
-  "economist-mkzvoi",
-  "vrt-1cq72r3",
-  "tijd-ond-1ijv4a1",
-  "vrt-1bwvqz3",
-  "vrt-k3nyzb",
-  "vrt-unrd6k",
-  "lecho-122zkrt",
-  "vrt-ud0rf",
-  "lecho-122zk0e",
-  "vrt-1deev7a",
-  "nyt-1jw561p",
-  "bbc-1b9kld6",
-  "guardian-10vb18b",
-  "techcabal-1yqcltg",
-  "lecho-122zlpw",
-  "lecho-122zkp7",
-  "bbc-1vd93lz",
-  "tijd-ond-1ijv3jd",
-  "nyt-14irfx2",
-  "nyt-1fww1p8",
-  "bbc-1m6c0eb",
-  "lecho-122zjwu",
-  "nyt-s3506u",
-  "nyt-ejo9cm",
+  "scmp-1ak679h",
+  "bbc-ji98ub",
+  "nyt-drlazd",
+  "nyt-ew75cx",
+  "bbc-11lu9g6",
+  "scmp-1ldjar1",
+  "bbc-1avq4tp",
+  "vrt-3831mw",
+  "lecho-122znak",
+  "economist-vfmphc",
+  "bbc-kk4ygw",
+  "nyt-agxu70",
+  "tijd-ond-1i2wbzt",
+  "vrt-54jkxo",
+  "vrt-h3ia57",
+  "lecho-122zn9r",
+  "vrt-193w9ce",
+  "vrt-1yix007",
   "nyt-cigx87",
-  "tijd-ond-1ijv3n5",
-  "nyt-b4vpzo",
-  "scmp-px6ts2",
-  "bbc-8xosrf",
-  "lecho-122y1ah",
-  "euronews-1cq18qu",
-  "scmp-xi7x6j",
-  "nyt-mphcu0",
-  "bbc-8tun20",
-  "bbc-1fnit78",
-  "bbc-nv384h",
-  "scmp-zenvau",
-  "nyt-1kvq9xl",
-  "nyt-496hmf",
-  "lecho-122yxbs",
-  "techcabal-53bvu2"
+  "vrt-8vistx",
+  "vrt-fgqwje",
+  "vrt-bwyndd",
+  "nyt-rnvbzb",
+  "vrt-s50087",
+  "nyt-1ve0mil",
+  "vrt-17wnlke",
+  "vrt-jh23p9",
+  "nyt-bb1x56",
+  "vrt-6pkpka",
+  "nyt-feaozb",
+  "tijd-ond-1ijv575",
+  "mittr-azz1ru",
+  "nyt-1w2ynot",
+  "lecho-122zn8z",
+  "tijd-ond-1ijv576",
+  "guardian-a55g7l",
+  "lecho-122zmhb",
+  "tijd-ond-1ijv4ia",
+  "cnbc-1vfuuhw",
+  "techcabal-ssn1av",
+  "lecho-122zmgj",
+  "tijd-ond-1ijv568",
+  "sifted-1gczczi",
+  "lecho-122zmj9",
+  "tijd-ond-1ijv4he",
+  "sifted-1552v1h",
+  "nyt-1vt4ts7",
+  "lecho-122zmfm",
+  "lecho-122zn71",
+  "lecho-122zmk4",
+  "bbc-60nelz",
+  "lecho-122zmj5",
+  "tijd-ond-1ijv4fg",
+  "nyt-96d6r1",
+  "nyt-1wocfe0",
+  "bbc-1p0pk7k",
+  "bbc-n6b84h",
+  "guardian-928lcf",
+  "scmp-1qud4gf",
+  "scmp-1uho676",
+  "tijd-ond-1ijv4gf",
+  "techcabal-1wzxjgu",
+  "bbc-4jy0hn",
+  "techcabal-14vluyf",
+  "tijd-ond-1ijv4fh",
+  "bbc-1hqbt9h",
+  "mittr-15jb9ch",
+  "techcabal-1ovbyp",
+  "sifted-rg1btl",
+  "scmp-m8yeeg",
+  "tijd-ond-1ijv4cs",
+  "techcabal-1pxs7ui",
+  "euronews-pmrpwb",
+  "scmp-1csikpg",
+  "bbc-vbsrnn",
+  "euronews-p9kreh",
+  "techcabal-gr20h1",
+  "cnbc-1k3lswt",
+  "mittr-iyo9tp",
+  "euronews-l3iuce",
+  "euronews-kqzksg",
+  "guardian-1ljn1t9",
+  "scmp-svt4e3",
+  "row-168ucbu",
+  "bbc-21o0mt",
+  "techcabal-1yfqwnp",
+  "scmp-4eap6e",
+  "bbc-1vtiqzc",
+  "scmp-5vnfcu",
+  "scmp-13jhs0y",
+  "euronews-1haakpb",
+  "scmp-14k7ho7",
+  "euronews-11z6cpr",
+  "scmp-1757ixa",
+  "techcabal-18q0una",
+  "guardian-amkwo5",
+  "sifted-2huie7",
+  "sifted-1t7cvy",
+  "sifted-ld0lr4",
+  "sifted-1xsgiec",
+  "economist-mkzvoi",
+  "guardian-10vb18b",
+  "techcabal-1yqcltg"
  ]
 }
