@@ -1,338 +1,461 @@
 {
- "gemaaktOp": 1796864961570,
+ "gemaaktOp": 1796951614431,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-nyt-10x3s5t",
-   "titel": "Amerikaanse centrale bank verhoogt rente opnieuw, tegen de wil van Trump",
+   "id": "s0-guardian-1p8jum1",
+   "titel": "Amerikaanse centrale bank verhoogt rente opnieuw",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "De Federal Reserve, de Amerikaanse centrale bank, verhoogt de rente met een kwartpunt tot 4 à 4,25 procent. Het is de tweede verhoging in drie maanden. De Fed wil zo de hoge inflatie bedwingen en geeft aan dat er in 2027 waarschijnlijk nog verhogingen volgen. President Trump had net een forse renteverlaging geëist en noemde de hoge rente 'zeer oneerlijk'.",
-   "waaromBelangrijk": "De Amerikaanse rente bepaalt mee wat geld wereldwijd kost. Een centrale bank die ingaat tegen de president, toont dat ze haar onafhankelijkheid wil bewaren.",
-   "impactVoorJou": "Duurder geld maakt het voor startups moeilijker om kapitaal op te halen, omdat beleggers dan meer rendement elders kunnen halen. Als je later een bedrijf opricht, kan de rente op leningen en de bereidheid van investeerders sterk afhangen van dit soort beslissingen. Het is nuttig om te volgen of Europa een gelijkaardige koers vaart.",
+   "watGebeurt": "De Federal Reserve, de Amerikaanse centrale bank, heeft de rente met een kwart procentpunt verhoogd. Het is de tweede verhoging dit jaar. De Fed geeft aan dat er volgend jaar meer verhogingen kunnen volgen, ondanks druk van president Trump. Volgens de beleidsmakers kan de inflatie bedwongen worden zonder de arbeidsmarkt te schaden.",
+   "waaromBelangrijk": "Een hogere Amerikaanse rente maakt geld lenen duurder, wereldwijd. Dat raakt ook investeerders die geld in startups steken.",
+   "impactVoorJou": "Als je later kapitaal zoekt, kan een periode van hoge rente betekenen dat investeerders voorzichtiger zijn en strengere voorwaarden stellen. Het loont om te volgen of de Europese Centrale Bank een andere koers vaart.",
    "kansen": [
-    "Tools die kleine bedrijven helpen hun financieringskosten en kasstromen te plannen bij een stijgende rente.",
-    "Eenvoudige uitleg-apps die gezinnen tonen wat een renteverhoging betekent voor hun lening of hypotheek."
+    "Tools die kmo's helpen hun financieringskosten en kasstromen te beheren in een periode van stijgende rente."
    ],
-   "kanttekening": "De verwachting van verdere verhogingen in 2027 is een signaal van de Fed zelf, geen zekerheid.",
+   "kanttekening": "Dat er volgend jaar meer verhogingen komen, is een signaal van de Fed, geen besluit.",
    "itemIds": [
-    "nyt-10x3s5t",
-    "bbc-o67og1",
-    "vrt-1q6os89",
-    "bbc-oe345a",
-    "bbc-fhvnoj",
+    "guardian-1p8jum1",
+    "nyt-13tjb93",
     "fed-nh99k9"
    ]
   },
   {
-   "id": "s1-nyt-ks4aam",
-   "titel": "Amerikaans Huis stemt voor verbod op Chinese auto's",
-   "categorie": "beleid",
+   "id": "s1-bbc-154v0y2",
+   "titel": "Inflatie in de VS blijft hoog, Wall Street zakt fors",
+   "categorie": "economie",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Het Amerikaanse Huis van Afgevaardigden heeft een wet goedgekeurd die de verkoop van Chinese auto's in de VS verbiedt, tot minstens 2042. De wet gaat nu naar de Senaat. Voorstanders spreken van nationale veiligheid en bescherming tegen oneerlijke Chinese handelspraktijken. Critici vrezen dat de protectionistische wet Amerikaanse autobouwers internationaal minder concurrentieel maakt.",
-   "waaromBelangrijk": "Als de wet er komt, sluit de grootste automarkt van het Westen zich voor lange tijd af voor Chinese merken. Die zoeken dan mogelijk nog meer afzet in Europa en elders.",
-   "impactVoorJou": "Voor de Europese automarkt kan dit meer Chinese concurrentie en lagere prijzen betekenen. Wie een bedrijf bouwt rond mobiliteit of auto-onderdelen, doet er goed aan om de herkomst van leveranciers en software in het oog te houden, want handelsregels worden strenger.",
-   "kansen": [
-    "Diensten die bedrijven helpen nagaan waar onderdelen en software in hun voertuigen vandaan komen."
-   ],
-   "kanttekening": "De Senaat moet de wet nog goedkeuren.",
+   "watGebeurt": "De Amerikaanse inflatie kwam in november uit op 3,7 procent op jaarbasis. Ze daalde licht door lagere benzineprijzen, maar prijsstijgingen blijven wijdverspreid. De S&P 500 zakte donderdag 2,9 procent. Beleggers vrezen volgens The Guardian voor hogere rentes en overmatige uitgaven aan AI.",
+   "waaromBelangrijk": "Hardnekkige inflatie houdt de rente hoog. De vrees voor te grote AI-uitgaven toont dat beleggers kritischer kijken naar de AI-hype.",
+   "impactVoorJou": "Als het sentiment rond AI afkoelt, kan het moeilijker worden om geld op te halen voor een AI-startup zonder duidelijk verdienmodel. Startups die aantonen dat ze echt kosten besparen, zouden dan in het voordeel kunnen zijn.",
+   "kansen": [],
+   "kanttekening": "De bronnen beschrijven de inflatie verschillend: 'licht gedaald' (NYT, BBC) versus 'hardnekkig hoog' (The Guardian). Het verband met AI-uitgaven is een interpretatie van de markt.",
    "itemIds": [
-    "nyt-ks4aam",
-    "cnbc-9svmdn"
+    "bbc-154v0y2",
+    "nyt-107acwb",
+    "guardian-17b9are",
+    "nyt-1qnqahs"
    ]
   },
   {
-   "id": "s2-tijd-ond-1ijv7uc",
-   "titel": "Nvidia dient kwartaalrapport net op tijd in, CEO werkt voor 1 dollar",
+   "id": "s2-tijd-ond-1ijv8ha",
+   "titel": "EU bereikt akkoord over digitale euro",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "hoog",
+   "watGebeurt": "Het Europees Parlement en de lidstaten hebben een akkoord over de digitale euro, een elektronische versie van het eurobriefje. Je zou er on- en offline mee kunnen betalen, volgens L'Echo vanaf 2029. Burgers kunnen hooguit 3.000 euro in digitale euro aanhouden. De banksector verzette zich ertegen. Europa wil zo minder afhankelijk worden van Amerikaanse betaalsystemen.",
+   "waaromBelangrijk": "Betalingen in Europa lopen nu grotendeels via Amerikaanse kaartbedrijven. Een publiek alternatief kan de markt voor betalingen grondig hertekenen.",
+   "impactVoorJou": "Als ondernemer zou je in de toekomst goedkoper betalingen kunnen ontvangen. Wie nu bouwt in fintech, kan best al nadenken over hoe zijn product met een digitale euro samenwerkt.",
+   "kansen": [
+    "Kassasystemen en webshopmodules die de digitale euro ondersteunen voor kleine handelaars.",
+    "Uitleg- en onboardingtools voor consumenten en winkeliers die de overstap moeten maken."
+   ],
+   "kanttekening": "De startdatum verschilt licht per bron: 'over twee jaar' (De Tijd) en 2029 (L'Echo). Het akkoord moet nog uitgevoerd worden.",
+   "itemIds": [
+    "tijd-ond-1ijv8ha",
+    "euronews-1lkudqq",
+    "lecho-122zqlr"
+   ]
+  },
+  {
+   "id": "s3-vrt-tgd1st",
+   "titel": "Cloudflare schakelt gratis DNS-dienst uit in België",
    "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Chipbedrijf Nvidia heeft net voor de verlengde deadline zijn kwartaalverslag bij de Amerikaanse beurswaakhond SEC ingediend. Interne onderzoeken, onder meer naar dubieuze chipverkopen in Taiwan, lopen nog. Het bedrijf verlaagt het loon van CEO Jensen Huang tot 1 dollar en waarschuwt voor mogelijke boetes na een vermeend spionageschandaal rond China.",
-   "waaromBelangrijk": "Nvidia levert de chips waarop de AI-sector draait. Juridische problemen bij dit bedrijf kunnen de hele sector raken.",
-   "impactVoorJou": "Dit toont hoe exportregels en geopolitiek een techreus kunnen treffen. Voor een jonge ondernemer is de les dat naleving van regels, zeker bij gevoelige technologie, geen bijzaak is maar een bedrijfsrisico.",
+   "regio": "belgie",
+   "belang": "hoog",
+   "watGebeurt": "Het Amerikaanse Cloudflare haalt vanaf 2 januari zijn gratis DNS-dienst 1.1.1.1 offline voor gebruikers in België. DNS is het 'telefoonboek' dat webadressen vertaalt naar servers. Het bedrijf wil zo een dwangsom vermijden in een rechtszaak van sportstreamingdienst DAZN over illegale voetbalstreams. Experts waarschuwen voor een grote impact.",
+   "waaromBelangrijk": "Het toont hoe een rechtszaak over auteursrecht de basisinfrastructuur van het internet in één land kan raken.",
+   "impactVoorJou": "Gebruik je zelf of in een project 1.1.1.1, dan moet je tijdig overschakelen. Voor wie een internetbedrijf start, is dit een les in hoe juridische risico's in één markt de dienst kunnen kosten.",
    "kansen": [
-    "Software die bedrijven helpt bij te houden aan wie ze gevoelige technologie verkopen en of dat binnen de exportregels valt."
+    "Europese DNS- en privacydiensten die inspelen op de gebruikers die nu een alternatief zoeken."
    ],
-   "kanttekening": "Het spionageschandaal is vermeend en de onderzoeken lopen nog. De Tijd meldt dat Huang gratis werkt tot en met 2028; BBC spreekt van een loon van 1 dollar.",
+   "kanttekening": "Hoe groot de impact precies is, is een inschatting van experts.",
    "itemIds": [
-    "tijd-ond-1ijv7uc",
-    "bbc-e7l3db"
+    "vrt-tgd1st",
+    "tijd-ond-1ijv8nt"
    ]
   },
   {
-   "id": "s3-lecho-122zppr",
-   "titel": "Waals softwarebedrijf Odoo wordt decacorn",
+   "id": "s4-lecho-1230atp",
+   "titel": "Gents hoteltechbedrijf Lighthouse gehackt",
+   "categorie": "tech",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Het Gentse softwarebedrijf Lighthouse, dat technologie voor hotels maakt, is gehackt. Gegevens van tienduizenden hotelgasten zijn buitgemaakt. Volgens L'Echo gaat het om 750 tot 1.000 hotels in België en Nederland. Het Centrum voor Cybersecurity waarschuwt voor valse whatsappberichten om een hotelreservering te bevestigen.",
+   "waaromBelangrijk": "Eén leverancier van software kan de gegevens van duizenden klanten van andere bedrijven blootstellen. Dat maakt kleine techbedrijven een aantrekkelijk doelwit.",
+   "impactVoorJou": "Wie software verkoopt aan andere bedrijven, draagt verantwoordelijkheid voor hun klantgegevens. Investeren in beveiliging is dan geen bijzaak maar kern van je product.",
+   "kansen": [
+    "Betaalbare beveiligingsaudits voor kleine SaaS-bedrijven die gevoelige klantgegevens beheren."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "lecho-1230atp",
+    "tijd-ond-1ijv8nv"
+   ]
+  },
+  {
+   "id": "s5-scmp-1svhrfm",
+   "titel": "DeepSeek mikt op beursgang tegen 250 miljard dollar",
    "categorie": "startups",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Het Waalse softwarebedrijf Odoo wordt op 10 miljard gewaardeerd en hoort zo bij een klein groepje niet-beursgenoteerde Europese techbedrijven, naast onder meer Revolut en Mistral. Oprichter Fabien Pinckaers zegt dat Odoo binnen drie jaar 20 miljard waard kan zijn en hoopt op jaren groei van 40 tot 50 procent. Artificiële intelligentie noemt hij een grote uitdaging. De Waalse investeerders Wallonie Entreprendre en Noshaq staken 20 miljoen in Odoo, een inzet die minstens 25 keer zoveel zou opbrengen.",
-   "waaromBelangrijk": "Een Belgisch techbedrijf van deze omvang is zeldzaam. Het toont dat een wereldspeler uit België kan komen en dat publieke investeerders er goed aan kunnen verdienen.",
-   "impactVoorJou": "Odoo is een concreet voorbeeld van hoe een Belgische softwarestartup wereldwijd kan groeien. Het kan nuttig zijn om te bestuderen hoe het bedrijf groeide, want het is een referentie in gesprekken over ondernemen in België. Ook interessant: rond zo'n platform ontstaat vaak een ecosysteem van partners en uitbreidingen.",
-   "kansen": [
-    "Uitbreidingen of diensten bovenop Odoo voor een specifieke sector die nog slecht bediend wordt.",
-    "Advies- en implementatiebureaus die kmo's helpen om bedrijfssoftware met AI in te zetten."
-   ],
-   "kanttekening": "Alle berichtgeving komt van L'Echo. Het ene artikel spreekt van 10 miljard euro, het andere van 10 miljard dollar. De 20 miljard binnen drie jaar is een verwachting van de oprichter.",
+   "watGebeurt": "De Chinese AI-startup DeepSeek zou een beursgang in Shanghai voorbereiden met een waardering van ongeveer 250 miljard dollar. Volgens ingewijden wil het bedrijf de documenten tegen begin februari indienen.",
+   "waaromBelangrijk": "Het zou een van de grootste techbeursgangen worden en toont hoe China zijn eigen AI-kampioenen naar de lokale beurs haalt.",
+   "impactVoorJou": "Dit kan tonen hoeveel waarde beleggers hechten aan AI-modellen buiten de VS. Wie gesprekken voert over AI, doet er goed aan China niet te vergeten.",
+   "kansen": [],
+   "kanttekening": "Dit is gebaseerd op anonieme bronnen. Er is nog niets officieel aangekondigd.",
    "itemIds": [
-    "lecho-122zppr",
-    "lecho-122zpor",
-    "lecho-122zpsl"
+    "scmp-1svhrfm",
+    "lecho-122zqmn"
    ]
   },
   {
-   "id": "s4-tijd-ond-1ijv702",
-   "titel": "Spotify schrapt 400 banen en sluit Nederlands kantoor",
-   "categorie": "tech",
+   "id": "s6-tijd-ond-1ijvsn9",
+   "titel": "Maserati zoekt redding bij Chinese partners zoals Huawei",
+   "categorie": "economie",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Muziekstreamingdienst Spotify schrapt ongeveer 400 banen, zo'n 5 procent van het personeel, en sluit zijn kantoor in Nederland. Volgend jaar kunnen er nog eens 250 jobs verdwijnen. Spotify spreekt van de grootste verandering in de muzieksector sinds piraterij en de overstap naar mobiel, ondanks goede resultaten.",
-   "waaromBelangrijk": "Een van de grootste Europese techbedrijven snoeit terwijl het goed draait. Dat wijst erop dat de muzieksector voor een nieuwe omwenteling staat.",
-   "impactVoorJou": "Ook winstgevende techbedrijven passen hun personeel aan als de markt verschuift. Voor wie een startup bouwt in media of entertainment, kan het nuttig zijn om na te gaan welke verandering Spotify bedoelt en waar die nieuwe noden schept.",
-   "kansen": [
-    "Diensten voor artiesten en kleine labels die inspelen op een veranderende manier van muziek maken en verdelen."
-   ],
-   "kanttekening": "De bronnen vermelden niet concreet welke verandering in de sector Spotify bedoelt.",
+   "watGebeurt": "Stellantis wil zijn luxemerk Maserati redden met hulp van Chinese bedrijven, waaronder Huawei. Die moeten de elektrificatie op zich nemen, terwijl Maserati zich op verbrandingsmotoren richt. Het plan omvat ook nieuwe modellen, zoals een nieuwe Levante SUV in 2028.",
+   "waaromBelangrijk": "Een Europees luxemerk leunt voor elektrische technologie op China. Dat zegt veel over de verschuiving van de kennis in de autosector.",
+   "impactVoorJou": "Het toont dat technologische voorsprong in elektrische auto's nu vaak in China ligt. Wie in mobiliteit wil ondernemen, kijkt best ook naar Chinese partners en concurrenten.",
+   "kansen": [],
+   "kanttekening": "",
    "itemIds": [
-    "tijd-ond-1ijv702",
-    "lecho-122zp08",
-    "euronews-repn0p"
+    "tijd-ond-1ijvsn9",
+    "lecho-122zqqb",
+    "cnbc-4hupme"
    ]
   },
   {
-   "id": "s5-euronews-gv6pd3",
-   "titel": "Europese Commissie wapent zich voor handelsconflict met China",
-   "categorie": "beleid",
+   "id": "s7-tijd-ond-1ijv8ls",
+   "titel": "TF1 praat opnieuw over overname van rivaal M6",
+   "categorie": "economie",
    "regio": "europa",
-   "belang": "hoog",
-   "watGebeurt": "De Europese Commissie stelt een handelspakket voor om de afhankelijkheid van China te verkleinen. Het bevat een 'kill switch' tegen economische chantage, een snel instrument om leveranciers te spreiden, veiligheidsregels voor geconnecteerde auto's en snellere handelsverdediging. Bedrijven die de gevolgen van afhankelijkheid van China kennen, verwelkomen de plannen.",
-   "waaromBelangrijk": "Europa wil minder kwetsbaar worden voor China als leverancier. Of het werkt, hangt af van hoeveel bedrijven echt andere leveranciers zoeken en hoeveel lef regeringen tonen.",
-   "impactVoorJou": "Als Europese bedrijven hun leveranciers willen spreiden, ontstaat er vraag naar alternatieven buiten China. Wie later onderneemt in productie, handel of tech, kan inspelen op die zoektocht naar betrouwbare Europese of andere toeleveranciers.",
-   "kansen": [
-    "Platformen die Europese bedrijven helpen alternatieve leveranciers buiten China te vinden en te controleren.",
-    "Tools die de afhankelijkheid van één land in een toeleveringsketen in kaart brengen."
-   ],
-   "kanttekening": "Euronews vraagt zich af of de EU de instrumenten ook echt zal gebruiken. De effectiviteit is onzeker.",
-   "itemIds": [
-    "euronews-gv6pd3",
-    "euronews-1drt35d",
-    "lecho-122zpsm"
-   ]
-  },
-  {
-   "id": "s6-tijd-ond-1ijv7tl",
-   "titel": "Waalse regering weigert vergunning voor nieuw Google-datacenter",
-   "categorie": "tech",
-   "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "De Waalse regering heeft de bouwvergunning geweigerd voor een nieuw datacenter van Google in het Henegouwse Feluy. Google wou er miljarden investeren in een derde Waalse site.",
-   "waaromBelangrijk": "Datacenters zijn de ruggengraat van AI en clouddiensten. Een geweigerde vergunning toont dat ruimte en vergunningen een rem kunnen zetten op zulke grote investeringen.",
-   "impactVoorJou": "Er is veel vraag naar rekenkracht, maar bouwen wordt moeilijker. Dat kan kansen geven aan wie oplossingen bedenkt die minder ruimte of energie vragen. Voor België gaat het ook om de vraag of grote techinvesteringen hier welkom blijven.",
-   "kansen": [
-    "Diensten die datacenterprojecten helpen bij de vergunningsaanvraag en het overleg met omwonenden."
-   ],
-   "kanttekening": "De bron vermeldt de reden voor de weigering niet.",
+   "watGebeurt": "De Franse tv-groep TF1 voert exclusieve onderhandelingen om rivaal M6 over te nemen. Een eerste poging in 2022 mislukte. Het project waardeert M6 op 1,9 miljard euro en voorziet 300 miljoen euro jaarlijkse synergieën. Doel is een nationale speler die standhoudt tegen de Amerikaanse streamingplatformen.",
+   "waaromBelangrijk": "Traditionele media in Europa zoeken schaal om te overleven tegen Netflix en co.",
+   "impactVoorJou": "De impact voor België is volgens L'Echo nog onduidelijk. Het verhaal toont vooral hoe groot de druk van digitale platformen op klassieke media is.",
+   "kansen": [],
+   "kanttekening": "Het gaat om onderhandelingen. De vorige poging strandde.",
    "itemIds": [
-    "tijd-ond-1ijv7tl"
+    "tijd-ond-1ijv8ls",
+    "lecho-122zpx7",
+    "lecho-1230ap6"
    ]
   },
   {
-   "id": "s7-lecho-122zp0x",
-   "titel": "ING België verlaagt beurskosten en schaft bewaarloon af",
+   "id": "s8-crunchbase-19xua7y",
+   "titel": "Financiering van defensiestartups verdrievoudigd",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Bedrijven in de categorieën militair, nationale veiligheid en ordehandhaving haalden in 2026 38,6 miljard dollar op, volgens Crunchbase. Dat is meer dan drie keer het record van een jaar eerder.",
+   "waaromBelangrijk": "Defensie is in korte tijd een van de populairste sectoren voor durfkapitaal geworden.",
+   "impactVoorJou": "Er zou veel geld beschikbaar kunnen zijn voor technologie die ook militair bruikbaar is, zoals drones, sensoren en cybersecurity. Dat roept wel ethische vragen op die je als ondernemer vooraf moet beantwoorden.",
+   "kansen": [
+    "Technologie voor dubbel gebruik, civiel en defensie, zoals detectie van drones bij kritieke infrastructuur."
+   ],
+   "kanttekening": "De cijfers komen van één databron, Crunchbase, en hangen af van hoe zij bedrijven indelen.",
+   "itemIds": [
+    "crunchbase-19xua7y"
+   ]
+  },
+  {
+   "id": "s9-techcabal-1wlcobf",
+   "titel": "Afrikaanse startups haalden 3,28 miljard dollar op in elf maanden",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Afrikaanse startups haalden in de eerste elf maanden van 2026 3,28 miljard dollar op, verspreid over 539 deals. November voegde daar 255 miljoen dollar aan toe, met Yoco en Ignite Energy Access als grootste rondes. Er waren ook 128 overnames.",
+   "waaromBelangrijk": "Afrika blijft een groeimarkt voor startups, vooral in betalingen en energie.",
+   "impactVoorJou": "Modellen die in Afrika werken, zoals betalingen voor kleine handelaars of energie zonder vast net, zouden inspiratie kunnen bieden voor andere markten. Het is een regio die lokale nieuwsvolgers vaak missen.",
+   "kansen": [
+    "Samenwerkingen tussen Europese en Afrikaanse startups rond betalingen of off-grid energie."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "techcabal-1wlcobf"
+   ]
+  },
+  {
+   "id": "s10-euronews-1t2yzdw",
+   "titel": "China exporteert voor het eerst meer dan 10 miljoen voertuigen",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "China heeft in 2026 voor het eerst meer dan 10 miljoen voertuigen in één jaar uitgevoerd. Dat meldt een brancheorganisatie.",
+   "waaromBelangrijk": "China is de grootste uitvoerder van auto's geworden. Dat zet Europese en Amerikaanse autobouwers onder druk.",
+   "impactVoorJou": "Voor de Europese auto-industrie kan de concurrentie nog toenemen. Het kan ook nieuwe vragen oproepen over handelsbeperkingen tussen Europa en China.",
+   "kansen": [],
+   "kanttekening": "",
+   "itemIds": [
+    "euronews-1t2yzdw"
+   ]
+  },
+  {
+   "id": "s11-scmp-1n4rctv",
+   "titel": "Bouw van datacenters in Zuidoost-Azië stilgelegd na Amerikaanse chipregels",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "In Zuidoost-Azië zijn bouwprojecten voor datacenters stilgelegd. De regio is een belangrijke rekenhub voor Chinese techbedrijven. Ontwikkelaars pauzeren projecten na nieuwe Amerikaanse beperkingen op toegang op afstand tot geavanceerde AI-chips.",
+   "waaromBelangrijk": "De techrivaliteit tussen de VS en China raakt nu ook landen die ertussen zitten.",
+   "impactVoorJou": "Het toont hoe geopolitiek de toegang tot rekenkracht bepaalt. Wie een AI-bedrijf bouwt, kan beter nadenken over waar zijn rekenkracht vandaan komt.",
+   "kansen": [],
+   "kanttekening": "Gebaseerd op twee anonieme bronnen.",
+   "itemIds": [
+    "scmp-1n4rctv"
+   ]
+  },
+  {
+   "id": "s12-bbc-1u6e086",
+   "titel": "Nvidia gaat chipverkoop omgooien na smokkel naar China",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Nvidia-topman Jensen Huang zei aan Amerikaanse parlementsleden dat het bedrijf zijn verkoopmodel voor chips zal hervormen. Dat komt enkele dagen nadat hij toegaf dat AI-chips van Nvidia naar China gesmokkeld werden. Dat voedt zorgen over de nationale veiligheid.",
+   "waaromBelangrijk": "Nvidia is de belangrijkste leverancier van AI-chips. Strengere verkoopregels kunnen de toegang tot rekenkracht wereldwijd beïnvloeden.",
+   "impactVoorJou": "Weinig directe impact. Het is wel een belangrijk achtergrondverhaal voor wie gesprekken voert over AI en geopolitiek.",
+   "kansen": [],
+   "kanttekening": "Hoe het nieuwe verkoopmodel eruitziet, is nog niet bekend.",
+   "itemIds": [
+    "bbc-1u6e086"
+   ]
+  },
+  {
+   "id": "s13-lecho-122zqk0",
+   "titel": "Proximus-dochter Bics koopt Frans iBasis",
    "categorie": "economie",
    "regio": "belgie",
    "belang": "laag",
-   "watGebeurt": "ING België verlaagt de kosten voor online beleggen fors en schaft het bewaarloon af. Een beursorder van 1.000 euro kost voortaan nog 2,5 euro. De bank reageert zo op de prijzenslag tussen brokers.",
-   "waaromBelangrijk": "Ook grote banken moeten nu volgen in de prijzenoorlog die goedkope online brokers begonnen.",
-   "impactVoorJou": "Als je zelf belegt, wordt dat bij ING goedkoper. Het verhaal toont ook hoe nieuwe spelers een gevestigde sector tot prijsdalingen kunnen dwingen.",
+   "watGebeurt": "Proximus versterkt zijn internationale tak. Dochterbedrijf Bics koopt de Franse groep iBasis, een onafhankelijke groothandel in telecom, voor 107 miljoen euro.",
+   "waaromBelangrijk": "Een Belgisch bedrijf groeit internationaal via een overname in een markt die consolideert.",
+   "impactVoorJou": "Beperkte persoonlijke impact. Het is wel een voorbeeld van hoe Belgische bedrijven via overnames schaal zoeken.",
    "kansen": [],
    "kanttekening": "",
    "itemIds": [
-    "lecho-122zp0x"
-   ]
-  },
-  {
-   "id": "s8-tijd-ond-1ijv7nx",
-   "titel": "Nieuwe Amerikaanse exportregels kunnen ASML miljarden kosten",
-   "categorie": "beleid",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Drie wetsvoorstellen over exportcontrole zijn opgenomen in de definitieve versie van de Amerikaanse defensiewet van het Huis van Afgevaardigden. Volgens De Tijd kunnen die de Nederlandse chipmachinebouwer ASML miljarden kosten.",
-   "waaromBelangrijk": "ASML is een van de belangrijkste Europese techbedrijven. Amerikaanse regels bepalen mee aan wie het mag verkopen.",
-   "impactVoorJou": "Dit toont hoe sterk Europese techbedrijven afhangen van Amerikaanse politiek. Wie een bedrijf bouwt rond strategische technologie, moet er rekening mee houden dat regels van andere landen de markt plots kunnen verkleinen.",
-   "kansen": [],
-   "kanttekening": "Het gaat om voorstellen en een mogelijke kost; de impact staat nog niet vast.",
-   "itemIds": [
-    "tijd-ond-1ijv7nx"
-   ]
-  },
-  {
-   "id": "s9-crunchbase-1x7bbdv",
-   "titel": "Investeringen in quantumstartups bereiken record",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Investeerders staken dit jaar iets meer dan 6,5 miljard dollar in quantumstartups, van de vroegste tot latere financieringsrondes. Dat is meer dan 60 procent meer dan het vorige record uit 2025, volgens cijfers van Crunchbase.",
-   "waaromBelangrijk": "Quantumcomputers rekenen op een fundamenteel andere manier en kunnen bepaalde problemen veel sneller oplossen. Het recordbedrag toont dat investeerders geloven dat die technologie dichterbij komt.",
-   "impactVoorJou": "Quantumtechnologie vraagt diepe kennis, maar rond zo'n opkomende sector ontstaan ook kansen in software, opleiding en beveiliging. Het kan de moeite zijn om de basis te begrijpen, want het onderwerp komt steeds vaker op tafel in gesprekken over innovatie.",
-   "kansen": [
-    "Diensten die bedrijven helpen hun versleuteling voor te bereiden op quantumcomputers.",
-    "Opleidingen die quantumtechnologie uitleggen aan managers en investeerders."
-   ],
-   "kanttekening": "De cijfers komen van één bron, Crunchbase.",
-   "itemIds": [
-    "crunchbase-1x7bbdv"
-   ]
-  },
-  {
-   "id": "s10-techcabal-129qrre",
-   "titel": "Franstalige Afrikaanse startups wijken uit naar leningen",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Zes deals van minstens 100 miljoen dollar waren dit jaar goed voor meer dan een kwart van de bekendgemaakte startupfinanciering in Afrika. Geen enkele ging naar een bedrijf met hoofdzetel in Franstalig Afrika. Daar spelen leningen een grotere rol en blijft aandelenkapitaal voor jonge oprichters schaars.",
-   "waaromBelangrijk": "Het grote geld in Afrikaanse tech gaat naar een paar landen. Franstalige landen blijven achter, wat een eigen financieringsmodel doet ontstaan.",
-   "impactVoorJou": "Waar kapitaal schaars is, liggen soms kansen voor wie de markt kent. Vanuit België, met de Franse taal en historische banden met Centraal-Afrika, kan dit een markt zijn die anderen over het hoofd zien.",
-   "kansen": [
-    "Financieringsplatformen of fondsen gericht op startups in Franstalig Afrika.",
-    "Begeleiding voor Franstalige Afrikaanse startups die Europese investeerders zoeken."
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "techcabal-129qrre"
-   ]
-  },
-  {
-   "id": "s11-scmp-1iogcub",
-   "titel": "China wil strengere veiligheidsregels voor batterijen van elektrische auto's",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "China stelt strenge regels voor waarbij nieuwe en bestaande batterijen van elektrische auto's tot een uur na een botsing geen brand mogen vatten of ontploffen. Volgens analisten kan dat de grote Chinese spelers aansporen sneller over te stappen op 'solid-state' batterijen, een geavanceerder type met een vaste in plaats van vloeibare kern.",
-   "waaromBelangrijk": "China is de grootste markt voor elektrische auto's. Strengere regels daar kunnen de hele batterijsector richting nieuwe technologie duwen.",
-   "impactVoorJou": "Regels zijn vaak een motor voor innovatie. Wie in mobiliteit of energie wil ondernemen, kan volgen welke veiligheidseisen technologie in een bepaalde richting dwingen, want daar ontstaan nieuwe markten.",
-   "kansen": [
-    "Test- en certificeringsdiensten voor batterijveiligheid.",
-    "Toepassingen die de toestand van batterijen in voertuigen bewaken."
-   ],
-   "kanttekening": "Het gaat om voorgestelde regels. Dat ze de overstap naar solid-state versnellen, is een inschatting van analisten.",
-   "itemIds": [
-    "scmp-1iogcub"
-   ]
-  },
-  {
-   "id": "s12-scmp-1129my6",
-   "titel": "Hongkong geeft fondsbeheerders belastingvoordeel om kapitaal aan te trekken",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "laag",
-   "watGebeurt": "Het parlement van Hongkong heeft een wet goedgekeurd die bepaalde fondsbeheerders belastingvoordeel geeft op 'carried interest', het winstaandeel dat beheerders krijgen als een fonds goed presteert. Het geldt onder meer voor medewerkers van hedgefondsen en family offices. De stad wil zo meer internationaal kapitaal aantrekken.",
-   "waaromBelangrijk": "Financiële centra concurreren met belastingregels om fondsen en vermogen aan te trekken.",
-   "impactVoorJou": "De persoonlijke impact is beperkt. Het toont wel hoe steden en landen met fiscale regels investeerders lokken, iets wat ook meespeelt in waar startups hun geld ophalen.",
-   "kansen": [],
-   "kanttekening": "",
-   "itemIds": [
-    "scmp-1129my6"
+    "lecho-122zqk0"
    ]
   }
  ],
  "items": [
   {
-   "id": "nyt-ks4aam",
+   "id": "nyt-1qnqahs",
    "sourceId": "nyt",
-   "titel": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-   "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "snippet": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
-   "datum": 1796862205000
+   "titel": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+   "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+   "snippet": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
+   "datum": 1796940706000
   },
   {
-   "id": "scmp-1iogcub",
-   "sourceId": "scmp",
-   "titel": "China’s new EV battery safety rules could accelerate shift to solid-state tech: analysts",
-   "link": "https://www.scmp.com/business/china-evs/article/3377436/chinas-new-ev-battery-safety-rules-could-accelerate-shift-solid-state-tech-analysts",
-   "snippet": "China is proposing strict new rules that would require new and current electric vehicle (EV) batteries not to catch fire or explode within one hour after a crash, a move that could push the country’s leading players to speed up the shift to more advanced solid-state batteries, according to analysts. The one-hour “no…",
-   "datum": 1796860814000
+   "id": "guardian-17b9are",
+   "sourceId": "guardian",
+   "titel": "US stocks tumble amid fears over AI overspending and higher interest rates",
+   "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "snippet": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Thursday, while the…",
+   "datum": 1796940167000
   },
   {
-   "id": "bbc-e7l3db",
+   "id": "bbc-1u6e086",
    "sourceId": "bbc",
-   "titel": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "snippet": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "datum": 1796860083000
+   "titel": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "snippet": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "datum": 1796937439000
   },
   {
-   "id": "cnbc-9svmdn",
+   "id": "cnbc-4hupme",
    "sourceId": "cnbc",
-   "titel": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "snippet": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
-   "datum": 1796858649000
+   "titel": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "snippet": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+   "datum": 1796933870000
   },
   {
-   "id": "tijd-ond-1ijv7uc",
-   "sourceId": "tijd-ond",
-   "titel": "Nvidia dient kwartaalrapport dan toch net op tijd in: Huang werkt gratis tot en met 2028",
-   "link": "https://www.tijd.be/r/t/1/id/10708882",
-   "snippet": "De chipgigant Nvidia heeft net voor de verlengde deadline een verslag over zijn tumultueuze kwartaal bij de Amerikaanse beurswaakhond SEC ingediend. Het bedrijf zegt dat allerlei interne onderzoeken, naar onder meer dubieuze chipverkopen in Taiwan, nog lopen. Het opvallendste nieuws is dat CEO Jensen Huang enkele ja…",
-   "datum": 1796857170000
-  },
-  {
-   "id": "nyt-10x3s5t",
-   "sourceId": "nyt",
-   "titel": "Fed Raises Rates as Officials Signal More Increases Ahead",
-   "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-   "snippet": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
-   "datum": 1796854988000
-  },
-  {
-   "id": "bbc-oe345a",
-   "sourceId": "bbc",
-   "titel": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "snippet": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-   "datum": 1796850359000
-  },
-  {
-   "id": "vrt-1q6os89",
-   "sourceId": "vrt",
-   "titel": "Tegen de zin van Trump: Amerikaanse centrale bank verhoogt rente voor 2e keer in 3 maanden",
-   "link": "https://vrtnws.be/p.7nXXlMPNW",
-   "snippet": "De Amerikaanse centrale bank verhoogt de rente met een kwartpunt tot 4 à 4,25 procent. Zo wil de Federal Reserve de inflatie bedwingen. Het is al de 2e keer in 3 maanden dat de rente in de Verenigde Staten omhoog gaat, en dat zeer tegen de zin van president Donald Trump. En als het aan de centrale bank ligt, komen e…",
-   "datum": 1796850224000
-  },
-  {
-   "id": "bbc-o67og1",
-   "sourceId": "bbc",
-   "titel": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-   "datum": 1796850157000
-  },
-  {
-   "id": "tijd-ond-1ijv7tl",
-   "sourceId": "tijd-ond",
-   "titel": "Google botst op nieuwe vergunningsproblemen voor megadatacenter in Wallonië",
-   "link": "https://www.tijd.be/r/t/1/id/10708878",
-   "snippet": "De Waalse regering heeft de bouwvergunning voor een nieuw datacenter van Google in het Henegouwse Feluy geweigerd. De Amerikaanse techgigant wou er miljarden investeren in een derde Waalse site.",
-   "datum": 1796848101000
-  },
-  {
-   "id": "crunchbase-1x7bbdv",
+   "id": "crunchbase-19xua7y",
    "sourceId": "crunchbase",
-   "titel": "Quantum Startup Funding Hits All-Time High",
-   "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
-   "snippet": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That’s up more than 60% from the previous record set in 2025.",
-   "datum": 1796844780000
+   "titel": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+   "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "snippet": "Funding to companies in Crunchbase’s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier.",
+   "datum": 1796927057000
   },
   {
-   "id": "bbc-fhvnoj",
+   "id": "nyt-107acwb",
+   "sourceId": "nyt",
+   "titel": "Inflation Eased in November, but Price Increases Remain Widespread",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+   "snippet": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+   "datum": 1796924212000
+  },
+  {
+   "id": "nyt-13tjb93",
+   "sourceId": "nyt",
+   "titel": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+   "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+   "snippet": "Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.",
+   "datum": 1796923667000
+  },
+  {
+   "id": "vrt-tgd1st",
+   "sourceId": "vrt",
+   "titel": "Na klacht van DAZN over illegale voetbalstreams: Cloudflare trekt populaire internetdienst terug uit België",
+   "link": "https://vrtnws.be/p.Yb559edlD",
+   "snippet": "Het Amerikaanse internetbedrijf Cloudflare trekt vanaf 2 januari 2027 de stekker uit zijn populaire DNS-dienst 1.1.1.1. Sportstreamingdienst DAZN klaagde het bedrijf aan omdat het illegale streaming niet blokkeert. Volgens computerwetenschapper Jeroen Baert zal de stopzetting \"vooral gewone mensen schaden, terwijl i…",
+   "datum": 1796922551000
+  },
+  {
+   "id": "lecho-1230atp",
+   "sourceId": "lecho",
+   "titel": "L’entreprise gantoise Lighthouse piratée: les données de dizaines de milliers de clients d’hôtels divulguées",
+   "link": "https://www.lecho.be/r/t/1/id/10709055",
+   "snippet": "L’éditeur de logiciels gantois Lighthouse a été victime d’une cyberattaque. Entre 750 et 1.000 hôtels en Belgique et aux Pays-Bas sont concernés.",
+   "datum": 1796922306000
+  },
+  {
+   "id": "tijd-ond-1ijvsn9",
+   "sourceId": "tijd-ond",
+   "titel": "Maserati rekent voor zijn overleven op het Chinese Huawei",
+   "link": "https://www.tijd.be/r/t/1/id/10709002",
+   "snippet": "Het zieltogende Stellantis rekent voor het overleven van zijn luxesportwagendochter Maserati op een aantal Chinese bedrijven, waaronder techbedrijf Huawei. Die moeten de elektrificatie voor hun rekening nemen, terwijl de Italianen zich op verbrandingsmotoren concentreren.",
+   "datum": 1796920694000
+  },
+  {
+   "id": "lecho-1230ap6",
+   "sourceId": "lecho",
+   "titel": "Pourquoi TF1 et M6 sont à nouveau prêts à se marier",
+   "link": "https://www.lecho.be/r/t/1/id/10709007",
+   "snippet": "Après une première et vaine tentative en 2022, le groupe TF1 a réouvert des négociations pour acquérir son rival M6. Objectif: bâtir un champion national susceptible de résister au tsunami des plateformes américaines. L’impact en Belgique est encore flou à ce stade.",
+   "datum": 1796914539000
+  },
+  {
+   "id": "lecho-122zqqb",
+   "sourceId": "lecho",
+   "titel": "Pour relancer Maserati, Stellantis prend la voie des partenariats chinois",
+   "link": "https://www.lecho.be/r/t/1/id/10708980",
+   "snippet": "Pour relancer Maserati sur la voie du luxe, Stellantis s’associe avec des partenaires chinois et entend couvrir un spectre bien plus large du luxe avec des plus grands modèles.",
+   "datum": 1796914038000
+  },
+  {
+   "id": "bbc-154v0y2",
    "sourceId": "bbc",
-   "titel": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "snippet": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-   "datum": 1796843562000
+   "titel": "US inflation steady at 3.7% - here's what is happening with prices",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+   "snippet": "US inflation eased slightly in November due to lower petrol prices.",
+   "datum": 1796913470000
+  },
+  {
+   "id": "tijd-ond-1ijv8nt",
+   "sourceId": "tijd-ond",
+   "titel": "‘Enorm disruptief’: Cloudflare trekt stekker uit belangrijke webdienst in België na boetedreiging",
+   "link": "https://www.tijd.be/r/t/1/id/10708977",
+   "snippet": "Het Amerikaanse techbedrijf Cloudflare haalt vanaf 2 januari een veelgebruikte gratis internetdienst volledig offline voor gebruikers in België. Het bedrijf neemt die ingrijpende stap om een dwangsom te vermijden in een rechtszaak rond illegale voetbalstreams. Experts waarschuwen voor een potentieel grote impact.",
+   "datum": 1796913337000
+  },
+  {
+   "id": "lecho-122zqlr",
+   "sourceId": "lecho",
+   "titel": "Tout comprendre à l’euro numérique, qui rejoindra votre portefeuille en 2029",
+   "link": "https://www.lecho.be/r/t/1/id/10708931",
+   "snippet": "Après d’âpres négociations et malgré l’opposition du secteur bancaire, l’Union européenne est parvenue à un accord sur l’euro numérique. Cette forme digitale de la monnaie unique doit ainsi compléter nos modes de paiement en 2029. Mais comment?",
+   "datum": 1796911291000
+  },
+  {
+   "id": "tijd-ond-1ijv8nv",
+   "sourceId": "tijd-ond",
+   "titel": "Lighthouse gehackt: gegevens van tienduizenden hotelgasten gelekt",
+   "link": "https://www.tijd.be/r/t/1/id/10708979",
+   "snippet": "Het Gentse hoteltechnologiebedrijf Lighthouse is gehackt, waardoor gegevens van tienduizenden hotelgasten zijn buitgemaakt. Wie een whatsappbericht krijgt om een hotelreservering te bevestigen, gaat daar best niet op in, waarschuwt het Centrum voor Cybersecurity.",
+   "datum": 1796907667000
+  },
+  {
+   "id": "tijd-ond-1ijv8ls",
+   "sourceId": "tijd-ond",
+   "titel": "Nieuwe poging tot monsterverbond in Franse tv: TF1 en M6 praten weer over overname",
+   "link": "https://www.tijd.be/r/t/1/id/10708950",
+   "snippet": "Wat vier jaar geleden niet lukte, ligt nu weer op tafel: de Franse televisiereus TF1 praat met zijn rivaal M6 over een overname. Die moet ‘de Franse audiovisuele sector een nieuw elan geven’.",
+   "datum": 1796906435000
+  },
+  {
+   "id": "lecho-122zqmn",
+   "sourceId": "lecho",
+   "titel": "DeepSeek vise une IPO sur la base d’une valorisation de 250 milliards de dollars",
+   "link": "https://www.lecho.be/r/t/1/id/10708940",
+   "snippet": "DeepSeek préparerait son entrée en Bourse à Shanghai, avec une valorisation visée de 250 milliards de dollars, portée par ses ambitions dans l’IA.",
+   "datum": 1796901252000
+  },
+  {
+   "id": "euronews-1t2yzdw",
+   "sourceId": "euronews",
+   "titel": "China annual vehicle exports top 10 million for first time",
+   "link": "https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time",
+   "snippet": "Chinese vehicle exports surged in 2026 to top 10 million in a year for the first time, an industry group announced on Thursday.",
+   "datum": 1796899373000
+  },
+  {
+   "id": "scmp-1svhrfm",
+   "sourceId": "scmp",
+   "titel": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+   "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+   "snippet": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation would represent…",
+   "datum": 1796899325000
+  },
+  {
+   "id": "lecho-122zqk0",
+   "sourceId": "lecho",
+   "titel": "Bics, filiale de Proximus, met la main sur le français iBasis",
+   "link": "https://www.lecho.be/r/t/1/id/10708914",
+   "snippet": "Le groupe Proximus renforce sa branche internationale en rachetant, via sa filiale Bics, le groupe français iBasis, opérateur indépendant des télécommunications de gros, pour 107 millions d’euros.",
+   "datum": 1796896721000
+  },
+  {
+   "id": "tijd-ond-1ijv8ha",
+   "sourceId": "tijd-ond",
+   "titel": "Weg naar digitale euro lijkt nu helemaal open",
+   "link": "https://www.tijd.be/r/t/1/id/10708903",
+   "snippet": "On- en offline betalen met de digitale euro zou over twee jaar mogelijk moeten zijn, nu het Europese Parlement en de EU-lidstaten een deal hebben bereikt over hoe de elektronische versie van het eurobriefje eruit moet zien. Burgers zullen wel hooguit 3.000 euro in de digitale eenheidsmunt kunnen aanhouden.",
+   "datum": 1796893976000
+  },
+  {
+   "id": "scmp-1n4rctv",
+   "sourceId": "scmp",
+   "titel": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
+   "link": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+   "snippet": "A wave of construction halts has swept through Southeast Asia’s booming data centre sector – a key offshore computing hub for Chinese tech giants – as developers pause projects following new US restrictions on remote access to advanced artificial intelligence chips, according to two people familiar with the matter.…",
+   "datum": 1796889621000
+  },
+  {
+   "id": "techcabal-1wlcobf",
+   "sourceId": "techcabal",
+   "titel": "African startups raise $3.28 billion in 11 months",
+   "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+   "snippet": "African startups raised $3.28 billion across 539 deals in the first 11 months of 2026, with November adding $255 million led by Yoco and Ignite Energy Access. Read the full breakdown of regional funding, 128 M&A deals, and over 80 market expansions.",
+   "datum": 1796887365000
+  },
+  {
+   "id": "lecho-122zpx7",
+   "sourceId": "lecho",
+   "titel": "TF1 lance un projet d’acquisition de M6, quatre ans après une tentative avortée de rapprochement",
+   "link": "https://www.lecho.be/r/t/1/id/10708898",
+   "snippet": "Le groupe TF1 a ouvert des négociations exclusives pour acquérir son rival M6. Le projet valorise M6 à 1,9 milliard d’euros et prévoit 300 millions de synergies annuelles.",
+   "datum": 1796887142000
+  },
+  {
+   "id": "euronews-1lkudqq",
+   "sourceId": "euronews",
+   "titel": "EU agrees on deal to create a digital version of the euro",
+   "link": "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
+   "snippet": "The EU reached a deal on Thursday to create a digital version of the euro, which Europe believes will help the bloc cut its dependency on US payment systems.",
+   "datum": 1796885156000
+  },
+  {
+   "id": "guardian-1p8jum1",
+   "sourceId": "guardian",
+   "titel": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "snippet": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In…",
+   "datum": 1796856558000
   },
   {
    "id": "fed-nh99k9",
@@ -341,235 +464,134 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "snippet": "Federal Reserve issues FOMC statement",
    "datum": 1796842800000
-  },
-  {
-   "id": "lecho-122zpsl",
-   "sourceId": "lecho",
-   "titel": "Odoo rapportera au minimum 500 millions à la Wallonie",
-   "link": "https://www.lecho.be/r/t/1/id/10708847",
-   "snippet": "Les deux invests wallons, Wallonie Entreprendre et Noshaq, ont investi 20 millions dans Odoo. Une mise qui sera multipliée, au minimum, par 25.",
-   "datum": 1796835798000
-  },
-  {
-   "id": "euronews-1drt35d",
-   "sourceId": "euronews",
-   "titel": "Europe is arming itself for a trade fight with China. Will it pull the trigger?",
-   "link": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
-   "snippet": "The European Commission's new trade arsenal aims to reduce Europe's dependence on China and deter economic coercion, but its effectiveness hinges on businesses' willingness to diversify and governments' appetite for confrontation.",
-   "datum": 1796833409000
-  },
-  {
-   "id": "lecho-122zpsm",
-   "sourceId": "lecho",
-   "titel": "Diversify EU: «Si du jour au lendemain la Chine n’a plus envie de nous vendre certains produits, ils ne le feront plus»",
-   "link": "https://www.lecho.be/r/t/1/id/10708848",
-   "snippet": "La volonté européenne de renforcer les défenses commerciales de l’UE, est saluée par des entreprises. Celles qui savent concrètement ce qu’implique une dépendance commerciale vis-à-vis de la Chine.",
-   "datum": 1796832904000
-  },
-  {
-   "id": "tijd-ond-1ijv7nx",
-   "sourceId": "tijd-ond",
-   "titel": "Nieuwe Amerikaanse exportregels kunnen ASML miljarden kosten",
-   "link": "https://www.tijd.be/r/t/1/id/10708812",
-   "snippet": "Drie wetsvoorstellen voor exportcontrole zijn opgenomen in de definitieve versie van de defensiewet van het Huis van Afgevaardigden. Welke aandelen kunnen getroffen worden?",
-   "datum": 1796828833000
-  },
-  {
-   "id": "lecho-122zppr",
-   "sourceId": "lecho",
-   "titel": "Fabien Pinckaers: «Odoo peut atteindre les 20 milliards de valorisation en moins de trois ans»",
-   "link": "https://www.lecho.be/r/t/1/id/10708814",
-   "snippet": "Valorisée à 10 milliards d’euros, Odoo rejoint le top européen des entreprises non cotées. Son fondateur raconte les coulisses de l’opération et dit espérer encore plusieurs années de croissance à 40 ou 50% par an. Avec un défi de taille pour l’éditeur wallon, l’intelligence artificielle.",
-   "datum": 1796826412000
-  },
-  {
-   "id": "lecho-122zpor",
-   "sourceId": "lecho",
-   "titel": "Aux côtés de Revolut et Mistral, Odoo entre dans le cercle fermé des décacornes européennes",
-   "link": "https://www.lecho.be/r/t/1/id/10708801",
-   "snippet": "En franchissant le seuil des 10 milliards de dollars de valorisation, l’éditeur wallon rejoint une poignée d’entreprises technologiques européennes encore non cotées. Des néobanques aux spécialistes de l’intelligence artificielle, qui trouve-t-on dans ce club?",
-   "datum": 1796825443000
-  },
-  {
-   "id": "tijd-ond-1ijv702",
-   "sourceId": "tijd-ond",
-   "titel": "Spotify schrapt 400 banen en sluit Nederlands kantoor",
-   "link": "https://www.tijd.be/r/t/1/id/10708781",
-   "snippet": "De muziekstreamingdienst Spotify schrapt ongeveer 400 banen en sluit zijn kantoor in Nederland. Volgend jaar kunnen er nog eens 250 jobs verdwijnen.",
-   "datum": 1796818363000
-  },
-  {
-   "id": "lecho-122zp08",
-   "sourceId": "lecho",
-   "titel": "Malgré des résultats flatteurs, Spotify va supprimer au moins 400 emplois",
-   "link": "https://www.lecho.be/r/t/1/id/10708769",
-   "snippet": "Spotify va supprimer 5% de ses effectifs. Le leader mondial du streaming audio invoque la plus grande mutation que connaît le secteur de la musique depuis le piratage et le passage au mobile.",
-   "datum": 1796816786000
-  },
-  {
-   "id": "lecho-122zp0x",
-   "sourceId": "lecho",
-   "titel": "ING Belgique abaisse ses frais de courtage en ligne et supprime enfin les droits de garde",
-   "link": "https://www.lecho.be/r/t/1/id/10708771",
-   "snippet": "Réagissant enfin à la bataille des prix des courtiers, ING Belgique réduit drastiquement ses tarifs de courtage. Un ordre boursier de 1.000 euros ne coûtera plus que 2,5 euros de frais.",
-   "datum": 1796815372000
-  },
-  {
-   "id": "scmp-1129my6",
-   "sourceId": "scmp",
-   "titel": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-   "link": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-   "snippet": "Hong Kong’s Legislative Council has passed a bill that grants certain fund managers tax breaks on carried interest, as the city steps up its efforts to attract global capital. Under the new tax exemption rules, passed on Wednesday, staff at asset managers including hedge funds and family offices will not need to pay…",
-   "datum": 1796814004000
-  },
-  {
-   "id": "euronews-repn0p",
-   "sourceId": "euronews",
-   "titel": "Spotify to cut 400 jobs and plans to close Dutch office",
-   "link": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office",
-   "snippet": "Music streaming giant Spotify said on Wednesday that it would cut its workforce by 5%, or around 400 jobs, with another 250 roles potentially affected next year.",
-   "datum": 1796812863000
-  },
-  {
-   "id": "techcabal-129qrre",
-   "sourceId": "techcabal",
-   "titel": "In 2026, Francophone startups turned to debt as Africa’s biggest cheques went elsewhere",
-   "link": "https://techcabal.com/2026/12/08/african-startup-funding-2026-francophone-africa/",
-   "snippet": "Six deals worth at least $100 million accounted for more than a quarter of Africa’s disclosed startup funding in 2026. None went to a company headquartered in Francophone Africa, where debt is playing a bigger role and equity remains scarce for early-stage founders.",
-   "datum": 1796748350000
-  },
-  {
-   "id": "euronews-gv6pd3",
-   "sourceId": "euronews",
-   "titel": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package",
-   "link": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
-   "snippet": "The European Commission will unveil a trade package on Wednesday to curb the EU's reliance on China, including a \"kill switch\" against economic coercion, a fast-track diversification tool, security rules for connected cars and faster trade defence.",
-   "datum": 1796736654000
   }
  ],
  "gezienIds": [
-  "nyt-ks4aam",
-  "nyt-19pocj",
-  "scmp-1iogcub",
-  "bbc-34b6vw",
-  "bbc-e7l3db",
-  "scmp-10hk9wp",
+  "bbc-570t2m",
+  "bbc-alqumw",
+  "bbc-6enoi9",
+  "nyt-v40n2s",
+  "scmp-1phayc4",
+  "nyt-1l77h6l",
+  "nyt-1qnqahs",
+  "guardian-17b9are",
+  "vrt-97t3fg",
+  "nyt-uobufd",
+  "bbc-1u6e086",
+  "nyt-1j6j4j9",
+  "cnbc-1iaipr4",
+  "vrt-8kgvr9",
+  "cnbc-1oiv1xt",
+  "vrt-1quek7o",
+  "cnbc-4hupme",
+  "vrt-gbtop0",
+  "vrt-e95rk3",
+  "nyt-1e4owkm",
+  "vrt-hxax89",
+  "vrt-g7j1j",
+  "crunchbase-19xua7y",
+  "vrt-jcvumu",
+  "cnbc-164oqdt",
+  "tijd-ond-1ijvso6",
+  "nyt-6vvev",
+  "nyt-107acwb",
+  "lecho-1230arz",
+  "nyt-13tjb93",
+  "sifted-1ojbmbs",
+  "nyt-suyytl",
+  "vrt-tgd1st",
+  "lecho-1230atp",
+  "fed-ws3ut1",
+  "nyt-e3uamg",
+  "vrt-133mkgx",
+  "tijd-ond-1ijvsn9",
+  "vrt-x2ujng",
+  "vrt-yar4ta",
+  "nyt-140hmca",
+  "sifted-1wacmvn",
+  "lecho-1230aqy",
+  "tijd-ond-1ijv60b",
+  "scmp-1eg3dr1",
+  "bbc-kckeqr",
+  "tijd-ond-1ijvsna",
+  "lecho-1230ap6",
+  "bbc-1h495bc",
+  "tijd-ond-1ijv8op",
+  "lecho-122zqqb",
+  "bbc-154v0y2",
+  "tijd-ond-1ijv8nt",
+  "bbc-1ecqv8d",
+  "lecho-122zqlr",
+  "bbc-ewdlbl",
+  "bbc-ho82f6",
+  "mittr-3f4ypm",
+  "tijd-ond-1ijv8nv",
+  "scmp-1vw6rz2",
+  "crunchbase-1xiteze",
+  "bbc-1ixgyfn",
+  "tijd-ond-1ijv8ls",
+  "euronews-1h9czm2",
+  "techcabal-1y0cmae",
+  "euronews-373878",
+  "bbc-1x2a5ti",
+  "crunchbase-1njwekv",
+  "crunchbase-1cdjuhs",
+  "techcabal-ctcgf4",
+  "scmp-1relm1i",
+  "euronews-1tgi1xw",
+  "lecho-122zqmn",
+  "mittr-15rg5kx",
+  "row-o5791u",
+  "euronews-1t2yzdw",
+  "scmp-1svhrfm",
+  "tijd-ond-1ijv8j4",
+  "dw-cr4wk2",
+  "sifted-1vzsdc7",
+  "lecho-122zqjw",
+  "economist-1h19yjm",
+  "economist-e0xtu9",
+  "scmp-15p0f78",
+  "mittr-162zlgu",
+  "lecho-122zqk0",
+  "tijd-ond-1ijv8ha",
+  "scmp-bgugd5",
+  "sifted-m8ov8q",
+  "scmp-1n4rctv",
+  "scmp-144x9m4",
+  "techcabal-1wlcobf",
+  "lecho-122zpx7",
+  "scmp-1uqxw72",
+  "ecb-x2wxko",
+  "euronews-1lkudqq",
+  "scmp-nz1rtg",
+  "techcabal-1td5fik",
+  "euronews-17o2lzs",
+  "sifted-1fucg6n",
+  "sifted-pkcfmp",
+  "sifted-2rfr73",
+  "scmp-bhwvr4",
   "cnbc-9svmdn",
-  "nyt-12wopti",
-  "bbc-ngpp7a",
-  "tijd-ond-1ijv7uc",
+  "guardian-1p8jum1",
   "cnbc-1da35wv",
   "economist-gkuazc",
-  "nyt-10x3s5t",
-  "nyt-18l2wom",
-  "vrt-nijxw8",
-  "bbc-oe345a",
-  "vrt-1q6os89",
-  "bbc-o67og1",
-  "scmp-qziy34",
-  "nyt-6js64n",
-  "vrt-13goquz",
-  "bbc-i6277n",
-  "tijd-ond-1ijv7tl",
   "cnbc-15cebfn",
-  "nyt-102o9jw",
-  "tijd-ond-1ijv7rm",
-  "nyt-ybt7nl",
-  "vrt-1loiciz",
-  "nyt-bsfjsg",
-  "nyt-zk2bs3",
   "crunchbase-1x7bbdv",
-  "vrt-1xckt4c",
-  "bbc-950lhh",
-  "bbc-fhvnoj",
-  "vrt-nt6n9p",
-  "nyt-dtbq1s",
-  "nyt-lk2u7z",
   "cnbc-1o3cjcz",
-  "bbc-yhr3t2",
   "fed-nh99k9",
   "fed-nhyomi",
   "euronews-1xsafwp",
-  "vrt-tm9bp8",
-  "vrt-tsbxbg",
-  "tijd-ond-1ijv7sl",
-  "vrt-413dkh",
-  "vrt-cr3b86",
-  "vrt-qia0m7",
-  "vrt-e4ifox",
-  "tijd-ond-1ijv6zc",
-  "bbc-1p67sb3",
   "ecb-1q7abfk",
   "cnbc-etx7rx",
-  "lecho-122zpsl",
-  "tijd-ond-1ijv7rl",
   "euronews-1drt35d",
-  "lecho-122zpsm",
   "techcabal-bcmglb",
-  "bbc-1unf7ne",
-  "bbc-1f35qdg",
-  "tijd-ond-1ijv7nx",
   "euronews-5rvf5o",
-  "lecho-122zo35",
   "sifted-1twz3rg",
   "mittr-2ld0hj",
   "euronews-yl1ufa",
-  "lecho-122zppr",
   "cnbc-r7otsf",
   "mittr-kmtdih",
-  "lecho-122zpor",
   "euronews-gvq3bo",
-  "tijd-ond-1ijv7n3",
   "euronews-1wkewgp",
-  "sifted-gfhyvm",
-  "lecho-122zp2r",
-  "mittr-s9xogr",
-  "tijd-ond-1ijv6wh",
-  "cnbc-1ddgl6a",
-  "euronews-7bf2ur",
-  "lecho-122zp0z",
-  "tijd-ond-1ijv702",
-  "crunchbase-1ab8qsm",
-  "crunchbase-rd71bk",
-  "lecho-122zp08",
-  "dw-1569hjx",
-  "lecho-122zp0x",
-  "techcabal-6ddem",
-  "lecho-122zoz3",
-  "guardian-sgc9fv",
-  "guardian-umzjja",
-  "scmp-1129my6",
-  "euronews-repn0p",
-  "sifted-yfqzk6",
-  "sifted-1j8uzbk",
-  "scmp-bdmzjm",
-  "scmp-1gd7jvi",
-  "sifted-1tx0icj",
-  "scmp-p9rq6h",
-  "techcabal-1r1nsey",
-  "scmp-1h30l1w",
-  "techcabal-jkfy2h",
-  "scmp-19axvto",
-  "scmp-13f9nnd",
-  "techcabal-1x6kfgb",
-  "scmp-qbue67",
-  "techcabal-vj4xg6",
-  "euronews-z28qhf",
-  "sifted-1o1alll",
-  "sifted-pl6gxn",
-  "scmp-9dq8ne",
-  "cnbc-14jud1d",
-  "economist-vi0u44",
-  "mittr-7ggnpj",
-  "techcabal-129qrre",
-  "mittr-zz7kiw",
-  "cnbc-12zwa0q",
-  "sifted-1ktdwls",
-  "crunchbase-1u3xtol",
-  "guardian-tsuh16",
-  "euronews-fgvjsp",
-  "techcabal-6nza5y",
-  "euronews-gv6pd3",
-  "mittr-1ls8d9n"
+  "sifted-gfhyvm"
  ]
 }
