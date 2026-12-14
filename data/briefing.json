@@ -1,173 +1,86 @@
 {
- "gemaaktOp": 1797124422094,
+ "gemaaktOp": 1797210795010,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-vrt-3j7nvr",
-   "titel": "Overheid en Engie krijgen tot eind juni 2027 voor akkoord over kerncentrales",
-   "categorie": "beleid",
-   "regio": "belgie",
+   "id": "s0-nyt-zvub2f",
+   "titel": "Tekort aan zeldzame aardmetalen weegt op ontmoeting tussen Trump en Xi",
+   "categorie": "economie",
+   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "De ontslagnemende federale regering en Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat. De nieuwe deadline is 30 juni 2027. Volgens L'Echo zijn de gesprekken uitgesteld door de val van de regering-De Wever, maar niet afgebroken.",
-   "waaromBelangrijk": "Wie de kerncentrales bezit, bepaalt mee hoeveel stroom België de komende jaren zelf maakt en tegen welke prijs. Een half jaar extra onzekerheid kan investeringsbeslissingen in de energiesector vertragen.",
-   "impactVoorJou": "Stroomprijzen en bevoorradingszekerheid zijn een basiskost voor bijna elk bedrijf. Als je later iets bouwt dat veel energie verbruikt, zou deze beslissing je kostenplaatje kunnen beïnvloeden. Op korte termijn verandert er voor jou weinig.",
+   "watGebeurt": "De prijzen van sommige zeldzame metalen liggen buiten China volgens The New York Times meer dan 100 keer hoger dan in China zelf. Verstoringen in de aanvoer zouden de productie van de geavanceerde chips van Nvidia kunnen bedreigen. Dat zet meer druk op de ontmoeting tussen Trump en Xi.",
+   "waaromBelangrijk": "Zeldzame aardmetalen zitten in chips, motoren en batterijen. Wie de aanvoer controleert, heeft een sterk drukmiddel in de handelsrelatie tussen de VS en China.",
+   "impactVoorJou": "Hardware die op deze metalen steunt, kan duurder of moeilijker leverbaar worden. Als je ooit een product met elektronica bouwt, is je toeleveringsketen mogelijk een groter risico dan je product zelf.",
    "kansen": [
-    "Software die bedrijven helpt hun energieverbruik te verschuiven naar goedkopere uren, nu de lange termijn van het stroomaanbod onzeker blijft"
+    "Recyclage van zeldzame metalen uit afgedankte elektronica en magneten",
+    "Software die bedrijven helpt hun afhankelijkheid van kritieke grondstoffen in kaart te brengen"
    ],
-   "kanttekening": "Een ontslagnemende regering heeft beperkte bevoegdheden. Of een volgende regering dezelfde koers aanhoudt, is niet zeker.",
+   "kanttekening": "De mogelijke impact op Nvidia is een inschatting in het artikel, geen vastgestelde productiestop.",
    "itemIds": [
-    "vrt-3j7nvr",
-    "lecho-1230cj7"
+    "nyt-zvub2f"
    ]
   },
   {
-   "id": "s1-lecho-1230cia",
-   "titel": "Werkgevers ongerust over mogelijke nieuwe verkiezingen",
+   "id": "s1-scmp-181cnxw",
+   "titel": "China ontbiedt Amerikaanse autobouwers over voorstel om Chinese wagens te verbieden",
    "categorie": "beleid",
-   "regio": "belgie",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "China heeft vertegenwoordigers van General Motors en andere Amerikaanse autobouwers ontboden. Aanleiding is een wetsvoorstel in de VS dat voertuigen met Chinese banden van de Amerikaanse markt zou weren. Analisten zien de stap als een verbale waarschuwing over de handelsrelatie.",
+   "waaromBelangrijk": "Auto's worden rijdende computers, en dus ook een kwestie van data en nationale veiligheid. Elke stap in dit conflict kan de wereldwijde automarkt herschikken.",
+   "impactVoorJou": "Als Chinese merken uit de VS geweerd worden, zoeken ze mogelijk nog harder naar andere afzetmarkten, zoals Europa. Dat kan prijzen en concurrentie in de Europese automarkt beïnvloeden.",
+   "kansen": [
+    "Diensten die autobouwers helpen aantonen waar hun software en onderdelen vandaan komen"
+   ],
+   "kanttekening": "Het gaat om een wetsvoorstel, nog geen wet. De duiding als waarschuwing komt van analisten.",
+   "itemIds": [
+    "scmp-181cnxw"
+   ]
+  },
+  {
+   "id": "s2-scmp-1480dec",
+   "titel": "Li Auto investeert meer in eigen chips door Amerikaanse exportbeperkingen",
+   "categorie": "tech",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Na de val van de federale regering hebben tal van werkgeversorganisaties en vakbonden gereageerd. Volgens L'Echo zijn de werkgeversorganisaties erg ongerust over mogelijke nieuwe verkiezingen.",
-   "waaromBelangrijk": "Bedrijven houden niet van onzekerheid over belastingen, loonkosten en regels. Een lange politieke impasse kan beslissingen over investeringen en aanwervingen uitstellen.",
-   "impactVoorJou": "Als je de komende tijd een onderneming opstart, kunnen hervormingen die bedrijven raken langer op zich laten wachten. Het is nuttig om te volgen welke dossiers blijven liggen.",
+   "watGebeurt": "De Chinese elektrische-wagenbouwer Li Auto wil meer investeren in eigen chips voor zelfrijdende functies. Het bedrijf lanceerde in juni zijn zelf ontworpen MACH M100-chip. Het doel is minder afhankelijk te zijn van leveranciers nu de VS de exportregels verstrengen.",
+   "waaromBelangrijk": "Exportbeperkingen duwen Chinese bedrijven om zelf technologie te ontwikkelen. Op termijn kan dat nieuwe concurrenten voor westerse chipmakers opleveren.",
+   "impactVoorJou": "Dit toont hoe geopolitiek een bedrijf dwingt om kernonderdelen zelf te bouwen. Voor een starter is de les dat afhankelijkheid van één leverancier een strategisch risico kan zijn.",
    "kansen": [],
-   "kanttekening": "Of er effectief verkiezingen komen, is nog niet beslist.",
+   "kanttekening": "",
    "itemIds": [
-    "lecho-1230cia"
+    "scmp-1480dec"
    ]
   },
   {
-   "id": "s2-lecho-1230cef",
-   "titel": "Slaapapneu-specialist Sunrise uitgeroepen tot scale-up van het jaar",
-   "categorie": "startups",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "Sunrise heeft de titel van scale-up van het jaar gewonnen. Volgens CEO Laurent Martinot kost een slaaptest in de VS 3.000 dollar, met het toestel van Sunrise 250 dollar. Het bedrijf verwacht binnen een jaar 300 werknemers te hebben en meer dan 30 miljoen dollar jaaromzet. De Amerikaanse markt is de prioriteit, maar het bedrijf mikt ook sterk op Europa.",
-   "waaromBelangrijk": "Het toont hoe een Belgische medtech-scale-up groeit door een dure medische dienst veel goedkoper te maken en eerst op de VS te richten.",
-   "impactVoorJou": "Dit is een bruikbaar model: zoek een duur, omslachtig onderzoek in de zorg en maak het thuis en goedkoop mogelijk. Het verhaal toont ook dat Belgische starters de VS vaak als eerste grote markt kiezen.",
-   "kansen": [
-    "Andere diagnostische tests die nu in een ziekenhuis gebeuren, omzetten naar een goedkoop thuistoestel",
-    "Diensten die medtech-starters helpen bij terugbetaling en goedkeuring in de VS"
-   ],
-   "kanttekening": "De prijsvergelijking en de groeiverwachtingen komen van de CEO zelf.",
-   "itemIds": [
-    "lecho-1230cef"
-   ]
-  },
-  {
-   "id": "s3-tijd-ond-1ijvspz",
-   "titel": "Delhaize zegt dat verzelfstandiging van winkels groei oplevert",
+   "id": "s3-scmp-qeuq17",
+   "titel": "Chinese autobouwers lokken kopers met gratis leningen en verzekering",
    "categorie": "economie",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Alexandros Boussis is bijna een jaar CEO van Delhaize België en Luxemburg. Volgens hem is de omzet sinds de uitbesteding van de winkels aan zelfstandigen met 27 procent gegroeid en het marktaandeel met anderhalf punt tot 23 procent. Hij noemt het franchisemodel een motor van groei, ook in een verzadigde markt.",
-   "waaromBelangrijk": "De omschakeling naar zelfstandige uitbaters was erg omstreden. Als het model werkt, kunnen andere ketens dezelfde weg kiezen.",
-   "impactVoorJou": "Franchise kan een manier zijn om als ondernemer te starten met een bewezen concept. Het verhaal toont ook dat er in een verzadigde markt nog ruimte kan zijn voor wie het anders organiseert.",
+   "watGebeurt": "Chinese autobouwers staan onder druk om hun jaardoelen te halen en bieden meer promoties aan. Van Tesla tot Leapmotor gaat het om renteloze leningen, verzekeringssubsidies en andere extra's. Zo omzeilen ze het toezicht op prijzenoorlogen, maar een nieuwe kortingsslag dreigt in een al trage markt.",
+   "waaromBelangrijk": "Een verzadigde thuismarkt in China verhoogt de druk om wagens in het buitenland te verkopen.",
+   "impactVoorJou": "Overcapaciteit in China kan in Europa leiden tot meer goedkope elektrische wagens. Dat is goed nieuws voor kopers, maar zwaar voor Europese producenten.",
    "kansen": [
-    "Software of diensten op maat van zelfstandige supermarktuitbaters, zoals planning, personeel en voorraad"
-   ],
-   "kanttekening": "De cijfers en de beoordeling komen van de CEO van Delhaize zelf.",
-   "itemIds": [
-    "tijd-ond-1ijvspz",
-    "lecho-1230aqu"
-   ]
-  },
-  {
-   "id": "s4-tijd-ond-1ijv8my",
-   "titel": "KBC en Van Lanschot Kempen bundelen beursresearch in Falcore",
-   "categorie": "economie",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "KBC en de Nederlandse Van Lanschot Kempen gaan samen aandelenresearch en -handel aanbieden onder de naam Falcore. Met die joint venture spelen ze in op de consolidatie in de sector. Volgens hen kan niemand deze diensten momenteel op een rendabele manier alleen aanbieden.",
-   "waaromBelangrijk": "Aandelenonderzoek levert steeds minder op, waardoor banken samenwerken om kosten te delen. Dat kan minder onafhankelijke analyse betekenen over kleinere beursbedrijven.",
-   "impactVoorJou": "Als kleinere bedrijven minder door analisten gevolgd worden, kan het moeilijker worden om via de beurs geld op te halen. Voor een toekomstige ondernemer is dit vooral achtergrondkennis.",
-   "kansen": [
-    "Betaalbare onderzoeksrapporten over kleine beursgenoteerde of bijna-beursklare bedrijven, eventueel met AI ondersteund"
+    "Financierings- of leasemodellen voor elektrische wagens van nieuwe merken in Europa"
    ],
    "kanttekening": "",
    "itemIds": [
-    "tijd-ond-1ijv8my"
+    "scmp-qeuq17"
    ]
   },
   {
-   "id": "s5-lecho-122zoz6",
-   "titel": "Belgische gasvoorraden uitzonderlijk laag in volle winter",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "middel",
-   "watGebeurt": "De gasvoorraden in België zijn maar voor 59 procent gevuld. Volgens L'Echo ligt dat ver onder het gemiddelde van de voorbije 15 jaar. De spanning op de gasmarkten blijft groot.",
-   "waaromBelangrijk": "Lage voorraden maken het land gevoeliger voor prijsschokken als het koud wordt of de aanvoer hapert.",
-   "impactVoorJou": "Hogere gasprijzen kunnen de kosten van verwarming en productie opdrijven. Dat zou de vraag naar besparende oplossingen kunnen verhogen.",
-   "kansen": [
-    "Diensten die kmo's snel helpen hun gasverbruik te verminderen, bijvoorbeeld via warmtepompen of slimme sturing"
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "lecho-122zoz6"
-   ]
-  },
-  {
-   "id": "s6-lecho-1230ch8",
-   "titel": "EU-landen raken het niet eens over hervorming van de koolstofmarkt",
-   "categorie": "beleid",
-   "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "De 27 lidstaten zijn er niet in geslaagd een akkoord te vinden over de hervorming van de Europese koolstofmarkt. Verschillende lidstaten vragen nog meer toegevingen voor de Europese industrie om haar concurrentiekracht te beschermen.",
-   "waaromBelangrijk": "De koolstofmarkt bepaalt hoeveel bedrijven betalen voor hun uitstoot. Uitstel houdt de onzekerheid voor industrie en klimaatinvesteringen aan.",
-   "impactVoorJou": "Als je later in klimaattech wil starten, hangt de vraag naar je product sterk af van de prijs op uitstoot. Een zwakkere hervorming zou die vraag kunnen temperen.",
-   "kansen": [
-    "Tools die industriële bedrijven helpen hun uitstoot en CO2-kosten in te schatten onder verschillende beleidsscenario's"
-   ],
-   "kanttekening": "",
-   "itemIds": [
-    "lecho-1230ch8"
-   ]
-  },
-  {
-   "id": "s7-lecho-1230cel",
-   "titel": "AI-bedrijven vinden zwaktes in internetbeveiliging, overstap naar post-kwantumcryptografie versnelt",
+   "id": "s4-nyt-9r4l1a",
+   "titel": "Grootste Amerikaanse stroomnet kraakt onder vraag van datacenters",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "OpenAI en Anthropic zeggen dat ze zwaktes hebben ontdekt in bepaalde beveiligingen die op het internet gebruikt worden. Volgens L'Echo versnelt die waarschuwing de overstap naar post-kwantumcryptografie, versleuteling die bestand moet zijn tegen kwantumcomputers. Dat raakt tientallen miljarden toestellen en programma's.",
-   "waaromBelangrijk": "Als bestaande versleuteling minder veilig blijkt, moeten bedrijven en overheden op grote schaal hun systemen vervangen. Dat is een enorme en dure klus.",
-   "impactVoorJou": "Zo'n grote verplichte vervanging kan een groeimarkt openen voor gespecialiseerde bedrijven. Ook Europese spelers zouden kansen kunnen krijgen, omdat het artikel soevereiniteit als belangrijk punt noemt.",
+   "watGebeurt": "PJM Interconnection, het grootste stroomnet van de VS, staat onder druk door de vraag van datacenters. Het slaagt er niet in om voldoende nieuwe stroombronnen toe te voegen. Het gevolg zijn sterk stijgende prijzen.",
+   "waaromBelangrijk": "De opmars van AI vraagt enorm veel stroom. Het net, niet de chips, wordt zo een flessenhals voor de hele sector.",
+   "impactVoorJou": "Ook in Europa kan de stroomvraag van datacenters op het net wegen. Energie-efficiëntie en flexibel verbruik zouden daardoor meer waard kunnen worden.",
    "kansen": [
-    "Scans die bedrijven tonen welke van hun systemen nog verouderde versleuteling gebruiken",
-    "Migratiediensten naar post-kwantumcryptografie voor kmo's en lokale overheden"
-   ],
-   "kanttekening": "De ontdekte zwaktes zijn een claim van OpenAI en Anthropic. Het artikel geeft geen details over welke beveiligingen het precies gaat.",
-   "itemIds": [
-    "lecho-1230cel"
-   ]
-  },
-  {
-   "id": "s8-nyt-1fub0i9",
-   "titel": "VS verbiedt verkoop van hennepproducten met THC",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "In de VS gelden sinds vrijdag nieuwe beperkingen op de verkoop van producten op basis van hennep. Volgens The New York Times wordt daarmee een industrie van miljarden dollar aan dranken, snoepjes, koekjes en vapes in feite verboden. CNBC meldt dat klanten vooraf massaal voorraad insloegen.",
-   "waaromBelangrijk": "Een snel gegroeide sector valt in één klap grotendeels weg. Het toont hoe kwetsbaar een markt is die bestaat dankzij een gat in de regels.",
-   "impactVoorJou": "Een les voor elke starter: een bedrijfsmodel dat leunt op een juridische grijze zone kan van de ene dag op de andere verdwijnen. Bekijk bij een idee altijd hoe stabiel de regels zijn.",
-   "kansen": [],
-   "kanttekening": "",
-   "itemIds": [
-    "nyt-1fub0i9",
-    "cnbc-9odj9x"
-   ]
-  },
-  {
-   "id": "s9-nyt-9r4l1a",
-   "titel": "Grootste Amerikaanse stroomnet onder druk door datacenters",
-   "categorie": "economie",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "PJM Interconnection, het grootste stroomnetwerk van de VS, staat volgens The New York Times onder druk door de vraag van datacenters. Het slaagt er niet in nieuwe stroombronnen toe te voegen. Het gevolg zijn sterk stijgende prijzen.",
-   "waaromBelangrijk": "De groei van AI botst op de capaciteit van het stroomnet. Stroom kan zo een rem worden op de uitbouw van AI.",
-   "impactVoorJou": "Ook in Europa zouden netcapaciteit en stroomprijzen een knelpunt kunnen worden voor datacenters. Wie oplossingen heeft voor energie-efficiëntie of flexibel verbruik, kan daar een markt vinden.",
-   "kansen": [
-    "Software die datacenters helpt rekenwerk te verschuiven naar momenten en plaatsen met goedkope stroom",
-    "Diensten die netbeheerders helpen nieuwe aansluitingen sneller te verwerken"
+    "Software die stroomverbruik van datacenters verschuift naar momenten met goedkope stroom",
+    "Lokale opslag of opwekking voor bedrijven die niet op netuitbreiding kunnen wachten"
    ],
    "kanttekening": "",
    "itemIds": [
@@ -175,80 +88,215 @@
    ]
   },
   {
-   "id": "s10-nyt-3j7zfd",
-   "titel": "Mexico hoopt te winnen bij Amerikaanse druk op Zuidoost-Azië",
+   "id": "s5-nyt-1fub0i9",
+   "titel": "VS verbiedt verkoop van hennepproducten",
+   "categorie": "beleid",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "In de VS gelden sinds vrijdag nieuwe beperkingen op de verkoop van producten op basis van hennep. Daarmee wordt een industrie van meerdere miljarden dollar aan dranken, gummies, koekjes en vapes in de praktijk verboden.",
+   "waaromBelangrijk": "Een beleidsbeslissing kan een hele markt in één klap wegvagen.",
+   "impactVoorJou": "Dit is een les in regelgevingsrisico: een bedrijf dat steunt op een juridisch grijze zone kan van de ene dag op de andere zijn markt verliezen. Weeg dat risico af als je een idee in zo'n sector overweegt.",
+   "kansen": [],
+   "kanttekening": "",
+   "itemIds": [
+    "nyt-1fub0i9"
+   ]
+  },
+  {
+   "id": "s6-tijd-ond-1ijvui8",
+   "titel": "Netflix koopt Amerikaanse uitzendrechten op WK voetbal",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Nieuwe Amerikaanse chipbeperkingen en importheffingen zetten Zuidoost-Azië onder druk, uit bezorgdheid over China. Volgens The New York Times hoopt Mexico daarvan te profiteren.",
-   "waaromBelangrijk": "Productieketens verschuiven door handelspolitiek. Landen dicht bij de VS proberen fabrieken en investeringen aan te trekken.",
-   "impactVoorJou": "Verschuivende toeleveringsketens zorgen voor vraag naar nieuwe leveranciers, logistiek en advies. Dat is een trend die je in lokaal nieuws weinig ziet.",
+   "watGebeurt": "Netflix betaalt volgens betrouwbare media richting 4 miljard dollar voor de uitzendrechten van de WK's voetbal van 2030 en 2034 in de VS. De Tijd ziet het als een statement van een bedrijf dat moeite heeft zijn hoge groeitempo vol te houden.",
+   "waaromBelangrijk": "Streamingdiensten zoeken live-evenementen om abonnees te houden en reclame te verkopen. Daarmee concurreren ze rechtstreeks met klassieke tv.",
+   "impactVoorJou": "Live-inhoud lijkt het nieuwe slagveld in media. Er zou ruimte kunnen zijn voor diensten rond live kijken, zoals interactie of data voor adverteerders.",
    "kansen": [
-    "Platformen die bedrijven helpen alternatieve leveranciers te vinden en te controleren buiten China"
+    "Tools die live-uitzendingen interactiever maken voor kijkers of sponsors"
    ],
-   "kanttekening": "Het gaat om een verwachting, niet om al gerealiseerde verschuivingen.",
+   "kanttekening": "Het bedrag komt uit mediaberichten, niet uit een officiële bevestiging van Netflix.",
    "itemIds": [
-    "nyt-3j7zfd"
+    "tijd-ond-1ijvui8"
    ]
   },
   {
-   "id": "s11-crunchbase-admiip",
-   "titel": "Grote financieringsrondes deze week vooral voor AI, ruimtevaart en defensie",
-   "categorie": "startups",
+   "id": "s7-lecho-1230ckt",
+   "titel": "AstraZeneca dicht bij overname van Rhythm",
+   "categorie": "economie",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Volgens Crunchbase News steunden investeerders deze week meer dan gemiddeld rondes van honderden miljoenen dollar. AI, ruimtevaart en defensietechnologie voerden de lijst aan. Ruimtevaartbedrijf Blue Origin van Jeff Bezos haalde 10 miljard dollar op.",
-   "waaromBelangrijk": "Het toont waar het grote durfkapitaal nu naartoe gaat. AI en defensie blijven de favorieten van investeerders.",
-   "impactVoorJou": "Als je fondsen zoekt, helpt het te weten welke sectoren in trek zijn. Tegelijk is de concurrentie daar groot, en kunnen minder populaire sectoren net minder druk hebben.",
-   "kansen": [
-    "Toepassingen die AI inzetten voor een concrete niche, waar grote spelers niet op focussen"
-   ],
-   "kanttekening": "",
+   "watGebeurt": "AstraZeneca en Rhythm praten over een licht verbeterd bod ten opzichte van de 10 miljard dollar die AstraZeneca in oktober voorstelde. De overname zou Alexion versterken, de divisie van AstraZeneca voor zeldzame ziektes.",
+   "waaromBelangrijk": "Grote farmabedrijven kopen innovatie liever in dan ze zelf te ontwikkelen, vooral in gespecialiseerde niches zoals zeldzame ziektes.",
+   "impactVoorJou": "Dit toont hoe biotechbedrijven met een sterke niche een dure overnamekandidaat kunnen worden. Een gerichte focus kan voor een startup een groot voordeel zijn.",
+   "kansen": [],
+   "kanttekening": "De deal is nog niet rond; de partijen zijn nog in gesprek.",
    "itemIds": [
-    "crunchbase-admiip"
+    "lecho-1230ckt"
    ]
   },
   {
-   "id": "s12-techcabal-1s144pd",
-   "titel": "Nigeriaanse edtech Class54 bouwt een app die offline werkt",
-   "categorie": "startups",
+   "id": "s8-nyt-1pa0se1",
+   "titel": "Visa blokkeert meer fraude nu oplichters AI inzetten",
+   "categorie": "tech",
    "regio": "wereld",
-   "belang": "laag",
-   "watGebeurt": "Drie oprichters bouwden Class54, een Nigeriaans edtech-platform dat leerlingen helpt zich voor te bereiden op examens zoals UTME en WASSCE. De app is ontworpen om offline te werken.",
-   "waaromBelangrijk": "Het toont hoe starters in Afrika producten bouwen rond beperkingen zoals een onbetrouwbare internetverbinding.",
-   "impactVoorJou": "Ontwerpen voor beperkingen kan een sterk voordeel zijn. Een offline-first aanpak zou ook in andere markten of situaties nuttig kunnen zijn.",
+   "belang": "middel",
+   "watGebeurt": "Visa blokkeerde op Black Friday 15 procent meer fraudepogingen. Criminelen gebruiken AI-tools om hun technieken te versterken tijdens de feestaankopen.",
+   "waaromBelangrijk": "AI maakt oplichting goedkoper en overtuigender. Dat verhoogt de druk op betaalbedrijven en webwinkels.",
+   "impactVoorJou": "Elk bedrijf dat online verkoopt, zou meer fraude kunnen zien. Bescherming tegen AI-fraude wordt mogelijk een groeiende markt.",
    "kansen": [
-    "Offline-first leerapps voor andere examens of regio's met zwakke verbinding"
+    "Fraudedetectie op maat van kleine webwinkels",
+    "Hulpmiddelen die consumenten helpen nepberichten en nepwinkels te herkennen"
    ],
    "kanttekening": "",
    "itemIds": [
-    "techcabal-1s144pd"
+    "nyt-1pa0se1"
    ]
   },
   {
-   "id": "s13-tijd-ond-1ijvucu",
-   "titel": "Uitgelekte mail van Volvo Cars-CEO doet aandeel kelderen",
+   "id": "s9-lecho-1230cef",
+   "titel": "Belgische slaapapneu-scale-up Sunrise mikt op 30 miljoen dollar omzet",
+   "categorie": "startups",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Sunrise werd maandag verkozen tot scale-up van het jaar. Het bedrijf, gespecialiseerd in slaapapneu, verwacht binnen een jaar 300 werknemers en meer dan 30 miljoen dollar jaaromzet. Volgens CEO Laurent Martinot kost een slaaptest in de VS 3.000 dollar, met hun toestel 250 dollar. De VS zijn de prioriteit, maar het bedrijf zet ook in op Europa.",
+   "waaromBelangrijk": "Het is een voorbeeld van een Belgische scale-up die eerst de VS kiest, omdat daar de prijsverschillen in zorg groot zijn.",
+   "impactVoorJou": "Een groot prijsverschil met een bestaande oplossing kan een sterk vertrekpunt zijn voor een startup. Zoek naar dure procedures die met technologie goedkoper en thuis kunnen.",
+   "kansen": [
+    "Thuistesten voor andere aandoeningen die nu een dure ziekenhuisopname vragen"
+   ],
+   "kanttekening": "De omzet- en personeelscijfers zijn verwachtingen van het bedrijf zelf.",
+   "itemIds": [
+    "lecho-1230cef"
+   ]
+  },
+  {
+   "id": "s10-lecho-1230cia",
+   "titel": "Werkgevers ongerust over mogelijke nieuwe verkiezingen na val regering",
+   "categorie": "beleid",
+   "regio": "belgie",
+   "belang": "hoog",
+   "watGebeurt": "De crisis in de federale politiek leidde tot reacties van werkgeversorganisaties en vakbonden. De werkgevers zijn erg ongerust over mogelijke nieuwe verkiezingen.",
+   "waaromBelangrijk": "Politieke onzekerheid kan beslissingen over investeringen, belastingen en hervormingen vertragen.",
+   "impactVoorJou": "Zolang er geen stabiele regering is, blijven mogelijke maatregelen voor ondernemers wellicht in de lucht hangen. Houd daar rekening mee als je plannen afhangen van nieuw beleid.",
+   "kansen": [],
+   "kanttekening": "Het artikel geeft weinig details over de concrete bezorgdheden.",
+   "itemIds": [
+    "lecho-1230cia"
+   ]
+  },
+  {
+   "id": "s11-lecho-1230cj7",
+   "titel": "Gesprekken met Engie over kerncentrales uitgesteld, niet afgebroken",
+   "categorie": "beleid",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "De onderhandelingen over een mogelijke overname van het nucleaire park door de Belgische staat zijn uitgesteld na de val van de regering-De Wever. Ze zouden volgens L'Echo wel kunnen worden voortgezet.",
+   "waaromBelangrijk": "De toekomst van de kerncentrales bepaalt mee de stroomprijs en bevoorradingszekerheid voor bedrijven.",
+   "impactVoorJou": "Onzekerheid over het energiebeleid kan langer duren. Bedrijven met een hoog stroomverbruik zouden meer naar eigen oplossingen kunnen kijken.",
+   "kansen": [],
+   "kanttekening": "Of en wanneer de gesprekken hervatten, is onzeker.",
+   "itemIds": [
+    "lecho-1230cj7"
+   ]
+  },
+  {
+   "id": "s12-nyt-bikc4",
+   "titel": "Snelle groei in Ierland legt tekort aan betaalbare woningen bloot",
    "categorie": "economie",
    "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Het aandeel Volvo Cars ging vrijdag op de beurs van Stockholm onderuit. Dat gebeurde nadat een alarmerende mail van vertrekkend CEO Håkan Samuelsson was uitgelekt. Hij stelt dat de situatie bij de Zweedse autobouwer kritiek is.",
-   "waaromBelangrijk": "De Europese autosector staat onder druk. Dat een CEO de toestand zelf kritiek noemt, is een sterk signaal.",
-   "impactVoorJou": "Problemen bij grote autobouwers kunnen gevolgen hebben voor toeleveranciers, ook in België. Ze kunnen ook ruimte maken voor nieuwe spelers in mobiliteit.",
-   "kansen": [],
-   "kanttekening": "Het artikel zegt niet waarom de situatie kritiek zou zijn.",
+   "belang": "laag",
+   "watGebeurt": "Amerikaanse bedrijven zorgden in Ierland voor een economische groei en een toestroom van migranten. De Ierse leiders moeten nu snel tekorten aan woningen, wegen en andere infrastructuur wegwerken.",
+   "waaromBelangrijk": "Het toont dat het aantrekken van buitenlandse bedrijven ook druk legt op wonen en infrastructuur.",
+   "impactVoorJou": "Waar economische groei sneller gaat dan de bouw, ontstaan noden in huisvesting en mobiliteit. Dat zijn markten waar nieuwe oplossingen nodig zijn.",
+   "kansen": [
+    "Snellere of modulaire bouwmethodes voor betaalbare woningen"
+   ],
+   "kanttekening": "",
    "itemIds": [
-    "tijd-ond-1ijvucu"
+    "nyt-bikc4"
    ]
   }
  ],
  "items": [
+  {
+   "id": "scmp-1480dec",
+   "sourceId": "scmp",
+   "titel": "China’s Li Auto doubles down on in-house chip R&D as US curbs exports",
+   "link": "https://www.scmp.com/business/china-evs/article/3377815/chinas-li-auto-doubles-down-house-chip-rd-us-curbs-exports",
+   "snippet": "Chinese electric vehicle (EV) maker Li Auto has vowed to double down on investing in in-house self-driving chips, aiming for greater supply chain independence for its global expansion amid tightening US export controls. After officially launching its self-designed MACH M100 chip for autonomous driving in June, the B…",
+   "datum": 1797206417000
+  },
+  {
+   "id": "nyt-zvub2f",
+   "sourceId": "nyt",
+   "titel": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "snippet": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+   "datum": 1797201866000
+  },
+  {
+   "id": "lecho-1230cef",
+   "sourceId": "lecho",
+   "titel": "Laurent Martinot , CEO de Sunrise: «Aux États-Unis, un test du sommeil coûte 3.000 dollars. Avec notre dispositif, on est à 250 dollars»",
+   "link": "https://www.lecho.be/r/t/1/id/10709211",
+   "snippet": "Ce lundi, Sunrise a remporté le titre de «scale-up de l’année». D’ici un an, le spécialiste de l’apnée du sommeil devrait compter 300 travailleurs et réaliser un chiffre d’affaires annuel de plus de 30 millions de dollars. Le marché américain est la priorité actuelle mais l’entreprise mise largement sur l’Europe.",
+   "datum": 1797174400000
+  },
+  {
+   "id": "tijd-ond-1ijvui8",
+   "sourceId": "tijd-ond",
+   "titel": "Netflix slaat grote slag met live rechten op WK voetbal voor Amerikaanse thuismarkt",
+   "link": "https://www.tijd.be/r/t/1/id/10709274",
+   "snippet": "Wereldleider in streaming betaalt volgens betrouwbare media richting 4 miljard dollar voor de uitzendrechten op de WK’s voetbal van 2030 en 2034 in de Verenigde Staten. Dat is een statement van het bedrijf dat het na fabuleuze jaren lastig heeft zijn hoge tempo van groei vol te houden.",
+   "datum": 1797161603000
+  },
+  {
+   "id": "scmp-181cnxw",
+   "sourceId": "scmp",
+   "titel": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+   "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+   "snippet": "China has summoned representatives of General Motors (GM) and other US carmakers over proposed legislation that would bar Chinese-linked vehicles from the American market, in a move that analysts say serves as a ‘verbal warning’ on bilateral trade ties. A ministry spokesperson said on Saturday that Beijing strongly…",
+   "datum": 1797159979000
+  },
+  {
+   "id": "lecho-1230ckt",
+   "sourceId": "lecho",
+   "titel": "AstraZeneca en passe de conclure le rachat du laboratoire Rhythm",
+   "link": "https://www.lecho.be/r/t/1/id/10709280",
+   "snippet": "AstraZeneca et Rhythm discutent d’une offre légèrement améliorée par rapport à la proposition de 10 milliards de dollars formulée par AstraZeneca en octobre. Cette opération permettrait de renforcer Alexion, la division d’AstraZeneca dédiée aux maladies rares.",
+   "datum": 1797159907000
+  },
+  {
+   "id": "nyt-1pa0se1",
+   "sourceId": "nyt",
+   "titel": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+   "link": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+   "snippet": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
+   "datum": 1797156029000
+  },
+  {
+   "id": "nyt-bikc4",
+   "sourceId": "nyt",
+   "titel": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "snippet": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+   "datum": 1797150003000
+  },
+  {
+   "id": "scmp-qeuq17",
+   "sourceId": "scmp",
+   "titel": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
+   "link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+   "snippet": "Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance subsidies and free ad…",
+   "datum": 1797130809000
+  },
   {
    "id": "nyt-9r4l1a",
    "sourceId": "nyt",
    "titel": "The Electrical Grid That Couldn’t Stay Current",
    "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
    "snippet": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
-   "datum": 1797110542000
+   "datum": 1797110543000
   },
   {
    "id": "nyt-1fub0i9",
@@ -259,14 +307,6 @@
    "datum": 1797106175000
   },
   {
-   "id": "vrt-3j7nvr",
-   "sourceId": "vrt",
-   "titel": "Nieuwe datum om tot akkoord te komen over overname kernreactoren na verstrijken van deadline",
-   "link": "https://vrtnws.be/p.lOb4AjXBk",
-   "snippet": "De ontslagnemende federale regering en energieproducent Engie verlengen de termijn om tot een akkoord te komen over de overname van de Belgische kerncentrales door de staat tot 30 juni 2027. Dat delen de kabinetten van ontslagnemend premier Bart De Wever (N-VA) en minister van Energie Mathieu Bihet (MR) mee in een g…",
-   "datum": 1797101682000
-  },
-  {
    "id": "lecho-1230cj7",
    "sourceId": "lecho",
    "titel": "Chute du gouvernement De Wever: les pourparlers avec Engie reportés, pas rompus",
@@ -275,184 +315,68 @@
    "datum": 1797099194000
   },
   {
-   "id": "lecho-1230cef",
-   "sourceId": "lecho",
-   "titel": "Laurent Martinot , CEO de Sunrise: «Aux États-Unis, un test du sommeil coûte 3.000 dollars. Avec notre dispositif, on est à 250 dollars»",
-   "link": "https://www.lecho.be/r/t/1/id/10709211",
-   "snippet": "Ce lundi, Sunrise a remporté le titre de «scale-up de l’année». D’ici un an, le spécialiste de l’apnée du sommeil devrait compter 300 travailleurs et réaliser un chiffre d’affaires annuel de plus de 30 millions de dollars. Le marché américain est la priorité actuelle mais l’entreprise mise largement sur l’Europe.",
-   "datum": 1797096884000
-  },
-  {
-   "id": "lecho-1230aqu",
-   "sourceId": "lecho",
-   "titel": "Alexandros Boussis (Delhaize): «Même dans un marché saturé, il y a encore des opportunités pour nous»",
-   "link": "https://www.lecho.be/r/t/1/id/10709021",
-   "snippet": "Arrivé il y a presque un an à la tête de Delhaize, Alexandros Boussis a passé son grand oral devant la presse belge. Son message: le modèle de franchise, qui a fait couler tant d’encre lors de son annonce, est aujourd’hui plus que jamais un moteur de croissance.",
-   "datum": 1797084218000
-  },
-  {
    "id": "lecho-1230cia",
    "sourceId": "lecho",
    "titel": "Les organisations patronales très inquiètes face à de possibles nouvelles élections",
    "link": "https://www.lecho.be/r/t/1/id/10709258",
    "snippet": "Les derniers évènements de la crise politique au fédéral ont fait réagir de nombreuses organisations patronales et les syndicats.",
    "datum": 1797083654000
-  },
-  {
-   "id": "lecho-1230cel",
-   "sourceId": "lecho",
-   "titel": "Pourquoi l’IA précipite le remplacement des protections qui sécurisent internet",
-   "link": "https://www.lecho.be/r/t/1/id/10709217",
-   "snippet": "OpenAI et Anthropic disent avoir découvert des faiblesses dans certaines protections utilisées sur internet. L’alerte précipite le passage à la cryptographie post-quantique, un chantier qui concerne des dizaines de milliards d’appareils et de logiciels. L’urgence est là, mais c’est surtout la souveraineté qui semble…",
-   "datum": 1797080815000
-  },
-  {
-   "id": "techcabal-1s144pd",
-   "sourceId": "techcabal",
-   "titel": "Class54 is building an offline-first edtech app for African students",
-   "link": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/",
-   "snippet": "How three founders built Class54, a Nigerian edtech platform that helps students prepare for examinations such as UTME and WASSCE.",
-   "datum": 1797074387000
-  },
-  {
-   "id": "nyt-3j7zfd",
-   "sourceId": "nyt",
-   "titel": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-   "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-   "snippet": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-   "datum": 1797069698000
-  },
-  {
-   "id": "lecho-1230ch8",
-   "sourceId": "lecho",
-   "titel": "Les 27 échouent à trouver un accord sur la réforme du marché carbone sous pression de l’industrie européenne",
-   "link": "https://www.lecho.be/r/t/1/id/10709243",
-   "snippet": "Plusieurs États membres demandent encore plus de concessions pour l’industrie européenne, afin de préserver sa compétitivité.",
-   "datum": 1797064256000
-  },
-  {
-   "id": "tijd-ond-1ijv8my",
-   "sourceId": "tijd-ond",
-   "titel": "KBC en Van Lanschot Kempen geven voortaan samen beursadvies als ‘Falcore’",
-   "link": "https://www.tijd.be/r/t/1/id/10708969",
-   "snippet": "De Belgische bank en verzekeraar KBC gaat voortaan samen met zijn Nederlandse evenknie Van Lanschot Kempen aandelenresearch en -handel aanbieden onder de naam Falcore. Met de nieuwe joint venture spelen beide banken in op de consolidatietrend in de branche. ‘Momenteel kan niemand deze diensten op een rendabele manie…",
-   "datum": 1797051600000
-  },
-  {
-   "id": "lecho-122zoz6",
-   "sourceId": "lecho",
-   "titel": "Les stocks de gaz de la Belgique à un niveau exceptionnellement bas",
-   "link": "https://www.lecho.be/r/t/1/id/10708754",
-   "snippet": "En pleine période hivernale, les stocks de gaz en Belgique ne sont remplis qu’à 59% de leur capacité totale. Un chiffre bien en dessous de la moyenne des 15 dernières années, alors que la tension reste vive sur les marchés du gaz.",
-   "datum": 1797048147000
-  },
-  {
-   "id": "tijd-ond-1ijvspz",
-   "sourceId": "tijd-ond",
-   "titel": "Alexandros Boussis één jaar CEO van Delhaize: ‘We zijn de toonaangevende supermarkt van het land’",
-   "link": "https://www.tijd.be/r/t/1/id/10709031",
-   "snippet": "Brusselaar Alexandros Boussis is op 1 januari één jaar CEO van Delhaize België en Luxemburg. ‘Sinds de uitbesteding van onze winkels aan zelfstandigen is onze omzet met 27 procent gegroeid en ons marktaandeel met anderhalf punt tot 23 procent. Het is nog maar het begin. Ons groeipotentieel is nog enorm.’",
-   "datum": 1797030300000
-  },
-  {
-   "id": "cnbc-9odj9x",
-   "sourceId": "cnbc",
-   "titel": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "snippet": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-   "datum": 1797017130000
-  },
-  {
-   "id": "crunchbase-admiip",
-   "sourceId": "crunchbase",
-   "titel": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-   "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-   "snippet": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
-   "datum": 1797015493000
-  },
-  {
-   "id": "tijd-ond-1ijvucu",
-   "sourceId": "tijd-ond",
-   "titel": "Volvo Cars-CEO zaait onrust met alarmerende e-mail",
-   "link": "https://www.tijd.be/r/t/1/id/10709218",
-   "snippet": "De koers van het aandeel Volvo Cars ging vrijdag op de beurs van Stockholm volledig onderuit nadat een alarmerende mail van vertrekkend CEO Håkan Samuelsson was uitgelekt. Hij stelt dat de situatie bij de Zweedse autobouwer ‘kritiek’ is.",
-   "datum": 1797012237000
   }
  ],
  "gezienIds": [
+  "bbc-d9uamy",
+  "scmp-1480dec",
+  "bbc-8tv71p",
+  "scmp-1trd9d1",
+  "nyt-zvub2f",
+  "vrt-f7njjt",
+  "nyt-1yfgp52",
+  "nyt-1vgrrnr",
+  "vrt-wjm2fg",
+  "vrt-1cneflr",
+  "vrt-kshlq8",
+  "vrt-14bk897",
+  "vrt-1acjtp0",
+  "nyt-trag8v",
+  "vrt-he838o",
+  "vrt-1fm5fvy",
+  "lecho-1230cdh",
+  "vrt-5soov5",
+  "vrt-1fm4hui",
+  "vrt-jfqk8u",
+  "nyt-e3uamg",
+  "vrt-dg53nw",
+  "lecho-1230cef",
+  "cnbc-1t0bnd9",
+  "euronews-1k100z8",
+  "guardian-fd19wb",
+  "tijd-ond-1ijvui8",
+  "economist-1tsnvx1",
+  "scmp-181cnxw",
+  "lecho-1230ckt",
+  "nyt-g8d4b",
+  "nyt-1hvcr8h",
+  "nyt-1pa0se1",
+  "nyt-bikc4",
+  "scmp-t0cqs7",
+  "lecho-122zqmv",
+  "lecho-122zpvc",
+  "lecho-122zqj8",
+  "bbc-159iq7g",
+  "bbc-9a6b2i",
+  "bbc-1iimiz4",
+  "euronews-n45ra4",
+  "bbc-1yppjjc",
+  "scmp-qeuq17",
+  "bbc-137rtz0",
+  "nyt-1yvk6rm",
+  "bbc-1w4jhea",
+  "bbc-ed0sjk",
   "scmp-11o3d1l",
   "nyt-9r4l1a",
-  "vrt-ymbwe2",
-  "vrt-156dq0m",
-  "vrt-1jzat8r",
   "nyt-1fub0i9",
-  "vrt-3j7nvr",
-  "vrt-1t3gj63",
   "lecho-1230cj7",
-  "lecho-1230cef",
-  "vrt-g2x60p",
-  "vrt-1f7hcj0",
-  "vrt-1k6syne",
-  "vrt-1204gis",
-  "vrt-jhyr3r",
-  "nyt-1bk1i1z",
-  "vrt-b4seat",
-  "vrt-jbyl34",
   "lecho-1230aqu",
-  "lecho-1230cia",
-  "lecho-1230cel",
-  "nyt-1yvk6rm",
-  "guardian-tf118h",
-  "cnbc-1czq6zn",
-  "cnbc-1b2udsh",
-  "techcabal-1s144pd",
-  "bbc-1v481wn",
-  "nyt-1yfgp52",
-  "nyt-3j7zfd",
-  "nyt-99p5op",
-  "nyt-k0psqi",
-  "bbc-1hw72yr",
-  "bbc-cefiys",
-  "nyt-xm39r4",
-  "lecho-1230ch8",
-  "scmp-1x3v3e2",
-  "bbc-1ud4am2",
-  "bbc-mufh0z",
-  "bbc-s03y7o",
-  "lecho-1230cdl",
-  "tijd-ond-1ijv8my",
-  "lecho-1230cdh",
-  "lecho-122zoz6",
-  "lecho-1230bm7",
-  "tijd-ond-1ijvtkb",
-  "tijd-ond-1ijvssp",
-  "tijd-ond-1ijv7rk",
-  "tijd-ond-1ijv8pk",
-  "scmp-1etv8k0",
-  "nyt-u3cw7q",
-  "scmp-1ofizbv",
-  "tijd-ond-1ijvspz",
-  "nyt-1xhibis",
-  "nyt-vb4q37",
-  "bbc-1mwylqx",
-  "cnbc-1v4wbcu",
-  "cnbc-yx2vej",
-  "cnbc-9odj9x",
-  "crunchbase-admiip",
-  "techcabal-kx5003",
-  "techcabal-otw76t",
-  "mittr-gczr0h",
-  "tijd-ond-1ijvtnw",
-  "tijd-ond-1ijvucu",
-  "tijd-ond-1ijvudn",
-  "euronews-xogr3",
-  "tijd-ond-1ijvtpw",
-  "sifted-gj1yae",
-  "sifted-13cje6z",
-  "fed-xffaeh",
-  "euronews-kcuke3",
-  "bbc-g4zsjf",
-  "bbc-6enoi9",
-  "bbc-15jwuj4"
+  "lecho-1230cia"
  ]
 }
