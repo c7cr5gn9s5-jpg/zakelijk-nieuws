@@ -1,556 +1,463 @@
 {
- "gemaaktOp": 1798000592308,
+ "gemaaktOp": 1798086967107,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-nyt-12ynv6y",
-   "titel": "Amerikaans Congres keurt strengere exportregels voor AI-chips goed",
+   "id": "s0-bbc-f4futy",
+   "titel": "VS en China verlengen handelsbestand met zes maanden",
    "categorie": "beleid",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Het Amerikaanse Congres heeft wetgeving goedgekeurd die de export van AI-chips aan banden legt. Landen zouden daardoor moeilijker geavanceerde Amerikaanse technologie kunnen kopen. Chipaandelen daalden wereldwijd. China, de EU en Japan reageren kritisch, en Peking dreigt met tegenmaatregelen als de VS doorzet.",
-   "waaromBelangrijk": "AI-chips zijn de motor achter bijna alle nieuwe AI-diensten. Als de toegang ertoe een politieke keuze wordt, kan dat bepalen waar AI-bedrijven kunnen groeien en tegen welke prijs.",
-   "impactVoorJou": "Bouw je later iets met AI, dan zou rekenkracht duurder of minder zeker kunnen worden. Het kan dus lonen om niet van één leverancier of één land af te hangen. Voor gesprekken over economie is dit een goed voorbeeld van hoe handelspolitiek rechtstreeks doorwerkt in technologie.",
+   "watGebeurt": "De Verenigde Staten en China verlengen hun handelsbestand met zes maanden, tot juli. Dat gebeurt terwijl president Trump strengere beperkingen op chips overweegt. Peking heeft kritiek op die plannen.",
+   "waaromBelangrijk": "Een bestand geeft bedrijven tijdelijk zekerheid over handel tussen de twee grootste economieën. Volgens The New York Times kan de verlenging Chinese tegenmaatregelen tegen nieuwe chipbeperkingen mogelijk voorkomen.",
+   "impactVoorJou": "Wie onderdelen of producten uit China haalt, kan voorlopig iets rustiger plannen. Zes maanden is wel kort. Een jong bedrijf zou er goed aan doen om niet van één land of leverancier af te hangen.",
    "kansen": [
-    "Software die AI-modellen zuiniger laat draaien, zodat bedrijven met minder of oudere chips toekomen.",
-    "Een hulpmiddel dat kleinere technologiebedrijven helpt nagaan of hun producten onder exportregels vallen."
+    "Een eenvoudig hulpmiddel dat kleine importeurs toont wat een nieuw tarief of exportverbod met hun kostprijs doet.",
+    "Een dienst die voor kmo's vooraf een tweede leverancier zoekt en controleert."
    ],
-   "kanttekening": "De wetgeving wacht volgens The New York Times nog op de goedkeuring van president Trump. De precieze regels staan niet in de korte berichten.",
+   "kanttekening": "Het gaat om uitstel. De korte berichten zeggen niet welke afspraken precies verlengd worden.",
    "itemIds": [
-    "nyt-12ynv6y",
-    "nyt-chp0dg",
-    "bbc-5vc9kk"
+    "bbc-f4futy",
+    "nyt-1xla01d"
    ]
   },
   {
-   "id": "s1-tijd-ond-1ikecsr",
-   "titel": "Amerikaanse Match Act raakt ook Europese makers van chipmachines",
-   "categorie": "beleid",
-   "regio": "europa",
-   "belang": "hoog",
-   "watGebeurt": "In de VS is de Match Act unaniem goedgekeurd. Die wet remt de export van niet-Amerikaanse chipmachines naar China af. Volgens De Tijd is dat een zware domper voor Europese en Japanse spelers. In het artikel klinkt dat ook Imec geraakt wordt als ASML getroffen wordt.",
-   "waaromBelangrijk": "Een Amerikaanse wet kan zo mee bepalen aan wie Europese bedrijven verkopen. Dat zou de omzet van de sector kunnen drukken en het debat over Europese technologische zelfstandigheid kunnen aanwakkeren.",
-   "impactVoorJou": "Rond grote chipspelers hangt een heel netwerk van toeleveranciers en jonge bedrijven, die de gevolgen mee zouden kunnen voelen. Wil je ooit in diepe technologie ondernemen, dan hoort de vraag aan wie je mag verkopen van bij het begin in je plan.",
-   "kansen": [
-    "Advies of software waarmee toeleveranciers van de chipsector hun afhankelijkheid van één afzetmarkt in kaart brengen."
-   ],
-   "kanttekening": "Dit steunt op één bron. Hoe zwaar ASML en Imec geraakt zouden worden, is een inschatting en nog geen vaststaand gevolg.",
-   "itemIds": [
-    "tijd-ond-1ikecsr"
-   ]
-  },
-  {
-   "id": "s2-tijd-ond-1ikedjb",
-   "titel": "Hackers stelen gegevens van 292.000 burgers bij Bpost",
+   "id": "s1-guardian-1atv9th",
+   "titel": "Geannuleerde Nvidia-bestellingen zorgen voor overschot aan tweedehandse AI-chips",
    "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Geannuleerde bestellingen van Nvidia-chips hebben geleid tot een overschot aan tweedehandse GPU's, de chips waarop AI draait. The Guardian spreekt van een 'aanbodschok' na het strengere Amerikaanse exportbeleid.",
+   "waaromBelangrijk": "Rekenkracht is een grote kost voor AI-bedrijven. Een ruimer aanbod van tweedehandse chips kan de prijs drukken en de waarde aantasten van chips die bedrijven al bezitten.",
+   "impactVoorJou": "Als rekenkracht goedkoper wordt, zou het makkelijker kunnen worden om een AI-product te bouwen met weinig startgeld. Omgekeerd kan wie nu dure chips koopt of als onderpand gebruikt, verlies lijden.",
+   "kansen": [
+    "Een marktplaats die tweedehandse AI-chips test, keurt en met garantie doorverkoopt.",
+    "Betaalbare rekenkracht voor Europese kmo's en onderzoeksgroepen op basis van gebruikte chips."
+   ],
+   "kanttekening": "Dit steunt op één bron, en de korte inhoud geeft geen cijfers over prijzen of aantallen. Het artikel verwijst ook naar een persoonlijke kwestie rond de topman van Nvidia; die is hier weggelaten.",
+   "itemIds": [
+    "guardian-1atv9th"
+   ]
+  },
+  {
+   "id": "s2-nyt-1wezkmq",
+   "titel": "SpaceX erkent dat het satellietinternet van Oekraïne inperkte",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "SpaceX erkent dat het grenzen heeft gesteld aan het Oekraïense gebruik van zijn satellietcommunicatie. Volgens het bedrijf werd de dienst gebruikt om militaire drones in te zetten, en het spreekt van contractbreuk. President Zelensky beschuldigde SpaceX hier in oktober en november al van. Elon Musk ontkende dat toen.",
+   "waaromBelangrijk": "Het toont hoe afhankelijk een land kan worden van één privébedrijf voor cruciale communicatie. Dat kan de vraag naar eigen Europese alternatieven versterken.",
+   "impactVoorJou": "Voor een ondernemer is dit ook een les over leveranciersrisico: wie op andermans platform bouwt, kan de toegang verliezen. Lees dus de gebruiksvoorwaarden van diensten waar je product op steunt.",
+   "kansen": [
+    "Software die automatisch overschakelt tussen verschillende satelliet- en mobiele netwerken.",
+    "Advies en opvolging voor bedrijven die hun afhankelijkheid van één technologieleverancier in kaart willen brengen."
+   ],
+   "kanttekening": "De bronnen verschillen: VRT NWS heeft het over het militaire systeem Starshield, The New York Times over Starlink. De contractbreuk is een bewering van SpaceX zelf.",
+   "itemIds": [
+    "nyt-1wezkmq",
+    "vrt-ctjhxm"
+   ]
+  },
+  {
+   "id": "s3-vrt-huf9m6",
+   "titel": "Regering verlengt beheerscontract van Bpost met een jaar",
+   "categorie": "beleid",
    "regio": "belgie",
-   "belang": "hoog",
-   "watGebeurt": "Bij een cyberaanval op Bpost vorige week zijn persoonsgegevens van 292.000 burgers buitgemaakt. Het gaat onder meer om gegevens van identiteitskaarten. Ook gegevens van 100.000 zakelijke contacten zijn gestolen. Dat meldt het postbedrijf na onderzoek.",
-   "waaromBelangrijk": "Een wachtwoord kun je wijzigen, de gegevens op je identiteitskaart veel moeilijker. Zulke data kunnen dienen voor identiteitsfraude, waarbij iemand zich als een ander voordoet.",
-   "impactVoorJou": "Wees de komende tijd extra alert voor berichten die van een postbedrijf lijken te komen. Als toekomstige ondernemer onthoud je best dat gegevens die je niet bewaart, ook niet gestolen kunnen worden. Klanten en investeerders zouden daar steeds vaker naar kunnen vragen.",
+   "belang": "middel",
+   "watGebeurt": "De ministerraad heeft beslist om het beheerscontract van Bpost met een jaar te verlengen. Bpost merkt op dat er 'een verschil in lezing' is over de financiering in de wet over die verlenging. Het bedrijf wil daarover verder praten met de overheid.",
+   "waaromBelangrijk": "Een beheerscontract legt vast welke openbare diensten een bedrijf levert en wat daar tegenover staat. Onenigheid over de financiering kan onzekerheid geven over de inkomsten van Bpost.",
+   "impactVoorJou": "Rechtstreeks merk je hier wellicht weinig van. Verkoop je later online, dan kan de toekomst van de postbedeling wel meespelen in je leveringskosten.",
    "kansen": [
-    "Een dienst waarmee bedrijven een identiteit controleren zonder een kopie van de kaart te bewaren.",
-    "Betaalbare begeleiding voor kmo's in de eerste dagen na een datalek."
+    "Gedeelde afhaalpunten of leverrondes voor lokale webwinkels in dunbevolkte gebieden."
    ],
-   "kanttekening": "De cijfers komen van Bpost zelf. Wie achter de aanval zit, staat niet in de berichten.",
+   "kanttekening": "Het bericht zegt niet over welk bedrag of welk punt de meningen verschillen.",
    "itemIds": [
-    "tijd-ond-1ikedjb",
-    "lecho-123ivl4"
+    "vrt-huf9m6"
    ]
   },
   {
-   "id": "s3-tijd-ond-1ikedjd",
-   "titel": "SpaceX vangt voor het eerst beide delen van Starship op",
-   "categorie": "tech",
+   "id": "s4-crunchbase-avrjnl",
+   "titel": "AI-startups haalden in 2026 elke maand meer geld op dan alle andere samen",
+   "categorie": "startups",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "SpaceX heeft voor het eerst beide delen van zijn Starship-raket opgevangen na een vlucht in de ruimte. De onderste trap was al eerder opgevangen. Nu landde ook het ruimteschip zelf weer bij de lanceertoren in Texas. Volgens L'Echo geeft dat het maanprogramma Artemis nieuwe geloofwaardigheid.",
-   "waaromBelangrijk": "Een raket die je volledig kunt hergebruiken, zou de prijs per lancering sterk kunnen doen dalen. Dat kan activiteiten in de ruimte haalbaar maken die nu te duur zijn.",
-   "impactVoorJou": "Rechtstreeks merk je hier weinig van. Als lanceren goedkoper wordt, verschuift de waarde mogelijk naar wat er met satellieten en hun data gebeurt. Daar zou je ook zonder eigen raket een bedrijf kunnen bouwen.",
+   "watGebeurt": "AI-startups domineerden in 2026 de durfkapitaalinvesteringen en de exits, meldt Crunchbase News. Vorig jaar waren er vier maanden waarin zij meer ophaalden dan alle andere startups samen. In 2026 was er nog geen enkele maand waarin dat niet zo was.",
+   "waaromBelangrijk": "Durfkapitaal is geld van investeerders in jonge, risicovolle bedrijven. Als het zo sterk naar één sector gaat, kan het voor andere startups moeilijker worden om geld te vinden.",
+   "impactVoorJou": "Start je buiten AI, dan zou je rekening kunnen houden met een langere zoektocht naar geld, of met een model dat sneller op eigen inkomsten draait. Start je in AI, dan kan het geld er zijn, maar de concurrentie ook. Vraag je af welk probleem je oplost als het AI-label wegvalt.",
    "kansen": [
-    "Toepassingen op satellietdata voor een smalle doelgroep, zoals verzekeraars, landbouwers of havens.",
-    "Onderdelen of testdiensten voor bedrijven die kleine ladingen naar de ruimte willen sturen."
+    "Financiering op basis van omzet voor gezonde startups buiten AI.",
+    "Producten voor sectoren die investeerders nu mogelijk links laten liggen, zoals ambacht, zorg of onderhoud."
    ],
-   "kanttekening": "Eén geslaagde vlucht bewijst nog niet dat snel en goedkoop hergebruik lukt.",
+   "kanttekening": "De korte inhoud geeft geen bedragen.",
    "itemIds": [
-    "tijd-ond-1ikedjd",
-    "vrt-b4lslq",
-    "lecho-123iurn"
+    "crunchbase-avrjnl"
    ]
   },
   {
-   "id": "s4-eustartups-dt3p7v",
-   "titel": "SAP wil Frans AI-bedrijf Pigment overnemen",
+   "id": "s5-nyt-ayh9tq",
+   "titel": "Amerikaanse consumentenprijzen stijgen met 3,8 procent",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "De Amerikaanse consumentenprijzen lagen in november 3,8 procent hoger dan een jaar eerder. Dat blijkt uit de PCE-index, de inflatiemaatstaf waar de Amerikaanse centrale bank het liefst naar kijkt.",
+   "waaromBelangrijk": "De Amerikaanse centrale bank mikt op lange termijn op 2 procent inflatie. Zolang de prijzen veel sneller stijgen, kan ze de rente hoog houden, en dat werkt vaak door in de rest van de wereld.",
+   "impactVoorJou": "Een hoge rente kan lenen en investeren duurder maken, ook voor startups. Verkoop je aan consumenten, dan zouden klanten kritischer op prijs kunnen letten.",
+   "kansen": [
+    "Hulpmiddelen waarmee kleine winkels en horeca hun prijzen vlot aanpassen aan stijgende inkoopkosten."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "nyt-ayh9tq"
+   ]
+  },
+  {
+   "id": "s6-scmp-btxqq7",
+   "titel": "Chinese luxekopers houden de hand op de knip",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Chinezen reizen minder naar Europa en hebben minder zin in luxe-uitgaven. Dat vertroebelt de vooruitzichten van merken als Prada, Zegna en Brunello Cucinelli. Zakenbank Jefferies verlaagde daarom haar winstverwachtingen voor 2027 voor die drie bedrijven.",
+   "waaromBelangrijk": "Europese luxemerken leunen sterk op Chinese klanten. Als die minder kopen, kan dat ook winkels, toerisme en toeleveranciers in Europa raken.",
+   "impactVoorJou": "Het is een goed voorbeeld van concentratierisico: te veel omzet uit één klantengroep maakt je kwetsbaar. Bouw je een merk, dan kan spreiding over markten later het verschil maken.",
+   "kansen": [
+    "Diensten die luxemerken helpen met herstel, doorverkoop en verhuur, zodat ze ook verdienen als nieuwe verkoop daalt."
+   ],
+   "kanttekening": "De winstcijfers zijn verwachtingen van één bank.",
+   "itemIds": [
+    "scmp-btxqq7"
+   ]
+  },
+  {
+   "id": "s7-scmp-1dq0er2",
+   "titel": "Peking wil dat privébedrijven grote technologieprojecten trekken",
+   "categorie": "beleid",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "China laat privékapitaal een grotere rol spelen in strategische sectoren. Dat staat in een actieplan dat de planningscommissie NDRC dinsdag uitbracht. Het plan noemt verschillende opkomende sectoren en technologieën, waaronder halfgeleiders.",
+   "waaromBelangrijk": "China probeert zo mogelijk sneller eigen technologie te ontwikkelen, nu de toegang tot buitenlandse chips onder druk staat. Dat kan de concurrentie voor Europese technologiebedrijven verscherpen.",
+   "impactVoorJou": "In sectoren als chips zou je later vaker Chinese privébedrijven kunnen tegenkomen, als concurrent of als leverancier. Het loont om te volgen welke technologieën China voorrang geeft, want daar kunnen prijzen snel dalen.",
+   "kansen": [
+    "Een nieuwsdienst die Chinees industriebeleid vertaalt naar gevolgen per sector voor Europese bedrijven."
+   ],
+   "kanttekening": "Dit is een plan van de overheid. Of privébedrijven er echt meer ruimte door krijgen, moet nog blijken.",
+   "itemIds": [
+    "scmp-1dq0er2"
+   ]
+  },
+  {
+   "id": "s8-scmp-1oi3gvm",
+   "titel": "Hongkong en Macau koppelen dataplatformen om kredietverlening te vergemakkelijken",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Hongkong en Macau hebben hun platformen voor het controleren van grensoverschrijdende gegevens gekoppeld met steden op het Chinese vasteland. Dat moet banken in de Greater Bay Area helpen om kredietkaarten en leningen toe te kennen, zegt de monetaire autoriteit van Hongkong.",
+   "waaromBelangrijk": "Een bank kan moeilijk krediet geven aan iemand van wie ze de gegevens niet kan controleren. Betrouwbare controle over grenzen heen kan dat probleem verkleinen.",
+   "impactVoorJou": "Ook in Europa kan het lastig zijn om je financiële verleden mee te nemen naar een ander land. Dit voorbeeld zou je kunnen inspireren om te kijken wie daar last van heeft, zoals expats, studenten en grensarbeiders.",
+   "kansen": [
+    "Een kredietpaspoort waarmee mensen die binnen Europa verhuizen hun betaalgedrag veilig kunnen aantonen.",
+    "Controle van buitenlandse bedrijfsdocumenten voor banken en verhuurders."
+   ],
+   "kanttekening": "",
+   "itemIds": [
+    "scmp-1oi3gvm"
+   ]
+  },
+  {
+   "id": "s9-techcabal-1jnrxgd",
+   "titel": "KCB rondt aankoop van belang in betaalbedrijf Pesapal af",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "KCB Group heeft de aankoop van een belang in betaalbedrijf Pesapal afgerond. Dat gebeurde meer dan een jaar nadat de investering was afgesproken.",
+   "waaromBelangrijk": "Banken kopen zich vaker in bij betaalbedrijven om sneller digitale diensten te kunnen aanbieden. Voor fintechs, technologiebedrijven in de financiële sector, kan een bank zo een koper of partner worden.",
+   "impactVoorJou": "De lange looptijd is leerrijk: tussen een akkoord en het echte geld kan veel tijd zitten. Reken als oprichter dus niet te vroeg op een aangekondigde deal.",
+   "kansen": [
+    "Software die kleine handelaars betalingen, voorraad en boekhouding in één overzicht geeft."
+   ],
+   "kanttekening": "Het bericht vermeldt in de korte inhoud geen bedrag en geen grootte van het belang.",
+   "itemIds": [
+    "techcabal-1jnrxgd"
+   ]
+  },
+  {
+   "id": "s10-eustartups-1qvatz8",
+   "titel": "BionIT Labs haalt €6,7 miljoen op om bionische handen naar robots te brengen",
    "categorie": "startups",
    "regio": "europa",
-   "belang": "hoog",
-   "watGebeurt": "Het Duitse softwarebedrijf SAP voert exclusieve gesprekken over de overname van Pigment. Dat Franse bedrijf maakt een platform voor bedrijfsprognoses. Pigment haalde eerder €233 miljoen op in een kapitaalronde onder leiding van het Scaleup Europe Fund. Sifted spreekt van een deal van naar verluidt 3 miljard dollar.",
-   "waaromBelangrijk": "Een grote Europese koper voor een Europese scale-up (een snelgroeiend bedrijf na de startfase) kan geld en ervaring in het Europese ecosysteem houden. Het toont ook dat gevestigde softwarebedrijven AI liever kopen dan alles zelf te bouwen.",
-   "impactVoorJou": "Voor wie een startup wil oprichten, is een overname door een grote speler een realistisch eindpunt naast een beursgang. Kijk welke saaie taken in grote bedrijven nog in rekenbladen gebeuren. Net daar zou een gerichte oplossing interessant kunnen worden voor een koper.",
+   "belang": "middel",
+   "watGebeurt": "BionIT Labs uit Soleto heeft €6,7 miljoen opgehaald als deel van zijn Series A-ronde. De startup ontwikkelt bionische handen voor mensen met een afwijking aan de arm of hand. Met het geld wil ze ook de robotica in, nieuwe protheses ontwikkelen en internationaal groeien.",
+   "waaromBelangrijk": "Het bedrijf gebruikt technologie uit de zorg voor een tweede markt: mensachtige robots. Zo kan één ontwikkeling meerdere inkomstenbronnen opleveren.",
+   "impactVoorJou": "Dit is een bruikbaar denkpatroon: zoek een technologie die in een kleine markt al werkt en kijk waar ze nog past. Het geld kwam via een SAFE, een investering die pas later in aandelen wordt omgezet. Zo'n formule kan ook voor jonge bedrijven interessant zijn.",
    "kansen": [
-    "Eenvoudige prognosesoftware voor kmo's, die voor de zware platformen te klein zijn."
+    "Onderdelen of sensoren uit medische hulpmiddelen aanpassen voor robots in magazijnen en landbouw.",
+    "Onderhoud en herstel van robothanden als dienst."
    ],
-   "kanttekening": "De overname is nog niet rond: EU-Startups heeft het over exclusieve gesprekken. Het bedrag van 3 miljard dollar is niet bevestigd.",
+   "kanttekening": "",
    "itemIds": [
-    "eustartups-dt3p7v",
-    "sifted-v61q87"
+    "eustartups-1qvatz8"
    ]
   },
   {
-   "id": "s5-eustartups-ptzyrm",
-   "titel": "Duits defensiebedrijf Quantum Systems is ruim €10 miljard waard",
-   "categorie": "startups",
-   "regio": "europa",
-   "belang": "hoog",
-   "watGebeurt": "Quantum Systems haalt extra kapitaal op tegen een waardering van €10,2 miljard, of 11 miljard dollar. Het Duitse bedrijf werkt aan AI voor onbemande systemen. Volgens EU-Startups wordt het de vierde Duitse 'decacorn', een startup die minstens 10 miljard waard is. Het gaat om een eerste deel van een uitbreiding van de Series D, een latere kapitaalronde.",
-   "waaromBelangrijk": "Defensietechnologie trekt in Europa grote bedragen aan. Dat kan talent en toeleveranciers aantrekken, ook buiten de klassieke wapenindustrie.",
-   "impactVoorJou": "Rond zulke groeiers kan vraag ontstaan naar onderdelen, software en opleiding. Overweeg je die sector, denk dan vooraf na over ethiek, vergunningen en de trage aankoop door overheden. Een product dat ook burgers of bedrijven kunnen gebruiken, spreidt mogelijk het risico.",
-   "kansen": [
-    "Onderhoud, tests of opleiding voor onbemande systemen bij hulpdiensten en industrie.",
-    "Software die kleine leveranciers helpt om aan defensieaanbestedingen mee te doen."
-   ],
-   "kanttekening": "Een waardering is wat investeerders nu willen betalen, geen omzet of winst. Hoeveel vers geld er precies binnenkomt, staat niet in de korte berichten.",
-   "itemIds": [
-    "eustartups-ptzyrm",
-    "sifted-1m8gigl"
-   ]
-  },
-  {
-   "id": "s6-tijd-ond-1ikectg",
-   "titel": "Belgische technologiebedrijven investeren opnieuw minder",
-   "categorie": "economie",
-   "regio": "belgie",
-   "belang": "hoog",
-   "watGebeurt": "Belgische technologiebedrijven staan voor het derde jaar op rij op de rem met investeringen. Volgens sectorfederatie Agoria verloor de technologische maakindustrie in drie jaar zowat 20.000 jobs. Agoria wijst onder meer op stijgende loonkosten, geopolitieke onzekerheid en het ontbreken van een regering. Ook voor 2027 is de federatie weinig optimistisch.",
-   "waaromBelangrijk": "Wie vandaag niet investeert, kan morgen minder productief zijn. Daardoor dreigt een spiraal van lage groei en nog minder investeringen, terwijl andere regio's wel meedoen met de golf in AI, defensie en elektrificatie.",
-   "impactVoorJou": "Voorzichtige bedrijven kopen minder snel iets nieuws, wat verkopen aan de industrie moeilijker kan maken. Tegelijk kan een oplossing die snel kosten bespaart net dan aandacht krijgen. Mogelijk komt er ook ervaren technisch talent vrij.",
-   "kansen": [
-    "Automatisering in abonnementsvorm, zodat fabrieken geen grote investering vooraf moeten doen.",
-    "Een platform dat ervaren technici uit de maakindustrie koppelt aan jonge bedrijven."
-   ],
-   "kanttekening": "De analyse komt van Agoria, een federatie die de belangen van de sector verdedigt.",
-   "itemIds": [
-    "tijd-ond-1ikectg",
-    "lecho-123iuvh"
-   ]
-  },
-  {
-   "id": "s7-tijd-ond-1ikecue",
-   "titel": "Topvrouw van Commerzbank stapt op bij overname door UniCredit",
-   "categorie": "economie",
+   "id": "s11-eustartups-1fao0e0",
+   "titel": "Mistral start onderzoekstak voor open AI in de wetenschap",
+   "categorie": "tech",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Bettina Orlopp vertrekt als CEO van de Duitse bank Commerzbank. Ook drie andere bestuursleden stappen op. De Italiaanse bank UniCredit neemt Commerzbank over, een overname die Orlopp probeerde af te weren. Zij was de eerste vrouw aan de top van de 156 jaar oude bank.",
-   "waaromBelangrijk": "Overnames tussen banken uit verschillende landen liggen in Europa vaak gevoelig. Deze zaak kan een signaal zijn dat de sector toch verder samensmelt.",
-   "impactVoorJou": "Voor jou persoonlijk is de impact beperkt. Als grote banken fuseren, zijn ze vaak een tijd met zichzelf bezig. Dan zou er ruimte kunnen ontstaan voor nieuwe spelers die kleine bedrijven sneller helpen.",
+   "watGebeurt": "Het Parijse AI-bedrijf Mistral AI lanceert Mistral Discovery. Die onderzoekstak ontwikkelt open AI-modellen en rekenhulpmiddelen voor wetenschappelijke ontdekkingen. Mistral werkt daarvoor samen met onder meer CERN, CNRS, INRIA, ASML en Samsung.",
+   "waaromBelangrijk": "Open modellen kunnen anderen toelaten om erop voort te bouwen. Dat kan Europese onderzoekers en bedrijven minder afhankelijk maken van gesloten systemen.",
+   "impactVoorJou": "Als er goede open modellen komen, zou je er zonder eigen onderzoeksteam een toepassing op kunnen bouwen. De waarde zit dan mogelijk in kennis van één vakgebied en in toegang tot goede gegevens.",
    "kansen": [
-    "Een dienst die kmo's helpt om vlot van bank te veranderen of met meerdere banken te werken."
+    "Een gebruiksvriendelijke toepassing op open modellen voor kleine labo's.",
+    "Diensten die meetgegevens van labo's opkuisen en klaarmaken voor AI."
    ],
-   "kanttekening": "Volgens De Tijd dreigden de Italianen met ontslag en wilde Orlopp dat voor zijn. Euronews meldt in de korte inhoud alleen het vertrek.",
+   "kanttekening": "Het gaat om een aankondiging van het bedrijf zelf. Resultaten zijn in het bericht niet vermeld.",
    "itemIds": [
-    "tijd-ond-1ikecue",
-    "euronews-16hp79e"
+    "eustartups-1fao0e0"
    ]
   },
   {
-   "id": "s8-scmp-zbdk9w",
-   "titel": "China laat farmabedrijven zelf startprijs van nieuwe medicijnen bepalen",
+   "id": "s12-bbc-176qmv",
+   "titel": "Grote Britse dierenartsen moeten prijslijsten publiceren",
    "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De Chinese instantie voor ziekteverzekering heeft nieuwe regels bekendgemaakt voor innovatieve behandelingen. Farmabedrijven mogen de startprijs van medicijnen die in aanmerking komen zelf bepalen. Vanaf 1 januari kunnen ze daarvoor een aanvraag indienen. Peking wil zo de innovatie in de biofarmacie stimuleren.",
-   "waaromBelangrijk": "De prijs bij de lancering bepaalt mee of duur onderzoek zich terugbetaalt. Meer vrijheid kan China aantrekkelijker maken om nieuwe medicijnen te ontwikkelen en te lanceren.",
-   "impactVoorJou": "Dit is een les in hoe regels een markt kunnen openen. Voor Europese biotechbedrijven zou China zowel een grotere afzetmarkt als een sterkere concurrent kunnen worden. Werk je later in een gereguleerde sector, volg dan het prijsbeleid even goed als de technologie.",
-   "kansen": [
-    "Marktinformatie voor kleine Europese biotechbedrijven over prijzen en toelating in China."
-   ],
-   "kanttekening": "Dit steunt op één bron. Een vrije startprijs zegt nog niets over wat de verzekering later terugbetaalt.",
-   "itemIds": [
-    "scmp-zbdk9w"
-   ]
-  },
-  {
-   "id": "s9-techcabal-b2yges",
-   "titel": "Nigeriaanse fintechs zien fraude, maar alleen banken mogen geld blokkeren",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Nigeriaanse fintechs, technologiebedrijven in de financiële sector, kunnen oplichting in realtime herkennen. Volgens TechCabal mag alleen de ontvangende bank het geld wettelijk blokkeren. Die bank ziet de lopende oplichting vaak niet. Het artikel pleit voor een gedeeld systeem waarmee instellingen risicosignalen uitwisselen.",
-   "waaromBelangrijk": "Het probleem zit niet in de technologie, maar in de kloof tussen wie iets weet en wie mag ingrijpen. Zulke kloven bestaan mogelijk in veel sectoren en landen.",
-   "impactVoorJou": "Dit is een nuttige manier om startup-ideeën te zoeken: kijk waar informatie en bevoegdheid bij verschillende partijen zitten. Een neutrale tussenpartij kan daar waarde toevoegen. Je hebt dan wel het vertrouwen van concurrenten én van de toezichthouder nodig.",
-   "kansen": [
-    "Een neutrale dienst waarmee banken en betaalbedrijven verdachte signalen delen zonder klantgegevens prijs te geven.",
-    "Een waarschuwing vlak voor de betaling wanneer de ontvangende rekening als risicovol bekendstaat."
-   ],
-   "kanttekening": "Dit is een analyse van één medium. De korte inhoud bevat geen cijfers over de omvang van de fraude.",
-   "itemIds": [
-    "techcabal-b2yges"
-   ]
-  },
-  {
-   "id": "s10-scmp-w4eaey",
-   "titel": "Chinese microdrama's zetten streamingbedrijven onder druk",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Microdrama's winnen in China snel terrein en trekken veel aandacht van kijkers. Beursgenoteerde videoplatformen zien hun reclame-inkomsten dalen. Een van de getroffen traditionele diensten is iQiyi, dat genoteerd is op de Nasdaq en onder toenemende druk van beleggers staat.",
-   "waaromBelangrijk": "Microdrama's zijn heel korte afleveringen, meestal gemaakt voor de smartphone. Een goedkoper formaat kan zo een dure, gevestigde aanpak onderuithalen.",
-   "impactVoorJou": "Kijk bij een markt niet alleen naar wie hetzelfde doet, maar ook naar wie dezelfde aandacht opeist. Het formaat zou ook elders kunnen aanslaan, al verschillen smaak en betaalgewoontes per land.",
-   "kansen": [
-    "Korte dramareeksen in kleinere Europese talen, betaald per aflevering of via merken.",
-    "Korte verhalende video's als vorm voor taallessen of bedrijfsopleidingen."
-   ],
-   "kanttekening": "Dit steunt op één bron. De korte inhoud geeft geen cijfers over de daling van de reclame-inkomsten.",
-   "itemIds": [
-    "scmp-w4eaey"
-   ]
-  },
-  {
-   "id": "s11-bbc-1oho02",
-   "titel": "VS wil gokken op dood en oorlog verbieden op voorspellingsmarkten",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "In de VS is een wetsvoorstel goedgekeurd dat weddenschappen op dood en oorlog verbiedt op voorspellingsmarkten. Dat zijn platformen waar mensen geld inzetten op de afloop van gebeurtenissen. Ze liggen onder vuur nadat gebruikers leken te verdienen aan omstreden weddenschappen.",
-   "waaromBelangrijk": "Nieuwe platformen groeien vaak sneller dan de regels. Zodra er misbruik zichtbaar wordt, kan de wetgever ingrijpen en een deel van de markt sluiten.",
-   "impactVoorJou": "Voor jou is de directe impact klein. De les kan wel nuttig zijn: bouw je iets in een grijze zone, bepaal dan zelf vroeg waar je grens ligt. Dat zou je later een gedwongen koerswijziging kunnen besparen.",
-   "kansen": [
-    "Software die verdachte inzetten of mogelijke voorkennis opspoort voor platformen en toezichthouders."
-   ],
-   "kanttekening": "Dit steunt op één bron. Uit de korte inhoud blijkt niet of en wanneer het verbod ingaat.",
-   "itemIds": [
-    "bbc-1oho02"
-   ]
-  },
-  {
-   "id": "s12-euronews-487qg0",
-   "titel": "Drijvend datacenter gaat in 2027 open voor de Noorse kust",
-   "categorie": "tech",
    "regio": "europa",
-   "belang": "middel",
-   "watGebeurt": "Voor de kust van Noorwegen moet in 2027 een drijvend datacenter in gebruik worden genomen. Euronews noemt het een van de eerste ter wereld. Het project krijgt ongeveer €850.000 Noorse staatssteun. De ontwikkelaars willen de kosten van windenergie op zee en van datacenters drukken, nu AI de vraag naar stroom doet stijgen.",
-   "waaromBelangrijk": "Stroom en plaats op het net kunnen een rem worden op de groei van AI. Rekenkracht dicht bij de energiebron zetten, kan een deel van dat probleem omzeilen.",
-   "impactVoorJou": "Dit toont dat er rond AI ook kansen liggen buiten software, bijvoorbeeld in energie, koeling en bouw. Voor landen met windparken op zee zou dit model interessant kunnen zijn. Of het rendabel is, moet nog blijken.",
+   "belang": "laag",
+   "watGebeurt": "Grote dierenartsenbedrijven in het Verenigd Koninkrijk moeten voortaan prijslijsten publiceren voor veelvoorkomende behandelingen. Ze moeten ook duidelijker uitsplitsen wat er in zorgplannen voor huisdieren zit.",
+   "waaromBelangrijk": "Als prijzen openbaar zijn, kunnen klanten vergelijken. Dat kan de concurrentie aanwakkeren in een markt waar de prijs vaak pas achteraf duidelijk is.",
+   "impactVoorJou": "Nieuwe regels over transparantie maken vaak gegevens beschikbaar die er eerst niet waren. Dat kan een opening zijn voor vergelijkers en voor nieuwe aanbieders met eenvoudige tarieven.",
    "kansen": [
-    "Een dienst die rekentaken verschuift naar plaatsen en uren met veel goedkope groene stroom.",
-    "Onderhoud en bewaking op afstand voor technische installaties op zee."
+    "Een prijsvergelijker voor dierenartsen, met uitleg over wat een behandeling inhoudt.",
+    "Hetzelfde idee voor andere diensten met ondoorzichtige prijzen, zoals tandzorg of uitvaarten."
    ],
-   "kanttekening": "De kostenvoordelen zijn een doel van de ontwikkelaars en nog niet bewezen.",
+   "kanttekening": "De plicht geldt volgens het bericht voor grote dierenartsenbedrijven in het VK, niet voor andere landen.",
    "itemIds": [
-    "euronews-487qg0"
+    "bbc-176qmv"
    ]
   },
   {
-   "id": "s13-tijd-ond-1ikedk3",
-   "titel": "Onderzoek ziet blinde vlekken in AI-toezicht bij Anthropic",
-   "categorie": "tech",
+   "id": "s13-guardian-1idvboe",
+   "titel": "Olieprijs daalt nadat Trump zegt geen onmiddellijke aanval op Iran te plannen",
+   "categorie": "economie",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Een gespecialiseerde ngo onderzocht twee maanden lang de interne controle bij AI-bedrijf Anthropic. Volgens het rapport volstaan de controlesystemen niet om te garanderen dat nieuw ontwikkelde AI veilig genoeg is voor gebruik. Dat schrijft De Tijd.",
-   "waaromBelangrijk": "Bedrijven en overheden vertrouwen steeds meer op AI van een klein aantal makers. Als hun interne controle tekortschiet, kan de vraag naar onafhankelijk toezicht groeien.",
-   "impactVoorJou": "Gebruik je AI in een eigen bedrijf, ga dan niet uit van de veiligheidsbeloftes van de leverancier alleen. Test zelf wat het systeem doet in jouw situatie. Onafhankelijke controle van AI zou een beroep op zich kunnen worden.",
+   "watGebeurt": "De prijs van Brent-olie zakte woensdag met ongeveer 3 procent tot 91,01 dollar per vat. Daarmee eindigde een reeks van vijf dagen met stijgende prijzen. President Trump had gezegd dat er geen 'onmiddellijke' plannen zijn voor militaire actie tegen Iran.",
+   "waaromBelangrijk": "Olie werkt door in transport, verwarming en veel producten. Politieke uitspraken kunnen de prijs op één dag flink doen bewegen.",
+   "impactVoorJou": "Een startup met veel transport of energieverbruik kan last hebben van zulke schommelingen. Het kan helpen om vooraf te berekenen wat een hogere energieprijs met je marge doet.",
    "kansen": [
-    "Onafhankelijke AI-controles voor kmo's die AI inzetten bij gevoelige beslissingen.",
-    "Software die bijhoudt en documenteert wat een AI-systeem in een bedrijf doet."
+    "Een eenvoudige brandstof- en energieplanner voor kleine transportbedrijven."
    ],
-   "kanttekening": "Dit steunt op één bron, en een reactie van Anthropic staat niet in de korte inhoud. Ter info: deze briefing is gemaakt met een AI-model van Anthropic.",
+   "kanttekening": "Er zijn voorspellingen van een verdere daling in 2027, maar die zijn onzeker zolang de spanning rond Iran aanhoudt.",
    "itemIds": [
-    "tijd-ond-1ikedk3"
+    "guardian-1idvboe"
    ]
   }
  ],
  "items": [
   {
-   "id": "nyt-12ynv6y",
+   "id": "bbc-f4futy",
+   "sourceId": "bbc",
+   "titel": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "datum": 1798072769000
+  },
+  {
+   "id": "scmp-btxqq7",
+   "sourceId": "scmp",
+   "titel": "China’s luxury shoppers are pulling back – and European fashion houses are feeling it",
+   "link": "https://www.scmp.com/business/companies/article/3379153/chinas-luxury-shoppers-are-pulling-back-and-european-fashion-houses-are-feeling-it",
+   "snippet": "A decline in Chinese travel to Europe and weakening appetite for luxury spending are clouding the outlook for global luxury brands such as Prada, Zegna and Brunello Cucinelli, prompting investment bank Jefferies to lower its 2027 earnings forecasts for the three companies. Jefferies cut its earnings-per-share foreca…",
+   "datum": 1798070409000
+  },
+  {
+   "id": "nyt-1xla01d",
    "sourceId": "nyt",
-   "titel": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-   "snippet": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-   "datum": 1797988277000
+   "titel": "U.S. and China Extend Trade Truce to July",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "snippet": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+   "datum": 1798065621000
   },
   {
-   "id": "tijd-ond-1ikedk3",
-   "sourceId": "tijd-ond",
-   "titel": "Onafhankelijk onderzoek ziet blinde vlekken in AI-toezicht bij Anthropic",
-   "link": "https://www.tijd.be/r/t/1/id/10710422",
-   "snippet": "‘De interne controlesystemen bij het leidende AI-bedrijf Anthropic zijn onvoldoende om te garanderen dat zijn nieuw ontwikkelde artificiële intelligentie veilig genoeg is voor gebruik’. Dat blijkt uit een rapport na twee maand onderzoek bij Anthropic door een gespecialiseerde NGO.",
-   "datum": 1797978614000
+   "id": "nyt-1wezkmq",
+   "sourceId": "nyt",
+   "titel": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+   "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+   "snippet": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+   "datum": 1798063342000
   },
   {
-   "id": "tijd-ond-1ikedjd",
-   "sourceId": "tijd-ond",
-   "titel": "Ruimtebedrijf Elon Musk tekent voor primeur door volledige raket intact op te vangen",
-   "link": "https://www.tijd.be/r/t/1/id/10710419",
-   "snippet": "Het ruimtevaartbedrijf SpaceX van de veelbesproken ondernemer Elon Musk is er voor het eerst in geslaagd om beide delen van een raket intact weer op aarde neer te zetten.",
-   "datum": 1797971958000
-  },
-  {
-   "id": "vrt-b4lslq",
+   "id": "vrt-ctjhxm",
    "sourceId": "vrt",
-   "titel": "Primeur in ruimtevaart: SpaceX vangt bovenste én onderste trap Starshipraket op na vlucht in ruimte",
-   "link": "https://vrtnws.be/p.7nXxEym53",
-   "snippet": "SpaceX heeft voor het eerst met succes de beide delen van een Starship megaraket opgevangen na een vlucht in de ruimte. Nadat de onderste trap eerder was opgevangen, is nu ook het ruimteschip zelf weer veilig bij de lanceertoren beland na de lancering in Texas.",
-   "datum": 1797971061000
+   "titel": "SpaceX erkent inperking satellietverkeer van Oekraïne wegens \"contractbreuk\"",
+   "link": "https://vrtnws.be/p.0Yp3LLQBm",
+   "snippet": "SpaceX erkent dat het het satellietcommunicatieverkeer van Oekraïne heeft ingeperkt. In oktober en november beschuldigde president Volodymyr Zelensky het bedrijf van Elon Musk er al van dat het Starshield-systeem, het militaire satellietcommunicatiesysteem, werd ingeperkt. Musk ontkende dat toen.",
+   "datum": 1798058798000
   },
   {
-   "id": "lecho-123ivl4",
-   "sourceId": "lecho",
-   "titel": "Cyberattaque chez Bpost: les données des cartes d’identité de 292.000 citoyens dérobées",
-   "link": "https://www.lecho.be/r/t/1/id/10710418",
-   "snippet": "La cyberattaque qui a frappé Bpost à la fin de la semaine passée a eu une ampleur considérable. Parmi les informations dérobées figurent notamment les données des cartes d’identité de 292.000 citoyens.",
-   "datum": 1797970150000
-  },
-  {
-   "id": "tijd-ond-1ikedjb",
-   "sourceId": "tijd-ond",
-   "titel": "Bpost na onderzoek: ‘Gegevens identiteitskaart 292.000 burgers buitgemaakt bij hack’",
-   "link": "https://www.tijd.be/r/t/1/id/10710417",
-   "snippet": "Het postbedrijf Bpost meldt na onderzoek dat bij een cyberaanval vorige week massaal gegevens zijn buitgemaakt door hackers. Het gaat om persoonsgegevens van 292.000 burgers en gegevens van 100.000 zakelijke contacten.",
-   "datum": 1797970015000
-  },
-  {
-   "id": "lecho-123iurn",
-   "sourceId": "lecho",
-   "titel": "SpaceX signe un exploit historique avec la récupération intégrale de sa fusée Starship",
-   "link": "https://www.lecho.be/r/t/1/id/10710323",
-   "snippet": "SpaceX a réussi à récupérer, au cours du même vol, les deux éléments de sa fusée géante Starship. Une première qui redonne du crédit au programme lunaire Artemis et ouvre la voie à une utilisation intensive de ce lanceur hors norme.",
-   "datum": 1797969800000
-  },
-  {
-   "id": "tijd-ond-1ikecue",
-   "sourceId": "tijd-ond",
-   "titel": "Bettina Orlopp, CEO van Commerzbank stapt op om vernedering voor te zijn",
-   "link": "https://www.tijd.be/r/t/1/id/10710371",
-   "snippet": "Ze heeft alles in de strijd geworpen om een overname door het Italiaanse UniCredit af te weren, maar nu de Italianen dreigen met ontslag, neemt Bettina Orlopp afscheid. Ze was de eerste vrouw ooit aan de top van de 156-jarige Duitse Commerzbank.",
-   "datum": 1797956392000
-  },
-  {
-   "id": "tijd-ond-1ikectg",
-   "sourceId": "tijd-ond",
-   "titel": "Belgische technologiebedrijven zetten voor derde jaar op rij rem op investeringen",
-   "link": "https://www.tijd.be/r/t/1/id/10710360",
-   "snippet": "Ondanks de wereldwijde investeringsboom in AI, defensie en elektrificatie komt de Belgische technologische maakindustrie amper in beweging. De sector verloor in drie jaar zowat 20.000 jobs en dreigt verstrikt te raken in een spiraal van lage groei en dalende investeringen, aldus de technologiefederatie Agoria.",
-   "datum": 1797955340000
-  },
-  {
-   "id": "lecho-123iuvh",
-   "sourceId": "lecho",
-   "titel": "Pas de réelle embellie en vue pour le secteur technologique belge, déplore Agoria",
-   "link": "https://www.lecho.be/r/t/1/id/10710369",
-   "snippet": "La tech belge subit de plein fouet la hausse des coûts salariaux, l’incertitude géopolitique, le recul des investissements et l’absence de gouvernement. Dans son moniteur conjoncturel annuel, Agoria se montre peu optimiste pour 2027.",
-   "datum": 1797955318000
-  },
-  {
-   "id": "nyt-chp0dg",
+   "id": "nyt-ayh9tq",
    "sourceId": "nyt",
-   "titel": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-   "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-   "snippet": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-   "datum": 1797954861000
+   "titel": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "snippet": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "datum": 1798058052000
   },
   {
-   "id": "euronews-487qg0",
-   "sourceId": "euronews",
-   "titel": "'One of the world's first floating data centres' will operate off Norway in 2027",
-   "link": "https://www.euronews.com/2026/12/22/one-of-the-worlds-first-floating-data-centres-will-operate-off-norway-in-2027",
-   "snippet": "Backed by around €850,000 in Norwegian state funding, the project's developers say it aims to bring down the costs of offshore wind and data centre infrastructure amid surging electricity demand from AI.",
-   "datum": 1797952135000
+   "id": "vrt-huf9m6",
+   "sourceId": "vrt",
+   "titel": "Regering verlengt beheerscontract Bpost, bedrijf merkt \"verschil in lezing\" over financiering",
+   "link": "https://vrtnws.be/p.5wavmNdn8",
+   "snippet": "Nadat de ministerraad heeft beslist het beheerscontract van Bpost met een jaar te verlengen, merkt het bedrijf in een korte reactie op dat in de wet over de verlenging \"een verschil in lezing is wat betreft de financiering\". Bpost zegt dat het daarover \"verdere gesprekken zal voeren met de overheid\".",
+   "datum": 1798055706000
   },
   {
-   "id": "tijd-ond-1ikecsr",
-   "sourceId": "tijd-ond",
-   "titel": "Met nieuwe wet bemoeien VS zich met Europese chipmachines: ‘Wordt ASML getroffen, dan ook Imec’",
-   "link": "https://www.tijd.be/r/t/1/id/10710358",
-   "snippet": "In de VS is maandagnacht de Match Act unaniem goedgekeurd. De wet, die een rem zet op de export van niet-Amerikaanse chipmachines naar China, is een zware domper voor Europese en Japanse spelers. ‘De Amerikanen permitteren zich heel veel.’",
-   "datum": 1797951495000
-  },
-  {
-   "id": "bbc-5vc9kk",
+   "id": "bbc-176qmv",
    "sourceId": "bbc",
-   "titel": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "datum": 1797950308000
+   "titel": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "snippet": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "datum": 1798038840000
   },
   {
-   "id": "sifted-1m8gigl",
-   "sourceId": "sifted",
-   "titel": "Quantum Systems hits $11bn valuation with fresh funding",
-   "link": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-   "snippet": "",
-   "datum": 1797941627000
+   "id": "guardian-1atv9th",
+   "sourceId": "guardian",
+   "titel": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "snippet": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by…",
+   "datum": 1798036700000
   },
   {
-   "id": "eustartups-dt3p7v",
+   "id": "guardian-1idvboe",
+   "sourceId": "guardian",
+   "titel": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "snippet": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wed…",
+   "datum": 1798035737000
+  },
+  {
+   "id": "crunchbase-avrjnl",
+   "sourceId": "crunchbase",
+   "titel": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "snippet": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+   "datum": 1798027237000
+  },
+  {
+   "id": "eustartups-1qvatz8",
    "sourceId": "eustartups",
-   "titel": "SAP looks to acquire French AI scaleup Pigment following its €233 million Series E",
-   "link": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
-   "snippet": "Pigment, the French business forecasting platform, has today announced that they have entered exclusive discussions with German multinational software company SAP regarding their acquisition. This follows Pigment’s €233 million ($250 million) Series E round, led by the Scaleup Europe Fund. If completed, this transac…",
-   "datum": 1797941369000
+   "titel": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+   "link": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+   "snippet": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion.…",
+   "datum": 1798024696000
   },
   {
-   "id": "sifted-v61q87",
-   "sourceId": "sifted",
-   "titel": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
-   "link": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/",
-   "snippet": "",
-   "datum": 1797938598000
-  },
-  {
-   "id": "euronews-16hp79e",
-   "sourceId": "euronews",
-   "titel": "Commerzbank CEO to step down amid takeover by UniCredit",
-   "link": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
-   "snippet": "Commerzbank chief executive Bettina Orlopp and three other board members are set to step down amid Italian rival UniCredit's takeover of Germany's second-largest private bank.",
-   "datum": 1797932660000
-  },
-  {
-   "id": "eustartups-ptzyrm",
-   "sourceId": "eustartups",
-   "titel": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
-   "link": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
-   "snippet": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is report…",
-   "datum": 1797929472000
-  },
-  {
-   "id": "scmp-zbdk9w",
+   "id": "scmp-1oi3gvm",
    "sourceId": "scmp",
-   "titel": "China to allow drug companies to set own launch prices for novel therapies",
-   "link": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies",
-   "snippet": "China’s medical insurance authority has unveiled new rules allowing drug makers to determine their own launch prices for qualifying innovative therapies, as Beijing doubles down on its push to boost biopharmaceutical innovation. Starting January 1, companies can apply to set launch prices for newly marketed chemical…",
-   "datum": 1797926409000
+   "titel": "Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending",
+   "link": "https://www.scmp.com/business/banking-finance/article/3379141/hong-kong-macau-link-cross-border-data-platforms-boost-greater-bay-area-lending",
+   "snippet": "Hong Kong and Macau have officially linked their separate cross-border data validation platforms with mainland cities, a landmark move that will help banks in the Greater Bay Area cities issue credit cards and loans, according to the Hong Kong Monetary Authority (HKMA). The official linking of the two platforms – on…",
+   "datum": 1798022016000
   },
   {
-   "id": "techcabal-b2yges",
+   "id": "eustartups-1fao0e0",
+   "sourceId": "eustartups",
+   "titel": "Mistral takes aim at closed AI ecosystems with new scientific research division",
+   "link": "https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/",
+   "snippet": "Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working with research institutions and industrial partners including CERN, CNRS, INRIA, ASML and Samsung. The team cur…",
+   "datum": 1798017856000
+  },
+  {
+   "id": "techcabal-1jnrxgd",
    "sourceId": "techcabal",
-   "titel": "Why Nigerian receiving banks are blind to active scams today",
-   "link": "https://techcabal.com/2026/12/22/fixing-nigeria-real-time-banking-fraud/",
-   "snippet": "While Nigerian fintechs can spot social engineering fraud in real-time, only receiving banks have the legal authority to freeze funds. This structural disconnect leaves institutions vulnerable and demands a shared interbank risk metadata framework.",
-   "datum": 1797926400000
+   "titel": "KCB completes acquisition of payments firm Pesapal stake",
+   "link": "https://techcabal.com/2026/12/23/kcb-group-acquires-pesapal-stake/",
+   "snippet": "KCB Group has completed its acquisition of a stake in Pesapal more than a year after agreeing to the investment.",
+   "datum": 1798017205000
   },
   {
-   "id": "bbc-1oho02",
-   "sourceId": "bbc",
-   "titel": "US passes bill to ban prediction market bets on death and war",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "snippet": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "datum": 1797908157000
-  },
-  {
-   "id": "scmp-w4eaey",
+   "id": "scmp-1dq0er2",
    "sourceId": "scmp",
-   "titel": "How China’s booming microdramas grab audience attention, challenge listed video platforms",
-   "link": "https://www.scmp.com/business/china-business/article/3378917/how-chinas-booming-microdramas-grab-audience-attention-challenge-listed-video-platforms",
-   "snippet": "The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming services feeling…",
-   "datum": 1797904816000
+   "titel": "Beijing encourages private firms to spearhead major tech breakthrough projects",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379088/beijing-encourages-private-firms-spearhead-major-tech-breakthrough-projects",
+   "snippet": "Beijing is following through on its pledge to widen market access in strategic industries, allowing private capital to take a larger role. Under a National Development and Reform Commission (NDRC) action plan issued Tuesday, Beijing singled out several emerging sectors and frontier technologies – including semicondu…",
+   "datum": 1798009211000
   }
  ],
  "gezienIds": [
+  "scmp-jy62gw",
+  "scmp-1lyrywc",
+  "nyt-18mv4l",
+  "bbc-f4futy",
+  "scmp-btxqq7",
+  "scmp-ggncgt",
+  "nyt-1xla01d",
+  "nyt-1wezkmq",
+  "vrt-1m8skjc",
+  "nyt-18rc1kj",
+  "vrt-ctjhxm",
+  "vrt-17nedb8",
+  "nyt-ayh9tq",
+  "vrt-17ocxhv",
+  "nyt-gbw61a",
+  "vrt-huf9m6",
+  "vrt-anjyz9",
+  "vrt-1462z",
+  "vrt-yl1ic5",
+  "vrt-iv6tvy",
+  "vrt-14lqb7z",
+  "vrt-14lhr5a",
+  "vrt-yl7rqh",
+  "nyt-12u124k",
+  "bbc-1h3t6a2",
+  "mittr-1dxuz8l",
+  "mittr-15aduyg",
+  "mittr-908z43",
+  "scmp-1u75iqg",
+  "nyt-ohey6e",
+  "bbc-176qmv",
+  "techeu-1wylp1c",
+  "guardian-1atv9th",
+  "guardian-1idvboe",
+  "cnbc-eo0fir",
+  "nyt-5xhqih",
+  "eustartups-1dikp9r",
+  "nyt-o0m4ew",
+  "dw-18v3gsq",
+  "mittr-12o92fe",
+  "guardian-13dm8qu",
+  "bbc-1ra2fbx",
+  "guardian-11kjx3f",
+  "techeu-1u0kkz7",
+  "crunchbase-avrjnl",
+  "techeu-kuf09d",
+  "scmp-wcaghg",
+  "eustartups-1qvatz8",
+  "guardian-1k4feg0",
+  "nyt-s80bg9",
+  "scmp-1h3l3ro",
+  "row-wmegx2",
+  "eustartups-haygzn",
+  "scmp-1oi3gvm",
+  "scmp-1lvvcsc",
+  "nyt-66gwq2",
+  "sifted-19hykcg",
+  "mittr-ifsvlr",
+  "bbc-x1j16e",
+  "euronews-kins8v",
+  "techcabal-1so856i",
+  "scmp-15io6px",
+  "eustartups-1fao0e0",
+  "techcabal-1jnrxgd",
+  "scmp-c6e8r8",
+  "techeu-jqeirk",
+  "scmp-1dq0er2",
+  "bbc-1c1wpal",
+  "eustartups-1n9qu6t",
+  "sifted-8afmzi",
+  "sifted-1icu9hi",
+  "sifted-1xhpuc4",
+  "eustartups-147suzq",
   "bbc-kkvicy",
-  "vrt-cv1kht",
-  "scmp-1kykkrt",
-  "nyt-12ynv6y",
   "bbc-1g0iyaw",
-  "scmp-1s8cab0",
-  "nyt-1utwo8o",
-  "vrt-1yd56ll",
-  "scmp-1nnduz7",
-  "tijd-ond-1ikedk3",
   "bbc-113g7e5",
-  "cnbc-17gj8vl",
-  "tijd-ond-1ikedk1",
-  "nyt-10eh176",
-  "tijd-ond-1ikedj8",
-  "tijd-ond-1ikedjd",
-  "vrt-b4lslq",
-  "lecho-123ivl4",
-  "tijd-ond-1ikedjb",
-  "vrt-6sli7x",
-  "lecho-123iurn",
-  "vrt-fpxphc",
-  "vrt-1tutdj3",
-  "vrt-1p445kn",
-  "vrt-xqr1lq",
-  "vrt-yzv5rx",
-  "nyt-1c7jjng",
-  "vrt-e2tu4w",
-  "vrt-16mko55",
-  "vrt-gfi5pn",
-  "nyt-a3jk7r",
-  "tijd-ond-1ikecw8",
-  "lecho-123iuy7",
-  "tijd-ond-1ikecue",
-  "nyt-pul8zn",
-  "tijd-ond-1ikectg",
-  "lecho-123iuvh",
-  "nyt-chp0dg",
-  "eustartups-siw6xu",
-  "nyt-1lpzcl7",
-  "euronews-487qg0",
-  "bbc-4tp39a",
-  "tijd-ond-1ikecsr",
-  "nyt-1fxky69",
-  "bbc-5vc9kk",
-  "sifted-4aqv78",
-  "sifted-17zwhjh",
-  "tijd-ond-1ikecud",
-  "mittr-ti7kjy",
-  "nyt-ytfvli",
-  "techcabal-9w46id",
-  "nyt-1ml4ent",
-  "sifted-1m8gigl",
-  "lecho-123iutf",
-  "eustartups-dt3p7v",
-  "crunchbase-mqhnn9",
-  "guardian-1ppona7",
-  "bbc-gqcrfl",
-  "euronews-ml4v1i",
-  "sifted-v61q87",
-  "techcabal-10w89vk",
-  "sifted-148w18j",
-  "sifted-14ds9lr",
-  "guardian-1t7rmkm",
-  "scmp-1lrxfnw",
-  "bbc-qv3bzl",
-  "eustartups-17vl9va",
-  "bbc-vxhal6",
-  "euronews-mnqbe3",
-  "nyt-1nvgj13",
-  "eustartups-bt988g",
-  "scmp-wc50we",
-  "mittr-u2cpmc",
-  "mittr-1uu1rid",
-  "techcabal-ibcr4y",
-  "lecho-123iu12",
-  "euronews-16hp79e",
-  "dw-vujyql",
-  "scmp-1occgvf",
-  "eustartups-ptzyrm",
-  "dw-c9r66s",
-  "scmp-zbdk9w",
-  "techcabal-b2yges",
-  "bbc-1qh88yf",
-  "eustartups-1wol8f1",
-  "scmp-1byi7q0",
-  "euronews-y0bvje",
-  "bbc-1dy6ent",
-  "eustartups-fle6jn",
-  "scmp-1imijqo",
-  "lecho-123iu06",
-  "sifted-1otmz11",
-  "sifted-t38iiq",
-  "sifted-111yjo2",
-  "sifted-11nalbx",
-  "scmp-cxktvi",
-  "lecho-1230igr",
-  "lecho-1230ez8",
-  "bbc-6epqcf",
-  "bbc-1oho02",
-  "scmp-w4eaey",
-  "scmp-xrxm17",
-  "cnbc-1f8qh1q",
-  "fed-1isbaxj",
-  "lecho-123it55",
-  "mittr-lnmbni"
+  "cnbc-17gj8vl"
  ]
 }
