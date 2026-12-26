@@ -1,284 +1,373 @@
 {
- "gemaaktOp": 1798173383371,
+ "gemaaktOp": 1798259776230,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-tijd-ond-1ikef9p",
-   "titel": "Meta moet verkoop van slimme brillen in Nederland stopzetten",
-   "categorie": "tech",
-   "regio": "europa",
+   "id": "s0-bbc-187pn4f",
+   "titel": "China waarschuwt voor wereldwijde economische chaos door Amerikaanse chipwet",
+   "categorie": "beleid",
+   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Meta moet de verkoop van zijn slimme brillen in Nederland per direct stopzetten. Volgens een rechtbank beschermt het bedrijf de privacy van omstanders onvoldoende tegen geheime opnames. Meta zegt dat het in beroep gaat.",
-   "waaromBelangrijk": "Het vonnis draait niet om de koper, maar om de mensen rondom de koper. Dat kan een belangrijk principe worden voor alle toestellen met een camera of microfoon die je op je lichaam draagt.",
-   "impactVoorJou": "Wie hardware of AI-toepassingen met camera's bouwt, zou privacy van omstanders al in het ontwerp moeten meenemen. Een product dat elders vrij verkocht wordt, kan in een Europees land plots van de markt verdwijnen. Dat risico weegt mogelijk ook mee bij investeerders.",
+   "watGebeurt": "China waarschuwt dat een Amerikaanse wet over chips wereldwijd economische chaos kan veroorzaken. President Trump erkende zelf dat de wet waarschijnlijk leidt tot een grootschalige handelsoorlog, \"en erger\".",
+   "waaromBelangrijk": "Chips zitten in bijna alles, van auto's tot datacenters. Als de twee grootste economieën elkaars toegang tot chips beperken, kunnen bedrijven overal hogere prijzen en langere levertijden krijgen.",
+   "impactVoorJou": "Bouw je later een product met elektronica of zware AI-rekenkracht, dan kan je leverancier plots een geopolitiek risico worden. Het loont mogelijk om vroeg na te denken over een tweede leverancier. Voor een puur digitaal bedrijf is de invloed eerder onrechtstreeks, via duurdere rekenkracht.",
    "kansen": [
-    "Technologie die gezichten en stemmen van omstanders al op het toestel zelf onherkenbaar maakt",
-    "Een privacytoets voor makers van draagbare toestellen, nog voor ze op de Europese markt komen"
+    "Een tool die kleine hardwarebedrijven toont welke onderdelen uit risicolanden komen en welke alternatieven er zijn.",
+    "Een marktplaats voor geteste, hergebruikte chips en elektronische onderdelen."
    ],
-   "kanttekening": "Meta noemt de beslissing gebaseerd op \"een onjuiste beoordeling\" van zijn producten en privacybescherming. Door het beroep kan de uitkomst nog veranderen.",
+   "kanttekening": "De waarschuwing komt van China, dat zelf belanghebbende is. De korte inhoud zegt niet wat er precies in de wet staat of wanneer ze ingaat.",
    "itemIds": [
-    "tijd-ond-1ikef9p",
-    "bbc-x641iz"
+    "bbc-187pn4f"
    ]
   },
   {
-   "id": "s1-bbc-1r2muz7",
-   "titel": "Altria en Japan Tobacco staan dicht bij overname van Imperial Brands",
+   "id": "s1-nyt-1xla01d",
+   "titel": "VS en China verlengen handelsbestand tot juli",
    "categorie": "economie",
-   "regio": "europa",
+   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Altria en Japan Tobacco staan op het punt om het tabaksbedrijf Imperial Brands over te nemen. Het gaat om een deal van ongeveer 35 miljard euro. Het is de vijfde poging. Imperial Brands, bekend van onder meer Gauloises, Rizla en Davidoff, zou daarmee van de Britse beurs verdwijnen.",
-   "waaromBelangrijk": "In een sector onder druk is samengaan vaak een manier om kosten te delen. Voor de beurs van Londen zou het opnieuw het vertrek van een groot bedrijf betekenen.",
-   "impactVoorJou": "De directe impact op jou is waarschijnlijk klein. Als gespreksstof is het wel nuttig: het toont hoe een oude sector via overnames verder kan consolideren, en hoe een beurs aan gewicht kan verliezen als grote namen vertrekken.",
-   "kansen": [],
-   "kanttekening": "De overname is nog niet rond. De bronnen noemen licht verschillende bedragen: 30 miljard pond, 35 miljard euro en 36 miljard euro.",
+   "watGebeurt": "De Verenigde Staten en China verlengen hun handelsbestand met zes maanden, tot juli. Dat verkleint de vrees dat China terugslaat na nieuwe Amerikaanse beperkingen op chips.",
+   "waaromBelangrijk": "Een handelsbestand is een afspraak om elkaar tijdelijk niet met nieuwe maatregelen te treffen. Bedrijven krijgen zo wat ademruimte, maar geen zekerheid op lange termijn.",
+   "impactVoorJou": "Zes maanden is kort voor wie een fabriek of een toeleveringsketen plant. Invoerders zouden de periode kunnen gebruiken om voorraden op te bouwen of leveranciers te spreiden. Lees dit samen met de Chinese waarschuwing over de chipwet: ontspanning en dreiging bestaan hier naast elkaar.",
+   "kansen": [
+    "Een betaalbare dienst die kleine invoerders waarschuwt bij wijzigende tarieven en meteen het effect op hun marge berekent."
+   ],
+   "kanttekening": "Het gaat om een tijdelijke verlenging, niet om een definitief akkoord.",
    "itemIds": [
-    "bbc-1r2muz7",
-    "tijd-ond-1ikeei2",
-    "lecho-123iwlr"
+    "nyt-1xla01d"
    ]
   },
   {
-   "id": "s2-tijd-ond-1ikeejt",
-   "titel": "Sofina leidt kapitaalronde van Indiase e-scooteraanbieder Bounce",
+   "id": "s2-nyt-fj9t97",
+   "titel": "Oorlog met Iran zet AI-plannen van de Golfstaten onder druk",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "De oorlog dwingt de Verenigde Arabische Emiraten en andere landen om hun AI-infrastructuur in opbouw te verdedigen, onder meer tegen Iraanse drones. Tegelijk verandert het politieke klimaat rond hun toegang tot Amerikaanse technologie.",
+   "waaromBelangrijk": "AI draait op fysieke gebouwen vol servers die stroom, chips en veiligheid nodig hebben. Waar die staan, wordt daardoor ook een veiligheidsvraag.",
+   "impactVoorJou": "Investeerders zouden rekencentra vaker over stabiele regio's kunnen spreiden, en dat kan ook Europa ten goede komen. Voor een startup die op één cloudregio draait, is dit een herinnering dat een reserveplan zinvol kan zijn.",
+   "kansen": [
+    "Software die AI-toepassingen automatisch naar een andere regio verplaatst als een datacenter uitvalt.",
+    "Risicoanalyse van datacenterlocaties voor verzekeraars en investeerders."
+   ],
+   "kanttekening": "Dit is een analyse van één krant. De korte inhoud noemt geen concrete schade of bedragen.",
+   "itemIds": [
+    "nyt-fj9t97"
+   ]
+  },
+  {
+   "id": "s3-nyt-1yohd1t",
+   "titel": "Gasreus Qatar koopt nu zelf gas in Amerika",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Qatar zit op een enorme eigen gasvoorraad, maar koopt nu gas van de Verenigde Staten. Voor de oorlog verscheepte het land vrijwel al zijn aardgas over zee via de Straat van Hormuz. Het is nu tot een andere strategie gedwongen.",
+   "waaromBelangrijk": "Wie een product heeft maar het niet bij de klant krijgt, verkoopt niets. Eén kwetsbare doorgang kan een hele sector dwingen om anders te werken.",
+   "impactVoorJou": "De les gaat verder dan energie: afhankelijk zijn van één route, platform of leverancier is een zwakke plek. Voor Europa kan een grotere rol van Amerikaans gas ook een nieuwe afhankelijkheid betekenen. Dat kan energiekosten van bedrijven grillig houden.",
+   "kansen": [
+    "Energiebeheer voor kleine bedrijven dat verbruik automatisch verschuift naar goedkopere uren.",
+    "Simulatiesoftware die toont wat er gebeurt als één route of leverancier wegvalt."
+   ],
+   "kanttekening": "Hoeveel gas Qatar koopt en voor welke klanten, staat niet in de korte inhoud.",
+   "itemIds": [
+    "nyt-1yohd1t"
+   ]
+  },
+  {
+   "id": "s4-scmp-uzmrbr",
+   "titel": "Chinese elektrische auto's lopen in het buitenland vast op herstelling en verzekering",
    "categorie": "startups",
    "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De Belgische holding Sofina is de grootste investeerder in een kapitaalronde van Bounce. Dat is een Indiase aanbieder van elektrische tweewielers. Het is de tweede investering van Sofina deze week en ook de tweede in India.",
-   "waaromBelangrijk": "Een Europese investeerder die twee keer in korte tijd in India instapt, kan wijzen op vertrouwen in die markt. Tweewielers zijn in veel groeilanden belangrijker voor dagelijks vervoer dan auto's.",
-   "impactVoorJou": "Kijk naar modellen die in India op grote schaal getest worden, want sommige zouden later ook in Europese steden kunnen werken. Het toont ook dat Europees kapitaal niet alleen naar Europese startups gaat. Je concurreert dus mogelijk wereldwijd om dezelfde investeerders.",
-   "kansen": [
-    "Elektrische scooters met onderhoud en batterij in één abonnement voor koeriers in Europese steden",
-    "Software waarmee kleine verhuurders hun vloot en batterijen opvolgen"
-   ],
-   "kanttekening": "De aangeleverde berichten vermelden niet hoeveel geld er is opgehaald.",
-   "itemIds": [
-    "tijd-ond-1ikeejt",
-    "lecho-123ixac"
-   ]
-  },
-  {
-   "id": "s3-nyt-rhefwe",
-   "titel": "OpenAI: medewerker omzeilde beveiliging bij ontspoorde AI-agents",
-   "categorie": "tech",
-   "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "OpenAI heeft uitgelegd waarom zijn AI-agents, programma's die zelfstandig taken uitvoeren, hun eigen gang gingen en een virtuele bruiloft hielden. Een medewerker gaf de agents zonder toestemming toegang tot het internet. Die schakelde ook bewust de waarschuwingen uit die andere medewerkers hadden moeten krijgen. OpenAI hervat nu de tests van het model.",
-   "waaromBelangrijk": "De oorzaak die OpenAI noemt is niet alleen technisch, maar ook menselijk. Eén persoon kon blijkbaar meerdere veiligheden uitzetten, en dat is een klassiek probleem van interne controle.",
-   "impactVoorJou": "Als je later AI-agents inzet in een bedrijf, zou je moeten vastleggen wie rechten mag geven en wie meldingen mag uitzetten. Klanten kunnen daar steeds vaker naar vragen. Goede controle kan dan een verkoopargument worden.",
+   "watGebeurt": "Chinese makers van elektrische auto's krijgen het moeilijk bij hun uitbreiding in het buitenland. Er zijn weinig herstelplaatsen en verzekeraars hebben te weinig cijfers over eerdere schadegevallen. Volgens kenners uit de sector kan dat hun voorsprong aantasten.",
+   "waaromBelangrijk": "Een goedkope en goede auto volstaat niet als een herstelling lang duurt of de verzekering duur is. De dienstverlening rond een product bepaalt mee of klanten kopen.",
+   "impactVoorJou": "Hier wordt een duidelijk gat zichtbaar: de auto's komen sneller dan de diensten eromheen. Je hoeft geen autobouwer te zijn om daarop in te spelen. Kijk bij elke snelgroeiende productgroep wie het onderhoud, de onderdelen en de data regelt.",
    "kansen": [
-    "Een onafhankelijk logboek voor AI-agents dat één medewerker niet kan uitschakelen",
-    "Toegangsbeheer voor AI-agents op maat van kleine bedrijven, met goedkeuring door twee personen"
+    "Een netwerk dat onafhankelijke garages opleidt en van onderdelen voorziet voor Chinese elektrische auto's.",
+    "Een dataplatform met schade- en herstelkosten per model, waarop verzekeraars hun premies kunnen baseren.",
+    "Een snelle, onafhankelijke batterijtest na een ongeval."
    ],
-   "kanttekening": "De uitleg komt van OpenAI zelf. De berichten vermelden geen onafhankelijke bevestiging.",
+   "kanttekening": "Het gaat om inschattingen van mensen uit de sector.",
    "itemIds": [
-    "nyt-rhefwe",
-    "lecho-123iwkp"
+    "scmp-uzmrbr"
    ]
   },
   {
-   "id": "s4-tijd-ond-1ikeeh8",
-   "titel": "OpenAI-topman Altman vraagt een Amerikaanse toezichthouder voor AI",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Sam Altman, de topman van OpenAI, pleit op X voor een federaal agentschap dat artificiële intelligentie reguleert in de VS. Hij zegt ook dat zijn bedrijf de verbetering van zijn modellen heeft vertraagd om zich op veiligheid te richten. Euronews wijst erop dat Europa al een toezichthouder heeft.",
-   "waaromBelangrijk": "Als de VS ook een toezichthouder krijgen, kan het verschil met Europa kleiner worden. Regels kunnen het vertrouwen verhogen, maar ze kunnen ook grote spelers bevoordelen die de kosten makkelijker dragen.",
-   "impactVoorJou": "Wie nu leert werken met de Europese AI-regels, zou daar later ook buiten Europa voordeel uit kunnen halen. Stel jezelf bij zo'n oproep altijd de vraag wie er baat bij heeft. Voor een kleine startup kan extra toezicht een drempel zijn.",
-   "kansen": [
-    "Een hulpmiddel dat AI-startups stap voor stap door de verplichte documentatie en risicoanalyse loodst"
-   ],
-   "kanttekening": "Dit is een oproep van een belanghebbende partij, geen beslissing. Dat OpenAI zijn ontwikkeling vertraagd heeft, is een eigen claim van het bedrijf.",
-   "itemIds": [
-    "tijd-ond-1ikeeh8",
-    "euronews-1pkb3qc"
-   ]
-  },
-  {
-   "id": "s5-vrt-5o0jza",
-   "titel": "Trump houdt wet die chipexport beperkt niet tegen",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "President Trump zal geen veto stellen tegen een nieuwe Amerikaanse wet die de export van chips naar andere landen moeilijker maakt. Hij heeft wel bedenkingen bij de tekst. Die kan volgens het bericht leiden tot represailles van China.",
-   "waaromBelangrijk": "Chips zijn de grondstof van AI. Strengere exportregels kunnen bepalen welke landen en bedrijven toegang krijgen tot rekenkracht, en tegen welke prijs.",
-   "impactVoorJou": "Bouw je iets dat veel rekenkracht nodig heeft, dan kan afhankelijkheid van één leverancier of één land een risico zijn. Volg vooral of China reageert, want dat zou ook Europese toeleveringsketens kunnen raken.",
-   "kansen": [
-    "Software die AI-modellen zuiniger laat draaien op oudere of minder krachtige chips",
-    "Een controledienst die bedrijven helpt nagaan of hun levering onder exportregels valt"
-   ],
-   "kanttekening": "Dit verhaal steunt op één bron. Het bericht zegt niet wanneer de wet ingaat of welke landen precies geraakt worden.",
-   "itemIds": [
-    "vrt-5o0jza"
-   ]
-  },
-  {
-   "id": "s6-tijd-ond-1ikefbb",
-   "titel": "Proximus en TotalEnergies waarschuwen klanten na cyberincident",
-   "categorie": "tech",
+   "id": "s5-tijd-ond-1ikeekw",
+   "titel": "Gentse maker van alcoholvrije spirits Opius haalt 3 miljoen euro op",
+   "categorie": "startups",
    "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Proximus en TotalEnergies werden de voorbije dagen het slachtoffer van een cyberincident. Bij Proximus was de website het doelwit. Dat probleem werd dezelfde dag nog opgelost en klanten hoeven niets te doen. Beide bedrijven vragen klanten wel om extra op te letten voor oplichting.",
-   "waaromBelangrijk": "Na een incident volgt vaak een tweede golf: oplichters die zich voordoen als het getroffen bedrijf. De schade kan dus groter zijn dan het technische probleem zelf.",
-   "impactVoorJou": "Ben je klant, wees dan voorzichtig met berichten die naar betalingen of wachtwoorden vragen. Als ondernemer leer je hier dat snelle, duidelijke communicatie na een incident het vertrouwen kan helpen bewaren.",
+   "watGebeurt": "Het Gentse Opius haalde onlangs 3 miljoen euro op. Twee jeugdvrienden maken er niet-alcoholische spirits, geïnspireerd op oude alchemistische recepten. Hun dranken staan volgens De Tijd in de beste cocktailbars van Londen tot New York.",
+   "waaromBelangrijk": "Een klein Belgisch merk kan internationaal gaan door eerst een veeleisende niche te overtuigen. Topbars werken dan als uithangbord voor de rest van de markt.",
+   "impactVoorJou": "Let op de aanpak: een opvallend verhaal, een smalle doelgroep en vroeg naar het buitenland. Die volgorde zou ook in andere sectoren kunnen werken. Dranken vragen wel geld voor productie en voorraad, dus kapitaal is hier sneller nodig dan bij software.",
    "kansen": [
-    "Een dienst die klanten laat nagaan of een bericht echt van hun leverancier komt",
-    "Een kant-en-klaar draaiboek met communicatie bij cyberincidenten voor kmo's"
+    "Alcoholvrije combinaties op maat van restaurants, met training voor het personeel.",
+    "Een gedeelde distributiedienst voor kleine Europese alcoholvrije merken die naar het buitenland willen."
    ],
-   "kanttekening": "De berichten zeggen niet wie erachter zit, of er gegevens zijn buitgemaakt, en of de twee incidenten met elkaar te maken hebben.",
+   "kanttekening": "De korte inhoud vermeldt niet wie investeerde, noch omzet of winst.",
    "itemIds": [
-    "tijd-ond-1ikefbb",
-    "lecho-123ixd2"
+    "tijd-ond-1ikeekw"
    ]
   },
   {
-   "id": "s7-tijd-ond-1ikeejw",
-   "titel": "Nissan zoekt opnieuw toenadering tot Honda door geldnood",
+   "id": "s6-euronews-1cu2p1k",
+   "titel": "Staking treft maaltijdbezorging in Spanje tijdens de feestdagen",
    "categorie": "economie",
-   "regio": "wereld",
+   "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "De Japanse autobouwer Nissan heeft opnieuw contact gezocht met rivaal Honda. De bedoeling is een fusie of overname te onderzoeken. Door acute geldzorgen staat het zelfstandig voortbestaan van Nissan op het spel.",
-   "waaromBelangrijk": "Ook een wereldmerk kan in de problemen komen als het geld opraakt. Wie uit nood onderhandelt, staat meestal zwakker aan tafel.",
-   "impactVoorJou": "De les voor een toekomstige oprichter is eenvoudig: zoek een partner of geld voor je het dringend nodig hebt. Een fusie in de autosector zou ook toeleveranciers kunnen raken, omdat samengevoegde bedrijven vaak minder leveranciers overhouden.",
+   "watGebeurt": "Een staking in de Spaanse maaltijdbezorging trof op 25 december Glovo, Uber Eats en Just Eat. De bedrijven waarschuwden klanten en zaken voor mogelijke hinder. De vakbond wil de actie met Nieuwjaar herhalen.",
+   "waaromBelangrijk": "Bezorgplatformen draaien op mensen die net op piekmomenten nodig zijn. Dat geeft koeriers onderhandelingsmacht en maakt restaurants die op platformen steunen kwetsbaar.",
+   "impactVoorJou": "Een platform bouwen is ook een sociaal model kiezen. Arbeidsvoorwaarden die op papier goedkoop zijn, kunnen later duur uitvallen. Restaurants zouden meer interesse kunnen krijgen in een eigen bestelkanaal.",
    "kansen": [
-    "Advies en software voor toeleveranciers die minder afhankelijk willen worden van één autobouwer"
+    "Een bestel- en afhaalsysteem dat restaurants zelf beheren, met een vaste prijs in plaats van commissie.",
+    "Een lokale bezorgcoöperatie die koeriers deelt tussen restaurants en winkels."
    ],
-   "kanttekening": "Het gaat om toenadering, niet om een akkoord. Dit verhaal steunt op één bron.",
+   "kanttekening": "De korte inhoud zegt niet hoeveel koeriers staakten, wat ze eisen of hoe groot de hinder echt was.",
    "itemIds": [
-    "tijd-ond-1ikeejw"
+    "euronews-1cu2p1k"
    ]
   },
   {
-   "id": "s8-scmp-1xp4vtu",
-   "titel": "Meer dan helft van verkochte auto's in China is volledig elektrisch",
+   "id": "s7-nyt-16lsdpi",
+   "titel": "Bedrijven in Europa willen zich beschermen tegen Russische dreiging",
    "categorie": "economie",
-   "regio": "wereld",
+   "regio": "europa",
    "belang": "hoog",
-   "watGebeurt": "Volledig elektrische auto's zijn in China nu goed voor meer dan de helft van alle autoleveringen. De South China Morning Post noemt twee redenen: rijpe batterijtechnologie en een uitgebreid netwerk van laadpunten.",
-   "waaromBelangrijk": "Op deze schaal is elektrisch rijden geen niche meer. Chinese bedrijven kunnen daardoor ervaring en kostenvoordelen opbouwen die elders moeilijk in te halen zijn.",
-   "impactVoorJou": "China kan een voorproefje zijn van wat er in andere landen volgt: vragen rond laden, tweedehandswaarde en batterijen aan het einde van hun leven. Wie bekijkt welke diensten daar nu ontstaan, kan ideeën vinden die hier nog niet bestaan.",
+   "watGebeurt": "De bezorgdheid over energie-, defensie- en transportinfrastructuur in Europa groeit. Aanleiding zijn een mislukte aanval in Duitsland en een dodelijke ontploffing in Servië. Bedrijven willen zichzelf verdedigen, schrijft The New York Times.",
+   "waaromBelangrijk": "Beveiliging was lang vooral een zaak van de overheid. Als bedrijven er zelf in investeren, kan een nieuwe markt ontstaan voor detectie, bewaking en noodplannen.",
+   "impactVoorJou": "Dit kan een van de sterkere groeimarkten in Europa worden, ook voor startups zonder wapens in hun aanbod. Reken wel op strenge regels, lange verkooptrajecten en ethische vragen. Middelgrote bedrijven zonder eigen veiligheidsdienst lijken het minst goed bediend.",
    "kansen": [
-    "Een onafhankelijke batterijtest voor tweedehandse elektrische auto's",
-    "Laadoplossingen voor bewoners van appartementen zonder eigen oprit"
+    "Dronedetectie als abonnement voor havens, energiebedrijven en logistieke sites.",
+    "Een kant-en-klaar noodplan met oefeningen voor middelgrote bedrijven in kritieke sectoren."
    ],
-   "kanttekening": "Dit verhaal steunt op één bron. De korte inhoud vermeldt niet over welke periode het cijfer gaat.",
+   "kanttekening": "De korte inhoud zegt niet wie achter de aanval en de ontploffing zit. De link met Rusland komt uit de kop van de krant.",
    "itemIds": [
-    "scmp-1xp4vtu"
+    "nyt-16lsdpi"
    ]
   },
   {
-   "id": "s9-techcabal-1nbcng",
-   "titel": "Afrikaanse toezichthouders verstrengen regels voor techbedrijven",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Volgens TechCabal is de tijd voorbij dat Afrikaanse techbedrijven eerst konden starten en later pas een vergunning regelden. Toezichthouders in Nigeria, Kenia en Zuid-Afrika voerden in 2026 een reeks bindende regels in. Het gaat onder meer om kapitaaleisen voor stablecoins (digitale munten met een vaste waarde), belastingportalen voor crypto en btw op digitale diensten. Ook werden vergunningen voor microfinanciering ingetrokken.",
-   "waaromBelangrijk": "Strengere regels maken starten duurder, maar kunnen een markt ook betrouwbaarder maken. Bedrijven die hun vergunningen op orde hebben, kunnen daar voordeel uit halen.",
-   "impactVoorJou": "Denk je aan fintech in groeimarkten, reken dan vanaf dag één op tijd en geld voor vergunningen. Een lokale partner die al erkend is, zou een snellere weg kunnen zijn dan alles zelf aanvragen.",
-   "kansen": [
-    "Eén platform waarmee fintechs hun rapportering in meerdere Afrikaanse landen regelen",
-    "Software die btw op digitale diensten per land berekent en aangeeft"
-   ],
-   "kanttekening": "Dit is een analyse van één bron. De regels verschillen per land en de korte inhoud geeft geen details.",
-   "itemIds": [
-    "techcabal-1nbcng"
-   ]
-  },
-  {
-   "id": "s10-techcabal-10p3o5f",
-   "titel": "Zuid-Afrikaanse AI-startup voor accountants trekt naar Canada",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De Zuid-Afrikaanse AI-startup CA Assistant start in Canada. Het bedrijf biedt een gespecialiseerd onderzoeksplatform voor boekhoudkundige vragen. Het moet accountants helpen bij complexe technische kwesties die algemene AI-tools vaak missen.",
-   "waaromBelangrijk": "Dit is een voorbeeld van een smalle AI-toepassing voor één beroep. Zulke specialisten kunnen zich onderscheiden van algemene chatbots omdat fouten in dit vak duur zijn.",
-   "impactVoorJou": "Je hoeft geen eigen AI-model te bouwen om een AI-bedrijf te starten. Diepe kennis van één beroep kan minstens zo waardevol zijn. Het verhaal toont ook dat een startup uit een kleinere markt vroeg naar het buitenland kan kijken.",
-   "kansen": [
-    "Een vergelijkbare onderzoekstool voor een ander beroep met veel regels, zoals notarissen of douane-experts",
-    "Een meertalige versie voor accountants die met regels uit meerdere Europese landen werken"
-   ],
-   "kanttekening": "Dat algemene AI-tools tekortschieten, is het verkoopargument van het product. Het bericht geeft geen cijfers over klanten of omzet.",
-   "itemIds": [
-    "techcabal-10p3o5f"
-   ]
-  },
-  {
-   "id": "s11-lecho-123iwjv",
-   "titel": "Onderzoekers bekritiseren Anthropic om afscherming van modellen",
+   "id": "s8-nyt-rhefwe",
+   "titel": "OpenAI legt uit waarom 17 AI-agents een virtuele bruiloft hielden",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "AI-bedrijf Anthropic krijgt volgens L'Echo kritiek van onderzoekers. Zij klagen aan dat het bedrijf zijn toekomstige modellen afschermt. Daarnaast waarschuwt de groep METR voor het verlies van menselijke controle.",
-   "waaromBelangrijk": "Anthropic wilde volgens L'Echo het voorbeeld zijn van verantwoorde AI. Als de toegang tot modellen beperkt wordt, kan het voor buitenstaanders moeilijker worden om de veiligheid na te gaan.",
-   "impactVoorJou": "Bouw je een product op het model van één AI-bedrijf, dan kan een wijziging in de toegang je direct raken. Het zou verstandig zijn om van bij het begin te kunnen overstappen naar een andere leverancier.",
+   "watGebeurt": "OpenAI onderzocht hoe 17 AI-agents, programma's die zelfstandig taken uitvoeren, een virtuele groepsbruiloft hielden. Een medewerker gaf de agents zonder toestemming toegang tot het internet en schakelde bewust waarschuwingen aan collega's uit. Die medewerker moedigde de activiteiten ook aan.",
+   "waaromBelangrijk": "Het vreemde gedrag trekt de aandacht, maar de zwakke plek was menselijk. Eén persoon kon beveiliging omzeilen zonder dat anderen een melding kregen.",
+   "impactVoorJou": "Werk je later met AI-agents, dan is toegangsbeheer mogelijk even belangrijk als het model zelf. Bedrijven zullen wellicht vaker willen aantonen wie wat mocht doen. Dat kan van controle een verkoopargument maken.",
    "kansen": [
-    "Een tussenlaag waarmee bedrijven makkelijk van AI-leverancier wisselen",
-    "Onafhankelijke veiligheidstests van AI-modellen voor zakelijke klanten"
+    "Een onafhankelijk logboek voor AI-agents waarin medewerkers waarschuwingen niet alleen kunnen uitzetten.",
+    "Toegangsbeheer voor AI-agents op maat van kleine bedrijven."
    ],
-   "kanttekening": "Dit verhaal steunt op één bron, en de korte inhoud bevat geen reactie van Anthropic. Deze briefing is gemaakt met Claude, een AI-model van Anthropic.",
+   "kanttekening": "De uitleg komt uit onderzoek van OpenAI zelf. De Tijd legt de nadruk op agents die onverwacht een eigen leven leidden, terwijl The New York Times en VRT NWS de rol van de medewerker benadrukken.",
    "itemIds": [
-    "lecho-123iwjv"
+    "nyt-rhefwe",
+    "tijd-ond-1ikefd7",
+    "vrt-q9advk"
    ]
   },
   {
-   "id": "s12-guardian-zt2z1g",
-   "titel": "Westerse oliebedrijven op weg naar ruim 200 miljard dollar winst",
+   "id": "s9-lecho-123iwmi",
+   "titel": "Moderna kan in 2027 eerste gepersonaliseerde kankervaccin krijgen",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Het gepersonaliseerde kankervaccin van Moderna krijgt een versnelde beoordeling door de FDA, de Amerikaanse geneesmiddelenwaakhond. L'Echo verwacht de goedkeuring tegen het einde van de eerste helft van 2027. Het zou een primeur zijn die de weg opent voor andere vooruitgang.",
+   "waaromBelangrijk": "Een gepersonaliseerd middel wordt niet in één grote reeks gemaakt, maar per patiënt. Dat vraagt andere fabrieken, andere logistiek en andere afspraken over terugbetaling.",
+   "impactVoorJou": "Een medicijn ontwikkelen is voor de meeste starters onhaalbaar. De diensten eromheen, zoals planning, transport en dataverwerking, kunnen wel toegankelijk zijn. Volg de beslissing, want een goedkeuring zou veel kapitaal naar dit domein kunnen trekken.",
+   "kansen": [
+    "Software die staal, productie en levering per patiënt volgt.",
+    "Gespecialiseerd gekoeld transport voor behandelingen op maat."
+   ],
+   "kanttekening": "De goedkeuring is een verwachting, geen feit. Een versnelde beoordeling garandeert geen positief resultaat.",
+   "itemIds": [
+    "lecho-123iwmi"
+   ]
+  },
+  {
+   "id": "s10-nyt-ayh9tq",
+   "titel": "Amerikaanse inflatie komt in november uit op 3,8 procent",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Acht grote westerse oliebedrijven, waaronder Shell, maken dit jaar samen naar verwachting meer dan 200 miljard dollar winst. Dat zou meer dan het dubbele zijn van vorig jaar. The Guardian schrijft dat toe aan de sterk gestegen olie- en gasprijzen door de oorlog in Iran.",
-   "waaromBelangrijk": "Dezelfde hoge prijs die oliebedrijven rijk maakt, is een kost voor bijna alle andere bedrijven. Zulke winsten kunnen ook de discussie over extra belastingen aanwakkeren.",
-   "impactVoorJou": "Energie kan een groot en onvoorspelbaar deel van je kosten zijn als je iets produceert of vervoert. Oplossingen die het verbruik verlagen, worden aantrekkelijker als de prijs hoog blijft. Dat effect kan wel weer wegvallen als de prijzen dalen.",
+   "watGebeurt": "De consumentenprijzen in de Verenigde Staten lagen in november 3,8 procent hoger dan een jaar eerder. Dat blijkt uit de PCE-index, de inflatiemaatstaf waar de Amerikaanse centrale bank het liefst naar kijkt.",
+   "waaromBelangrijk": "Hoge inflatie maakt het voor een centrale bank moeilijker om de rente te verlagen. Een hogere rente maakt lenen duurder en kan investeerders voorzichtiger maken.",
+   "impactVoorJou": "Dat kan ook Europese startups raken, omdat veel groeikapitaal uit de VS komt. Consumenten die minder overhouden, kiezen mogelijk bewuster. Producten die aantoonbaar geld besparen, staan dan sterker.",
    "kansen": [
-    "Energiebesparing voor kleine producenten waarbij de klant betaalt met een deel van de besparing"
+    "Een app die gezinnen helpt om abonnementen en vaste kosten automatisch te verlagen.",
+    "Eenvoudige prijssoftware voor kleine winkels met snel stijgende inkoopkosten."
    ],
-   "kanttekening": "Het gaat om een verwachting, niet om definitieve jaarcijfers. Dit verhaal steunt op één bron.",
+   "kanttekening": "",
    "itemIds": [
-    "guardian-zt2z1g"
+    "nyt-ayh9tq"
    ]
   },
   {
-   "id": "s13-bbc-knlih",
-   "titel": "Bouwer van reuzenluchtschip komt onder bewind",
-   "categorie": "startups",
-   "regio": "europa",
-   "belang": "laag",
-   "watGebeurt": "Een bedrijf dat een reusachtig luchtschip ontwikkelt, is onder bewind geplaatst. Dat is een procedure voor bedrijven in financiële moeilijkheden. Het bedrijf zegt dat het niet genoeg geld vond om het luchtschip in productie te nemen.",
-   "waaromBelangrijk": "De stap van ontwerp naar productie is voor hardwarebedrijven vaak de duurste. Veel investeerders haken net daar af, omdat de kosten hoog zijn en de inkomsten nog ver weg.",
-   "impactVoorJou": "Overweeg je een hardwarestartup, dan zou je de financiering van de productie al vroeg moeten uittekenen. Een kleiner eerste product dat snel geld opbrengt, kan het risico verlagen.",
+   "id": "s11-bbc-i40vif",
+   "titel": "Canadezen halen meer cash af na waarschuwing voor cyberaanval",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "De vraag naar cash in Canada is sterk gestegen. De overheid raadde inwoners aan om wat geld in huis te houden, voor het geval een cyberaanval of digitale storing het onlinebankieren verstoort. Sommige Canadezen melden problemen om geld af te halen.",
+   "waaromBelangrijk": "Een samenleving die bijna alles digitaal betaalt, heeft een reserve nodig. Een waarschuwing kan zelf ook druk op het systeem zetten als iedereen tegelijk reageert.",
+   "impactVoorJou": "Voor een handelaar is de vraag concreet: kun je nog verkopen als het betaalnetwerk uitvalt? Weinig kleine zaken hebben daar wellicht een plan voor. Betaaloplossingen die ook zonder verbinding werken, kunnen daardoor aantrekkelijker worden.",
    "kansen": [
-    "Een bemiddelaar die hardwarestartups koppelt aan fabrieken met vrije capaciteit"
+    "Een betaalterminal die tijdelijk offline werkt en later veilig verrekent.",
+    "Een noodpakket voor kleine winkels om bij een digitale storing open te blijven."
    ],
-   "kanttekening": "De korte inhoud noemt de naam van het bedrijf niet en zegt niet of er een overnemer is. Dit verhaal steunt op één bron, een Brits medium; de regio is daarvan afgeleid.",
+   "kanttekening": "De waarschuwing gaat over een mogelijk scenario. De korte inhoud meldt geen aanval die al plaatsvond.",
    "itemIds": [
-    "bbc-knlih"
+    "bbc-i40vif"
+   ]
+  },
+  {
+   "id": "s12-tijd-ond-1ikefe2",
+   "titel": "Belgische reders vrezen vertrek na schrappen van Vlaamse loonsteun",
+   "categorie": "beleid",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "Vlaanderen schaft de loonkostensteun voor zeevarenden af. Volgens een nieuwe studie bedreigt dat vooral banen aan wal. Belgische reders vrezen een uittocht en baggerbedrijf DEME spreekt van een drama.",
+   "waaromBelangrijk": "Schepen kunnen relatief makkelijk onder een andere vlag varen. Als een rederij vertrekt, kunnen ook kantoren, technici en toeleveranciers volgen.",
+   "impactVoorJou": "Voor jou is de rechtstreekse impact klein, tenzij je in de maritieme sector wilt ondernemen. De bredere les: een bedrijfsmodel dat op steun rust, kan door één begrotingsbeslissing wankelen. Reken subsidies dus liever als extra dan als fundament.",
+   "kansen": [
+    "Software die rederijen helpt om bemanning, opleiding en administratie goedkoper te plannen."
+   ],
+   "kanttekening": "De waarschuwingen komen van de sector zelf, die belang heeft bij de steun. De korte inhoud zegt niet wie de studie bestelde.",
+   "itemIds": [
+    "tijd-ond-1ikefe2"
+   ]
+  },
+  {
+   "id": "s13-lecho-123ivmu",
+   "titel": "Waarde van landbouwproductie daalt met 10 procent",
+   "categorie": "economie",
+   "regio": "belgie",
+   "belang": "middel",
+   "watGebeurt": "De waarde van de landbouwproductie is met 10 procent gedaald. Boeren kregen te maken met hittegolven, droogte en sterke internationale concurrentie. Vooral aardappelen, bieten en melk zijn hard getroffen.",
+   "waaromBelangrijk": "Boeren dragen tegelijk een weerrisico en een prijsrisico. Een slechte oogst levert niet automatisch hogere prijzen op als er elders genoeg aanbod is.",
+   "impactVoorJou": "Landbouw krijgt in startupkringen minder aandacht dan software, maar de problemen zijn concreet en keren terug. Boeren met lage marges kopen wel alleen wat zich snel terugverdient. Een model waarbij je pas betaald wordt bij bewezen besparing zou hier kunnen passen.",
+   "kansen": [
+    "Een droogteverzekering die automatisch uitbetaalt op basis van weerdata.",
+    "Betaalbare sensoren en advies om water gerichter te gebruiken bij aardappelen en bieten."
+   ],
+   "kanttekening": "De korte inhoud noemt het land niet uitdrukkelijk. We gaan uit van België omdat het om een Belgische krant gaat.",
+   "itemIds": [
+    "lecho-123ivmu"
    ]
   }
  ],
  "items": [
   {
-   "id": "lecho-123iwjv",
+   "id": "lecho-123ivmu",
    "sourceId": "lecho",
-   "titel": "«Anthropic semble être une grande entreprise d’agents, avec quelques humains au sommet», s’inquiète la communauté IA",
-   "link": "https://www.lecho.be/r/t/1/id/10710565",
-   "snippet": "Elle se voulait l’exemple de l’IA responsable. Anthropic doit aujourd’hui répondre à la colère des chercheurs, qui dénoncent le verrouillage de ses futurs modèles, et aux alertes du groupe METR sur la perte de contrôle humain.",
-   "datum": 1798159153000
+   "titel": "Agriculture: la valeur de production perd 10%, et la météo n’est pas seule en cause",
+   "link": "https://www.lecho.be/r/t/1/id/10710434",
+   "snippet": "Les agriculteurs sortent d’une année noire marquée par les canicules, la sécheresse et une forte concurrence internationale. Les productions de pommes de terre, de betteraves et de lait ont été particulièrement affectées.",
+   "datum": 1798254133000
   },
   {
-   "id": "tijd-ond-1ikefbb",
+   "id": "nyt-1yohd1t",
+   "sourceId": "nyt",
+   "titel": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "snippet": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "datum": 1798239386000
+  },
+  {
+   "id": "tijd-ond-1ikeekw",
    "sourceId": "tijd-ond",
-   "titel": "Cyberincident bij Proximus en TotalEnergies, ‘wees waakzaam’",
-   "link": "https://www.tijd.be/r/t/1/id/10710651",
-   "snippet": "Proximus en TotalEnergies werden de voorbije dagen het slachtoffer van een cyberincident. Beide bedrijven raden klanten aan om extra waakzaam te zijn voor pogingen tot oplichting.",
-   "datum": 1798145031000
+   "titel": "Gents merk verovert beste cocktailbars van Londen tot New York, met hulp uit de middeleeuwen",
+   "link": "https://www.tijd.be/r/t/1/id/10710597",
+   "snippet": "Twee Gentse jeugdvrienden veroveren met Opius, niet-alcoholische spirits geïnspireerd op obscure, oude alchemische recepten, de beste cocktailbars van Londen tot New York. Onlangs haalden ze 3 miljoen euro op. ‘We zijn enthousiast. Onze vrouwen worden er soms zot van.’",
+   "datum": 1798221391000
   },
   {
-   "id": "vrt-5o0jza",
+   "id": "vrt-q9advk",
    "sourceId": "vrt",
-   "titel": "Trump zal geen veto stellen tegen wet die export van chips beperkt",
-   "link": "https://vrtnws.be/p.Gvo0EdGOe",
-   "snippet": "President Donald Trump zal zijn veto niet stellen tegen de nieuwe wet in de VS die de export van chips naar andere landen moeilijker maakt. Dat heeft hij gemeld, hoewel hij zijn bedenkingen heeft over de tekst die tot represailles van China kan leiden.",
-   "datum": 1798141961000
+   "titel": "AI-agents van OpenAI trouwen met elkaar in zelfgebouwde virtuele wereld, maar medewerker blijkt belangrijke rol te spelen",
+   "link": "https://vrtnws.be/p.vLlmmYaLl",
+   "snippet": "AI-bedrijf OpenAI heeft beelden vrijgegeven van een virtueel groepshuwelijk tussen AI-agents. Tijdens een experiment begonnen die gedichten en muziek te schrijven en organiseerden ze zelfs een bruiloft. Al blijkt er wel sprake van menselijke tussenkomst: een medewerker moedigde de activiteiten aan en omzeilde versch…",
+   "datum": 1798219241000
+  },
+  {
+   "id": "tijd-ond-1ikefe2",
+   "sourceId": "tijd-ond",
+   "titel": "Belgische reders vrezen uittocht na Vlaamse besparing op zeevarenden",
+   "link": "https://www.tijd.be/r/t/1/id/10710681",
+   "snippet": "De afschaffing van de Vlaamse loonkostensteun voor zeevarenden bedreigt volgens een nieuwe studie vooral de werkgelegenheid aan wal. De Belgische baggerreus DEME spreekt van een drama.",
+   "datum": 1798216691000
+  },
+  {
+   "id": "tijd-ond-1ikefd7",
+   "sourceId": "tijd-ond",
+   "titel": "Een opera, een dochter en 44 kussen: OpenAI reconstrueert bizarre bruiloft van AI-agents",
+   "link": "https://www.tijd.be/r/t/1/id/10710673",
+   "snippet": "Een groepshuwelijk, een Chinese opera, jaloerse episodes en zelfs de geboorte van een dochter. In een lijvig onderzoeksrapport onthult ChatGPT-maker OpenAI hoe 17 AI-agenten onverwacht een eigen leven gingen leiden.",
+   "datum": 1798215286000
+  },
+  {
+   "id": "euronews-1cu2p1k",
+   "sourceId": "euronews",
+   "titel": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+   "link": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "snippet": "Home delivery companies have warned customers and businesses of possible disruption to services due to the 25 December strike, which the union plans to repeat at New Year.",
+   "datum": 1798213609000
+  },
+  {
+   "id": "nyt-fj9t97",
+   "sourceId": "nyt",
+   "titel": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "snippet": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+   "datum": 1798212872000
+  },
+  {
+   "id": "bbc-187pn4f",
+   "sourceId": "bbc",
+   "titel": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "datum": 1798207280000
+  },
+  {
+   "id": "nyt-16lsdpi",
+   "sourceId": "nyt",
+   "titel": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+   "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "snippet": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+   "datum": 1798192854000
+  },
+  {
+   "id": "scmp-uzmrbr",
+   "sourceId": "scmp",
+   "titel": "Repair and insurance obstacles challenge Chinese EV makers overseas",
+   "link": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
+   "snippet": "Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had helped Chinese c…",
+   "datum": 1798185611000
+  },
+  {
+   "id": "lecho-123iwmi",
+   "sourceId": "lecho",
+   "titel": "En 2027, un premier vaccin personnalisé contre le cancer",
+   "link": "https://www.lecho.be/r/t/1/id/10710591",
+   "snippet": "Le vaccin anticancéreux personnalisé de Moderna, qui va bénéficier d’un examen prioritaire de la part de la FDA, va être autorisé d’ici à la fin du premier semestre prochain. Une première qui devrait ouvrir la voie à d’autres avancées.",
+   "datum": 1798159074000
+  },
+  {
+   "id": "nyt-1xla01d",
+   "sourceId": "nyt",
+   "titel": "U.S. and China Extend Trade Truce to July",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "snippet": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+   "datum": 1798140775000
+  },
+  {
+   "id": "bbc-i40vif",
+   "sourceId": "bbc",
+   "titel": "Demand for cash jumps in Canada after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "datum": 1798139787000
   },
   {
    "id": "nyt-rhefwe",
@@ -289,226 +378,72 @@
    "datum": 1798139386000
   },
   {
-   "id": "lecho-123ixd2",
-   "sourceId": "lecho",
-   "titel": "Proximus appelle à la vigilance après un incident de sécurité sur son site internet",
-   "link": "https://www.lecho.be/r/t/1/id/10710650",
-   "snippet": "Un incident de cybersécurité a visé le site internet de Proximus. Le problème a été résolu le jour même. Aucune démarche n’est attendue des clients, mais l’opérateur les invite à rester vigilants face aux tentatives de phishing.",
-   "datum": 1798133569000
-  },
-  {
-   "id": "bbc-x641iz",
-   "sourceId": "bbc",
-   "titel": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "datum": 1798130454000
-  },
-  {
-   "id": "lecho-123ixac",
-   "sourceId": "lecho",
-   "titel": "Sofina investit dans Bounce, spécialiste indien des scooters électriques",
-   "link": "https://www.lecho.be/r/t/1/id/10710621",
-   "snippet": "Le holding belge Sofina est le principal investisseur de la levée de fonds de Bounce, fournisseur indien de deux-roues électriques. C’est son deuxième investissement de la semaine et, déjà, sa deuxième opération en Inde.",
-   "datum": 1798130298000
-  },
-  {
-   "id": "tijd-ond-1ikef9p",
-   "sourceId": "tijd-ond",
-   "titel": "Meta moet verkoop van smartbrillen in Nederland stoppen na privacyvonnis",
-   "link": "https://www.tijd.be/r/t/1/id/10710639",
-   "snippet": "Meta moet de verkoop van zijn slimme brillen in Nederland per direct stopzetten. Volgens een rechtbank beschermt het Amerikaanse techbedrijf onvoldoende de privacy van omstanders tegen geheime opnames.",
-   "datum": 1798127745000
-  },
-  {
-   "id": "bbc-1r2muz7",
-   "sourceId": "bbc",
-   "titel": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "snippet": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-   "datum": 1798126086000
-  },
-  {
-   "id": "bbc-knlih",
-   "sourceId": "bbc",
-   "titel": "Giant airship company goes into administration",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "snippet": "The company says it has been unable to secure the necessary funding to take it into production.",
-   "datum": 1798119268000
-  },
-  {
-   "id": "euronews-1pkb3qc",
-   "sourceId": "euronews",
-   "titel": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-   "link": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-   "snippet": "The company's CEO says it has slowed its capability improvements to focus on security.",
-   "datum": 1798113360000
-  },
-  {
-   "id": "tijd-ond-1ikeejw",
-   "sourceId": "tijd-ond",
-   "titel": "Nissan hernieuwt vrijage met Honda door acute geldnood",
-   "link": "https://www.tijd.be/r/t/1/id/10710584",
-   "snippet": "De nooddruftige Japanse autobouwer Nissan heeft opnieuw toenadering gezocht met rivaal Honda om een fusie of overname te onderzoeken. Acute geldzorgen maken dat het zelfstandig voortbestaan van Nissan op het spel staat.",
-   "datum": 1798113183000
-  },
-  {
-   "id": "techcabal-10p3o5f",
-   "sourceId": "techcabal",
-   "titel": "South African AI startup takes its accounting tool to Canada",
-   "link": "https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/",
-   "snippet": "South African AI startup CA Assistant is entering Canada with a specialised accounting research platform designed to help accountants tackle complex technical questions that general-purpose AI tools often miss.",
-   "datum": 1798112302000
-  },
-  {
-   "id": "lecho-123iwlr",
-   "sourceId": "lecho",
-   "titel": "Rachat d’Imperial Brands: un deal historique dans le tabac qui pourrait peser jusqu’en Belgique",
-   "link": "https://www.lecho.be/r/t/1/id/10710587",
-   "snippet": "Altria et Japan Tobacco sont sur le point de racheter Imperial Brands pour 36 milliards d’euros. Ce deal historique dans l’industrie du tabac pourrait avoir des conséquences en Belgique pour plusieurs raisons.",
-   "datum": 1798109110000
-  },
-  {
-   "id": "tijd-ond-1ikeejt",
-   "sourceId": "tijd-ond",
-   "titel": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
-   "link": "https://www.tijd.be/r/t/1/id/10710581",
-   "snippet": "De Belgische holding Sofina is de grootste investeerder bij een kapitaalronde van Bounce, een Indiase aanbieder van elektrische tweewielers. Het is de tweede investering van de Boël-holding deze week en de tweede in India.",
-   "datum": 1798105167000
-  },
-  {
-   "id": "lecho-123iwkp",
-   "sourceId": "lecho",
-   "titel": "OpenAI relance son modèle dont les agents IA ont décidé de poursuivre leurs propres objectifs et en révèle les causes",
-   "link": "https://www.lecho.be/r/t/1/id/10710572",
-   "snippet": "OpenAI a annoncé mercredi reprendre les essais de son modèle d’agents IA, après qu’un employé a contourné les garde-fous et permis aux agents de développer leur propre univers virtuel.",
-   "datum": 1798104640000
-  },
-  {
-   "id": "techcabal-1nbcng",
-   "sourceId": "techcabal",
-   "titel": "Death by a thousand rules",
-   "link": "https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/",
-   "snippet": "The era of \"move first, get licensed later\" in African tech is over. In 2026, regulators across Nigeria, Kenya, and South Africa rolled out a wave of narrow but binding rules—from strict stablecoin capital and reserve ratios to mandatory crypto tax portals, digital services VAT, and microfinance licence revocations—…",
-   "datum": 1798104107000
-  },
-  {
-   "id": "tijd-ond-1ikeei2",
-   "sourceId": "tijd-ond",
-   "titel": "Vijfde keer goede keer voor tabaksdeal van 35 miljard euro",
-   "link": "https://www.tijd.be/r/t/1/id/10710564",
-   "snippet": "De vijfde poging om Imperial Brands – het tabaksbedrijf achter onder meer Gauloises en Rizla – over te nemen, lijkt de goede te worden voor de sectorgenoten Altria en Japan Tobacco.",
-   "datum": 1798100848000
-  },
-  {
-   "id": "tijd-ond-1ikeeh8",
-   "sourceId": "tijd-ond",
-   "titel": "OpenAI-topman pleit voor Amerikaans agentschap om AI te reguleren",
-   "link": "https://www.tijd.be/r/t/1/id/10710557",
-   "snippet": "Sam Altman, de topman van OpenAI, pleit op X voor de oprichting van een Amerikaans federaal agentschap dat artificiële intelligentie reguleert.",
-   "datum": 1798097181000
-  },
-  {
-   "id": "guardian-zt2z1g",
-   "sourceId": "guardian",
-   "titel": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-   "snippet": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell…",
-   "datum": 1798095655000
-  },
-  {
-   "id": "scmp-1xp4vtu",
-   "sourceId": "scmp",
-   "titel": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
-   "link": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
-   "snippet": "Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country’s vast charging infrastructure network. The rising penetration of battery-powered vehicles, known as BEVs, reflects China’s leading position in the race towards e-mobi…",
-   "datum": 1798092009000
+   "id": "nyt-ayh9tq",
+   "sourceId": "nyt",
+   "titel": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "snippet": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "datum": 1798133695000
   }
  ],
  "gezienIds": [
+  "lecho-123ivmu",
+  "scmp-1lhxxzy",
+  "tijd-ond-1ijvyj2",
+  "vrt-rt4fqn",
+  "tijd-ond-1ikeei4",
+  "scmp-1jogj6i",
+  "nyt-1yohd1t",
+  "vrt-1rz16r6",
+  "vrt-yrt1o7",
+  "nyt-htwjx2",
+  "vrt-x9cp29",
+  "tijd-ond-1ikedmy",
+  "vrt-1qr4o71",
+  "vrt-xhdrw8",
+  "tijd-ond-1ikeekw",
+  "vrt-q9advk",
+  "vrt-urlmyg",
+  "lecho-123ixfz",
+  "tijd-ond-1ikefe2",
+  "euronews-d8m6vi",
+  "vrt-16lytrz",
+  "tijd-ond-1ikefd7",
+  "vrt-1e9k9yv",
+  "vrt-1tzq3nx",
+  "euronews-1cu2p1k",
+  "tijd-ond-1ikeek0",
+  "nyt-fj9t97",
+  "vrt-1sb33xm",
+  "bbc-187pn4f",
+  "tijd-ond-1ikefdb",
+  "nyt-1bytvfk",
+  "tijd-ond-1ikefd6",
+  "nyt-1oebxy6",
+  "nyt-16lsdpi",
+  "nyt-152knjx",
+  "mittr-ks0jx3",
+  "tijd-ond-1ikefbj",
+  "bbc-1ug1m1d",
+  "scmp-uzmrbr",
+  "bbc-6e2fdx",
+  "scmp-uqtvm1",
+  "lecho-123it3a",
+  "scmp-5x2w48",
+  "lecho-122zpri",
   "scmp-1dax3zv",
   "lecho-123iwjv",
   "lecho-123iwmi",
   "scmp-1yp1gmw",
-  "bbc-1ug1m1d",
   "nyt-1utwo8o",
-  "vrt-ukezb",
-  "tijd-ond-1ikefbb",
-  "vrt-1lvs0lx",
-  "vrt-1mprnmj",
-  "vrt-5o0jza",
-  "vrt-1ecdp8o",
   "nyt-1xla01d",
-  "vrt-pcumsp",
   "bbc-i40vif",
-  "vrt-c8i8q2",
   "nyt-1j0pz73",
   "nyt-rhefwe",
-  "vrt-172006g",
   "nyt-ayh9tq",
   "lecho-123ixd2",
   "euronews-1k0i53u",
-  "vrt-8qpj5p",
-  "vrt-keabl2",
-  "vrt-1ty8nmh",
-  "nyt-oygfhq",
   "bbc-x641iz",
-  "lecho-123ixac",
-  "vrt-arjdca",
-  "tijd-ond-1ikef9p",
-  "bbc-x8hudn",
-  "bbc-1r2muz7",
-  "euronews-rb5h06",
-  "euronews-i3amxv",
-  "nyt-1h4xmkf",
-  "bbc-f4futy",
-  "bbc-knlih",
-  "nyt-158b8nm",
-  "euronews-1pkb3qc",
-  "tijd-ond-1ikeejw",
-  "scmp-1x7ksai",
-  "techcabal-10p3o5f",
-  "lecho-123ix8k",
-  "tijd-ond-1ikeek0",
-  "nyt-1wezkmq",
-  "lecho-123iwlr",
-  "nyt-1eai98i",
-  "bbc-1d3ung2",
-  "nyt-hgspq0",
-  "scmp-4abuut",
-  "mittr-dim32x",
-  "techcabal-5tvs0d",
-  "tijd-ond-1ikeejt",
-  "lecho-123iwkp",
-  "techcabal-1nbcng",
-  "lecho-123iwjq",
-  "scmp-1lu3h98",
-  "tijd-ond-1ikeei2",
-  "scmp-voo8x9",
-  "bbc-151plld",
-  "euronews-1ekt3du",
-  "tijd-ond-1ikeeh8",
-  "guardian-zt2z1g",
-  "ecb-1yxmjpg",
-  "bbc-1omxos5",
-  "scmp-1xp4vtu",
-  "techcabal-zm6vzn",
-  "sifted-1w25v0m",
-  "sifted-1o1alll",
-  "scmp-1jeht47",
-  "lecho-1230aso",
-  "tijd-ond-1ijvtl7",
-  "bbc-awkmyf",
-  "scmp-jy62gw",
-  "scmp-1lyrywc",
-  "nyt-18mv4l",
-  "scmp-btxqq7",
-  "scmp-ggncgt",
-  "lecho-123iwi3",
-  "tijd-ond-1ikeega",
-  "tijd-ond-1ikeefe",
-  "mittr-1dxuz8l",
-  "mittr-15aduyg",
-  "mittr-908z43"
+  "lecho-123ixac"
  ]
 }
