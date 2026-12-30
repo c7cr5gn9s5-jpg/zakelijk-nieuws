@@ -1,293 +1,408 @@
 {
- "gemaaktOp": 1798522664121,
+ "gemaaktOp": 1798605393357,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-tijd-ond-1ikeg9b",
-   "titel": "Belgische banken schakelen diensten uit wegens mogelijke cyberdreiging",
+   "id": "s0-bbc-1pw5hld",
+   "titel": "Hackers stelen broncode van Gemini-modellen bij Google",
+   "categorie": "tech",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "Hackers hebben tijdens de kerstdagen broncode buitgemaakt achter modellen van Gemini, de chatbot van Google. Google meldt dat zelf in een officieel document bij de Amerikaanse beurswaakhond. Volgens de BBC past de inbraak in een golf van cyberaanvallen die in verband wordt gebracht met de opkomst van nieuwe, geavanceerde AI-systemen.",
+   "waaromBelangrijk": "Broncode van AI-modellen is een van de waardevolste bezittingen van een techbedrijf. Als zelfs een bedrijf met de middelen van Google ze niet kan afschermen, kan dat het vertrouwen in de hele sector raken.",
+   "impactVoorJou": "Als je later een bedrijf op software of AI bouwt, is je code mogelijk je belangrijkste bezit. Klanten en investeerders zouden dan sneller kunnen vragen hoe je die beschermt. Het is ook een reden om niet al je processen van één AI-leverancier te laten afhangen.",
+   "kansen": [
+    "Betaalbare beveiliging van broncode en AI-modellen voor kleine softwarebedrijven die geen eigen beveiligingsteam hebben.",
+    "Een dienst die start-ups helpt om hun beveiliging aantoonbaar te maken voor klanten en investeerders."
+   ],
+   "kanttekening": "De artikels zeggen niet wie erachter zit, hoeveel code precies gestolen is en of er gegevens van gebruikers bij betrokken zijn.",
+   "itemIds": [
+    "bbc-1pw5hld",
+    "tijd-ond-1ikeh3n"
+   ]
+  },
+  {
+   "id": "s1-nyt-17g9cyi",
+   "titel": "Amerikaanse aanval op Cuba verstoort vliegverkeer en bedreigt olieroute",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "De Verenigde Staten voerden maandag luchtaanvallen uit op de Cubaanse hoofdstad, met een marinewerf en een militaire installatie als doelwit. American Airlines schrapt zijn vluchten naar Cuba tot minstens 2 januari, na een verbod van de Amerikaanse luchtvaartautoriteit. Ook Air China annuleert vluchten. Volgens analisten in The New York Times kunnen de spanningen de verzekerings- en vrachtkosten verhogen, omdat een groot deel van de Amerikaanse energietransporten langs de wateren rond Cuba gaat.",
+   "waaromBelangrijk": "Een conflict op een drukke vaarroute werkt vaak door in de prijs van transport en energie, ook ver van de plaats zelf. Hogere verzekeringspremies zijn daarbij dikwijls het eerste signaal.",
+   "impactVoorJou": "Europa koopt ook Amerikaans gas, dus duurder transport zou je op termijn in energieprijzen kunnen merken. Voor een ondernemer toont dit hoe snel een geopolitiek risico een kostenpost kan worden. Wie invoert of uitvoert, houdt daar best vooraf rekening mee.",
+   "kansen": [
+    "Een eenvoudig hulpmiddel dat kleine invoerders waarschuwt welke van hun leveringen door een conflict duurder of trager kunnen worden."
+   ],
+   "kanttekening": "De hogere vracht- en verzekeringskosten zijn een verwachting van analisten, geen vastgesteld feit. Alleen The New York Times brengt dat onderdeel.",
+   "itemIds": [
+    "nyt-17g9cyi",
+    "scmp-1ltrmjt",
+    "cnbc-j30qct",
+    "scmp-pk1on8"
+   ]
+  },
+  {
+   "id": "s2-tijd-ond-1ikeh0x",
+   "titel": "Ook NIBC gaat deels offline uit vrees voor cyberaanvallen",
+   "categorie": "tech",
+   "regio": "belgie",
+   "belang": "hoog",
+   "watGebeurt": "De Nederlandse bank NIBC, die ook in België spaarrekeningen aanbiedt, ging dinsdag gedeeltelijk offline om mogelijke cyberaanvallen te voorkomen. De sites en apps van Degroof Petercam en Bank Nagelmackers waren dinsdag nog altijd onbereikbaar. Beobank schortte eerder zijn instantbetalingen op, overschrijvingen die meteen aankomen.",
+   "waaromBelangrijk": "Banken kiezen er zelf voor om diensten uit te zetten, nog voor er een aanval bekend is. Dat wijst erop dat ze het risico ernstig nemen, en het treft klanten rechtstreeks.",
+   "impactVoorJou": "Heb je een rekening bij een van deze banken, dan kan je er tijdelijk minder mee doen. Voor een ondernemer is dit een argument om niet al het geld bij één bank of betaaldienst te houden. Een uitval van enkele dagen kan voor een klein bedrijf al volstaan om facturen te laat te betalen.",
+   "kansen": [
+    "Een reserveoplossing waarmee kmo's betalingen kunnen blijven doen en ontvangen als hun bank uitvalt.",
+    "Hulp voor kleinere financiële instellingen bij het testen van hun systemen, zodat ze niet volledig offline hoeven te gaan."
+   ],
+   "kanttekening": "Het gaat om voorzorgsmaatregelen. De artikels melden geen geslaagde aanval op deze banken en leggen niet uit waaruit de dreiging precies bestaat.",
+   "itemIds": [
+    "tijd-ond-1ikeh0x",
+    "lecho-123iyxz",
+    "tijd-ond-1ikeg9b"
+   ]
+  },
+  {
+   "id": "s3-tijd-ond-1ikeh1n",
+   "titel": "Liberty Global verkoopt meerderheid van netwerkbedrijf Wyre voor 711 miljoen euro",
    "categorie": "economie",
    "regio": "belgie",
    "belang": "hoog",
-   "watGebeurt": "Degroof Petercam, een private bank en vermogensbeheerder, heeft zijn site en app tijdelijk uitgeschakeld om zich te wapenen tegen een mogelijke cyberdreiging. Bank Nagelmackers deed hetzelfde. Beobank pauzeert voorlopig de instantbetalingen. Volgens De Tijd wordt het rijtje banken dat maatregelen neemt steeds langer.",
-   "waaromBelangrijk": "Banken die uit voorzorg offline gaan, tonen hoe zwaar ze het risico inschatten. Het laat ook zien dat digitale dienstverlening kwetsbaar kan zijn, zelfs zonder dat er een aanval bevestigd is.",
-   "impactVoorJou": "Als ondernemer zou je tijdelijk niet aan je rekening of betalingen kunnen. Een tweede bankrekening en een kleine buffer kunnen dan het verschil maken. Voor een fintech kan aantoonbare veiligheid een belangrijk verkoopargument worden.",
+   "watGebeurt": "Liberty Global, het moederbedrijf van Telenet, verkoopt een meerderheidsbelang in het Vlaamse netwerkbedrijf Wyre aan de investeringsgroep Ardian. De prijs is 711 miljoen euro. Fluvius, dat ook interesse had in een verkoop, blijft voorlopig aandeelhouder.",
+   "waaromBelangrijk": "Netwerken leveren doorgaans stabiele inkomsten op over een lange periode. Daarom zijn ze gewild bij investeringsgroepen, terwijl telecombedrijven met de opbrengst geld kunnen vrijmaken.",
+   "impactVoorJou": "Als klant merk je hier op korte termijn waarschijnlijk weinig van. Het is wel een helder voorbeeld van een bedrijf dat zijn infrastructuur losmaakt van de diensten die erop draaien. Die opsplitsing kom je ook tegen bij energie, laadpalen en datacenters.",
    "kansen": [
-    "Een noodplan als dienst voor kmo's: wat doe je als je bank, betaalterminal of boekhoudpakket een dag uitvalt?",
-    "Een overzicht in real time van storingen en voorzorgsmaatregelen bij financiële diensten, met meldingen voor bedrijven."
+    "Diensten bouwen bovenop een netwerk dat voor meerdere aanbieders openstaat, bijvoorbeeld internet op maat van kleine bedrijven."
    ],
-   "kanttekening": "Het gaat om voorzorgsmaatregelen. De aangeleverde teksten zeggen niet waar de dreiging vandaan komt en melden bij deze banken geen geslaagde aanval.",
+   "kanttekening": "Dit steunt op één bron. Hoe groot het verkochte belang precies is en wanneer de verkoop rond is, staat niet in de aangeleverde informatie.",
    "itemIds": [
-    "tijd-ond-1ikeg9b",
-    "lecho-123iyxz"
+    "tijd-ond-1ikeh1n"
    ]
   },
   {
-   "id": "s1-scmp-11ah386",
-   "titel": "Chinese bedrijven halen computers offline na golf van aanvallen op bankbetalingen",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "In heel China werden boekhouders dit weekend naar kantoor geroepen om hun computers van het internet los te koppelen. Dat was een voorzorg tegen een nieuwe golf van cyberaanvallen op de Chinese financiële systemen. Volgens de South China Morning Post maken de aanvallers gebruik van AI.",
-   "waaromBelangrijk": "De koppeling tussen een bedrijf en zijn bank is een aantrekkelijk doelwit, omdat er rechtstreeks geld langs gaat. Als AI aanvallen goedkoper maakt, kunnen ook kleinere bedrijven vaker in het vizier komen.",
-   "impactVoorJou": "Betalingen zijn vaak het zwakste punt van een klein bedrijf, omdat één persoon ze goedkeurt. Een tweede goedkeuring via een ander toestel zou al veel kunnen opvangen. Dit is ook een signaal dat beveiliging van financiële afdelingen een groeimarkt kan zijn.",
-   "kansen": [
-    "Een eenvoudige beveiligingslaag tussen boekhoudsoftware en bank die afwijkende betalingen tegenhoudt.",
-    "Training voor boekhouders en financiële teams met nagebootste AI-aanvallen."
-   ],
-   "kanttekening": "Dit steunt op één bron en een ingekorte tekst. Hoeveel bedrijven getroffen zijn en hoe groot de schade is, staat er niet in.",
-   "itemIds": [
-    "scmp-11ah386"
-   ]
-  },
-  {
-   "id": "s2-euronews-xleybb",
-   "titel": "Singapore klaagt Megaspeed aan voor vermeende illegale doorvoer van Nvidia-chips",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "Singapore heeft Megaspeed International maandag aangeklaagd voor de vermeende illegale overdracht van dure servers met AI-chips van Nvidia. Het bedrijf staat ook centraal in een Amerikaans onderzoek. Volgens de BBC is Singapore het eerste land dat Megaspeed aanklaagt. De New York Times schrijft dat de stadstaat onder druk staat om te tonen dat hij geen doorgeefluik is voor technologie die Washington uit China wil houden.",
-   "waaromBelangrijk": "Handelsregels voor chips worden pas echt voelbaar als landen ze ook afdwingen. Dat kan tussenhandelaars en datacenters voorzichtiger maken.",
-   "impactVoorJou": "Voor een kleine onderneming is de directe impact wellicht beperkt. Werk je later met gevoelige hardware, dan zou je moeten kunnen aantonen waar die vandaan komt en waar die naartoe gaat. Het is ook een goed voorbeeld van hoe geopolitiek een gewone handelsketen kan veranderen.",
-   "kansen": [
-    "Software die herkomst en eindbestemming van gevoelige hardware vastlegt.",
-    "Betaalbare controle van klanten en tussenpersonen voor kleinere exporteurs."
-   ],
-   "kanttekening": "Het gaat om beschuldigingen, niet om een veroordeling.",
-   "itemIds": [
-    "euronews-xleybb",
-    "nyt-vkyab8",
-    "bbc-18cn9d6"
-   ]
-  },
-  {
-   "id": "s3-bbc-qyd6dj",
-   "titel": "Trump tekent wet over chipexport niet, maar houdt ze ook niet tegen",
+   "id": "s4-scmp-i5tolb",
+   "titel": "China geeft wie voor het eerst een elektrische auto koopt tot 12 procent korting",
    "categorie": "beleid",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "Donald Trump zal de wet die de export van Amerikaanse AI-chips streng beperkt niet ondertekenen. Hij laat ze wel doorgaan zonder zijn handtekening. Volgens hem schaadt de wet de relatie met China. Republikeinen en Democraten steunden ze unaniem, en naar verwachting treedt ze snel in werking.",
-   "waaromBelangrijk": "Exportregels bepalen mee wie aan krachtige rekenkracht raakt. Dat kan de prijs van AI beïnvloeden en China aansporen om sneller eigen chips te maken.",
-   "impactVoorJou": "Bouw je iets op AI, dan zou je best niet van één chip- of cloudleverancier afhangen. Een Chinese reactie kan ook gevolgen hebben voor onderdelen en grondstoffen die Europese bedrijven gebruiken. Volg vooral wanneer de regels echt ingaan.",
+   "watGebeurt": "China breidt zijn subsidies voor autoaankopen uit om de zwakke automarkt nieuw leven in te blazen. Wie voor het eerst een elektrische auto koopt, krijgt 12 procent korting, tot 20.000 yuan (2.980 dollar) per wagen. De Nationale Commissie voor Ontwikkeling en Hervorming en het ministerie van Financiën maakten dat dinsdag bekend.",
+   "waaromBelangrijk": "De steun toont dat de vraag in de Chinese automarkt niet vanzelf aantrekt. Als de binnenlandse verkoop zwak blijft, kunnen Chinese merken harder inzetten op uitvoer, ook naar Europa.",
+   "impactVoorJou": "De korting geldt voor kopers in China, dus je merkt er zelf niets rechtstreeks van. Onrechtstreeks kan de Chinese markt wel mee bepalen hoe scherp de prijzen van elektrische auto's hier worden. De keuze voor nieuwe kopers is ook leerzaam: subsidie werkt mogelijk het best bij mensen die anders niet zouden kopen.",
    "kansen": [
-    "Hulpmiddelen om AI-toepassingen vlot tussen verschillende chips en clouds te verhuizen.",
-    "Diensten die AI-modellen zuiniger maken, zodat ze op eenvoudigere hardware draaien."
+    "Onafhankelijke keuring en herstelling van batterijen, nu er meer elektrische auto's op de tweedehandsmarkt kunnen komen."
    ],
-   "kanttekening": "De Tijd waarschuwt dat Chinese vergelding dreigt, maar dat is nog geen feit. De precieze limieten staan niet in de aangeleverde teksten.",
+   "kanttekening": "Dit steunt op één bron. Of de maatregel de verkoop echt zal aanzwengelen, moet nog blijken.",
    "itemIds": [
-    "bbc-qyd6dj",
-    "tijd-ond-1ikeg2y",
-    "lecho-123iy7b"
+    "scmp-i5tolb"
    ]
   },
   {
-   "id": "s4-row-mxjpc5",
-   "titel": "Chinese speelgoed- en textielbedrijven steken zich in de schulden voor AI-datacenters",
-   "categorie": "economie",
+   "id": "s5-nyt-1cieaa1",
+   "titel": "Interne documenten tonen hoe Megaspeed Nvidia-chips naar China sluisde",
+   "categorie": "tech",
    "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "De bouw van AI-datacenters in China trekt ook bedrijven aan die niets met technologie te maken hebben, van speelgoed tot textiel. Nu de economie vertraagt, gaan ze zware schulden aan om mee te doen. Volgens Rest of World dreigen daardoor verspild kapitaal en ongebruikte capaciteit.",
-   "waaromBelangrijk": "Als bedrijven zonder ervaring met geleend geld in een hype stappen, kan dat op overcapaciteit wijzen. Dan zouden prijzen kunnen dalen en leningen in de problemen kunnen komen.",
-   "impactVoorJou": "Dit is een nuttige les: een groeiende markt is niet vanzelf een goede markt voor jou. Vraag je af welk voordeel je echt hebt. Overcapaciteit kan wel gunstig zijn voor wie rekenkracht koopt in plaats van verkoopt.",
+   "belang": "middel",
+   "watGebeurt": "The New York Times beschrijft op basis van interne documenten hoe het weinig bekende Singaporese bedrijf Megaspeed een doorgeefluik werd voor Amerikaanse AI-chips naar China. Bestuurder Alice Huang speelde daarin volgens de krant een hoofdrol, met hulp van anderen.",
+   "waaromBelangrijk": "Washington wil geavanceerde chips uit Chinese handen houden. Dit verhaal laat zien hoe moeilijk dat kan zijn als de handel via tussenbedrijven in andere landen loopt.",
+   "impactVoorJou": "Als je later technologie verkoopt, volstaat het mogelijk niet om je rechtstreekse klant te kennen. Je zou ook moeten weten waar je product uiteindelijk belandt. Strengere controles kunnen extra papierwerk betekenen, ook voor Europese bedrijven.",
    "kansen": [
-    "Een marktplaats die ongebruikte rekenkracht bundelt en per uur doorverkoopt.",
-    "Onafhankelijke doorlichting van datacenterprojecten voor banken en investeerders."
+    "Software die voor kleinere exporteurs nagaat wie de echte eindgebruiker is en of een levering onder exportregels valt."
    ],
-   "kanttekening": "Het risico op verspilling is een inschatting van één bron, geen vastgestelde uitkomst.",
+   "kanttekening": "Dit is onderzoek van één krant op basis van interne documenten. Een reactie van het bedrijf staat niet in de aangeleverde samenvatting.",
    "itemIds": [
-    "row-mxjpc5"
+    "nyt-1cieaa1"
    ]
   },
   {
-   "id": "s5-techcabal-1wjc83z",
-   "titel": "Nigeriaanse datacenters bundelen krachten voor deadline rond lokale betaaldata",
+   "id": "s6-lecho-123iyzw",
+   "titel": "Onderzoekers getuigen in proces over losse veiligheidsregels bij AI-bedrijven",
    "categorie": "beleid",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Vijftien grote datacenter- en cloudbedrijven in Nigeria hebben de Nigeria Digital Infrastructure Coalition opgericht. Ze willen financiële instellingen helpen om betaaldata tegen 1 januari 2027 in eigen land onder te brengen, zoals de centrale bank eist. De groep wil banken geruststellen over de lokale capaciteit en hen begeleiden bij de verhuizing.",
-   "waaromBelangrijk": "Eén regel van een toezichthouder kan een hele lokale markt doen ontstaan. Ook elders willen overheden meer greep op waar gevoelige data staan.",
-   "impactVoorJou": "Let op nieuwe regels met een harde deadline: daar ontstaat vaak dringende vraag. Ook in Europa zou de vraag naar lokale opslag verder kunnen groeien. Opvallend is dat concurrenten hier samenwerken om vertrouwen te winnen.",
+   "watGebeurt": "Zeven onderzoekers hebben belastende getuigenissen afgelegd over de praktijken van grote AI-bedrijven. Dat gebeurde in een proces dat vier Amerikaanse staten hebben aangespannen. OpenAI en Anthropic zouden hun veiligheidseisen versoepeld hebben om nieuwe modellen sneller op de markt te brengen.",
+   "waaromBelangrijk": "Als rechters zich over deze praktijken uitspreken, kan dat bepalen hoeveel zorg een AI-bedrijf moet besteden aan veiligheid voor het iets lanceert. Zo kunnen regels ontstaan via de rechtbank in plaats van via het parlement.",
+   "impactVoorJou": "Gebruik je AI in je eigen product, dan kan de vraag wie aansprakelijk is voor fouten ook bij jou terechtkomen. Het kan lonen om van bij het begin bij te houden hoe je iets getest hebt. Dat is later moeilijk te reconstrueren.",
    "kansen": [
-    "Verhuisdiensten voor data van banken en fintechs die aan lokale opslagregels moeten voldoen.",
-    "Een hulpmiddel dat toont in welk land elke dataset van een bedrijf staat en welke regels gelden."
+    "Onafhankelijke tests van AI-toepassingen voor bedrijven die willen weten of een systeem veilig genoeg is voor hun klanten."
    ],
-   "kanttekening": "De coalitie heeft zelf belang bij de boodschap dat er genoeg capaciteit is. Of alle banken de deadline halen, is niet bekend.",
+   "kanttekening": "Het gaat om getuigenissen in een lopend proces, niet om een uitspraak. Dit steunt op één bron, en het antwoord van de bedrijven staat niet in de samenvatting.",
    "itemIds": [
-    "techcabal-1wjc83z"
+    "lecho-123iyzw"
    ]
   },
   {
-   "id": "s6-techcabal-194tnb3",
-   "titel": "MTN Nigeria betaalt tot 540 miljoen dollar voor spectrum van MAFAB",
+   "id": "s7-scmp-1e3qjd7",
+   "titel": "Booking.com stopt met hotelboekingen binnen China voor nieuwe Chinese klanten",
    "categorie": "tech",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "MTN Nigeria zegt dat het tot 754 miljard naira betaalt, zowat 540 miljoen dollar, voor de spectrumlicenties van MAFAB Communications. Spectrum zijn de radiofrequenties waarover mobiel verkeer loopt. Vijf jaar geleden wonnen beide bedrijven de eerste 5G-veiling van het land.",
-   "waaromBelangrijk": "Frequenties zijn schaars en dus een waardevol bezit. Als een grote speler die van een kleinere concurrent overneemt, kan zijn netwerk sterker worden, maar kan de concurrentie ook afnemen.",
-   "impactVoorJou": "De directe impact is klein. Beter mobiel internet in Nigeria zou wel ruimte kunnen geven aan digitale diensten in een grote markt. Het toont ook dat een licentie veel waard kan zijn.",
+   "watGebeurt": "Booking.com aanvaardt vanaf 1 januari geen boekingen meer voor verblijven op het Chinese vasteland van nieuwe klanten die daar wonen. Het bedrijf uit Amsterdam richt zich voortaan op grensoverschrijdende reizen. De lokale concurrentie op de Chinese markt is hevig.",
+   "waaromBelangrijk": "Zelfs een wereldspeler wint niet automatisch op een markt met sterke lokale platformen. Booking.com kiest voor het deel waar zijn internationale aanbod een voordeel kan zijn.",
+   "impactVoorJou": "Voor je eigen reizen verandert er waarschijnlijk niets. De les voor een ondernemer is dat stoppen met een deel van de markt een verstandige keuze kan zijn. Je houdt dan middelen over voor wat je beter doet dan anderen.",
    "kansen": [
-    "Mobiele diensten voor kleine Nigeriaanse handelaars die baat hebben bij sneller internet."
+    "Diensten voor Europese hotels en toeristische zaken die Chinese reizigers willen bereiken en ontvangen, van betaling tot communicatie."
    ],
-   "kanttekening": "Het bedrag is een maximum en komt van MTN Nigeria zelf. De tekst zegt niet of de toezichthouder de overname al goedkeurde.",
+   "kanttekening": "Dit steunt op één bron. De beperking geldt volgens het artikel voor nieuwe klanten.",
    "itemIds": [
-    "techcabal-194tnb3"
+    "scmp-1e3qjd7"
    ]
   },
   {
-   "id": "s7-scmp-1xat61c",
-   "titel": "BYD laat 3 miljoen auto's in China zelfstandig door stadsstraten navigeren",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "BYD biedt 3 miljoen Chinese klanten nieuwe rijsoftware aan. Daarmee kunnen hun auto's zelfstandig door stadsstraten navigeren. De grootste maker van elektrische auto's ter wereld wil zo de verkoop aanzwengelen.",
-   "waaromBelangrijk": "Een auto die na aankoop beter wordt via software, verandert waarop merken concurreren. Als zulke functies breed beschikbaar worden, kan de druk op Europese automerken toenemen.",
-   "impactVoorJou": "De les gaat verder dan auto's: updates kunnen een bestaand product opnieuw aantrekkelijk maken. Denk bij een eigen product na over wat je na de verkoop nog kunt toevoegen. In België zou je hier voorlopig weinig van merken.",
-   "kansen": [
-    "Onafhankelijke tests en uitleg over rijhulpsystemen voor kopers, leasebedrijven en verzekeraars.",
-    "Software waarmee makers van andere toestellen veilig updates op afstand versturen."
-   ],
-   "kanttekening": "De tekst zegt niet hoeveel toezicht de bestuurder nog moet houden. Zelfstandig navigeren betekent niet noodzakelijk volledig zelfrijdend.",
-   "itemIds": [
-    "scmp-1xat61c"
-   ]
-  },
-  {
-   "id": "s8-scmp-10wneq2",
-   "titel": "Chipontwerper Alkaidsemi verdubbelt bij beursdebuut in Hongkong",
+   "id": "s8-lecho-123iz1p",
+   "titel": "Zachte winter houdt Europa voorlopig uit een energiecrisis",
    "categorie": "economie",
-   "regio": "wereld",
+   "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Het aandeel van de Chinese chipontwerper Alkaidsemi opende dinsdag in Hongkong op 52,80 Hongkongse dollar, het dubbele van de uitgifteprijs. Het bedrijf ontwerpt chips maar maakt ze niet zelf. Kunlun New Energy, dat dezelfde dag naar de beurs trok, gaf zijn winst weer prijs.",
-   "waaromBelangrijk": "Beleggers tonen veel appetijt voor Chinese chipbedrijven. Zo kan Hongkong een belangrijke geldbron worden voor technologie die minder van de VS afhangt.",
-   "impactVoorJou": "Een verdubbeling op dag één klinkt goed, maar kan ook betekenen dat het bedrijf zijn aandelen te goedkoop verkocht. Dat is een nuttig inzicht voor wie ooit kapitaal ophaalt. Het verschil met Kunlun toont dat de sector veel kan uitmaken.",
-   "kansen": [],
-   "kanttekening": "Dit is een momentopname van de eerste handelsuren. Zulke koersen kunnen snel keren.",
-   "itemIds": [
-    "scmp-10wneq2"
-   ]
-  },
-  {
-   "id": "s9-crunchbase-1au9bbl",
-   "titel": "Startups braken in 2026 record na record",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Volgens Crunchbase News sneuvelden dit jaar tal van startuprecords, van de grootste beursgang tot de grootste financieringsronde. Voor het eerst kregen meerdere startups een waardering die maar een handvol beursgenoteerde bedrijven evenaart. De site zet 12 records op een rij.",
-   "waaromBelangrijk": "Recordbedragen zeggen vooral iets over de top van de markt. Als veel geld naar enkele reuzen gaat, kan het voor gewone starters even moeilijk blijven om kapitaal te vinden.",
-   "impactVoorJou": "Laat je niet verblinden door de grootste rondes. Voor een eerste bedrijf zijn betalende klanten mogelijk een betere maatstaf dan een hoge waardering. In gesprekken kan het onderscheid tussen de top en de rest je analyse sterker maken.",
+   "watGebeurt": "Europa komt de winter tot nu toe goed door dankzij hoge temperaturen, grote leveringen van Amerikaans vloeibaar gas en een zwakke vraag in Azië. De gasvoorraden zijn wel abnormaal laag. De gasmarkten blijven daardoor erg gevoelig, schrijft L'Echo.",
+   "waaromBelangrijk": "De rust hangt af van factoren die Europa niet zelf in de hand heeft: het weer, Amerikaanse leveringen en de Aziatische vraag. Met lage voorraden is er weinig buffer als een daarvan omslaat.",
+   "impactVoorJou": "Een koude periode zou de gasprijs snel kunnen doen stijgen, en dat kan je op je energiefactuur merken. Voor bedrijven met een hoog verbruik blijft energie een onzekere kost. Wie een zaak plant, rekent best ook een scenario met duurdere energie door.",
    "kansen": [
-    "Een vergelijkingsdienst die beginnende oprichters toont wat realistische bedragen en voorwaarden zijn in hun sector en land."
+    "Een dienst die het verbruik van kmo's automatisch verschuift naar goedkopere uren.",
+    "Eenvoudig energieadvies voor handelaars en horeca, betaald uit de gerealiseerde besparing."
    ],
-   "kanttekening": "De korte inhoud noemt geen bedrijven of bedragen.",
+   "kanttekening": "Dit steunt op één bron. Hoe het verder loopt, hangt sterk af van het weer.",
    "itemIds": [
-    "crunchbase-1au9bbl"
+    "lecho-123iz1p"
    ]
   },
   {
-   "id": "s10-economist-f9ocnd",
-   "titel": "AI-cv's duwen recruiters terug naar oude zoekmethodes",
-   "categorie": "tech",
-   "regio": "wereld",
+   "id": "s9-tijd-ond-1ikeh2k",
+   "titel": "Crelan en Europabank krijgen witwasboete van 1,3 miljoen euro",
+   "categorie": "beleid",
+   "regio": "belgie",
    "belang": "middel",
-   "watGebeurt": "Volgens The Economist keren recruiters door AI terug naar oudere manieren om talent te zoeken. Cv's die door bots gemaakt zijn, maken digitale sollicitaties minder waardevol.",
-   "waaromBelangrijk": "Als iedereen in enkele seconden een vlotte cv kan maken, zegt die cv minder over de kandidaat. Vertrouwen en bewijs van echt werk kunnen dan zwaarder doorwegen.",
-   "impactVoorJou": "Een netwerk en zichtbare projecten zouden meer kunnen opleveren dan nog een sollicitatie online. Als oprichter kun je bij je eerste aanwervingen beter een korte proefopdracht gebruiken dan alleen cv's. Hier wordt een probleem zichtbaar waar veel werkgevers last van kunnen hebben.",
+   "watGebeurt": "De bankgroep Crelan en haar kleinere dochter Europabank moeten samen een boete van 1,3 miljoen euro betalen. Volgens de Nationale Bank schoten beide jarenlang tekort bij het opsporen van verdachte transacties.",
+   "waaromBelangrijk": "Banken zijn verplicht om witwassen, het verbergen van de herkomst van crimineel geld, mee op te sporen. Een boete kan andere banken ertoe aanzetten om hun controles te verstrengen.",
+   "impactVoorJou": "Strengere controles kunnen betekenen dat je als starter meer vragen krijgt bij het openen van een zakelijke rekening. Zorg dan dat je duidelijk kan uitleggen waar je geld vandaan komt en wat je bedrijf doet. Voor gewone klanten lijkt de impact beperkt.",
    "kansen": [
-    "Een platform waar kandidaten vaardigheden aantonen met korte, gecontroleerde opdrachten.",
-    "Een aanbevelingssysteem voor kmo's dat het netwerk van eigen medewerkers benut."
+    "Betaalbare software waarmee kleinere banken verdachte transacties sneller en met minder vals alarm opsporen.",
+    "Een hulpmiddel dat starters helpt om hun dossier voor een zakelijke rekening in één keer goed in te dienen."
    ],
-   "kanttekening": "Alleen de kop en één zin zijn aangeleverd. Cijfers over hoe groot de verschuiving is, ontbreken.",
+   "kanttekening": "",
    "itemIds": [
-    "economist-f9ocnd"
+    "tijd-ond-1ikeh2k",
+    "lecho-123izt4"
    ]
   },
   {
-   "id": "s11-tijd-ond-1ikeg3x",
-   "titel": "Mistral bevestigt beveiligingsincident in november",
+   "id": "s10-eustartups-stct7r",
+   "titel": "Oprichter neemt met investeerders de controle over Otrium over",
    "categorie": "startups",
    "regio": "europa",
    "belang": "middel",
-   "watGebeurt": "Het Franse AI-bedrijf Mistral was in november het doelwit van een cyberaanval. Daarbij zijn volgens De Tijd inloggegevens gestolen. Het incident had ook gevolgen voor een aantal sandboxes, afgeschermde omgevingen binnen het bedrijf.",
-   "waaromBelangrijk": "AI-bedrijven beheren waardevolle modellen en data en zijn dus een logisch doelwit. Een incident bij een bekende Europese speler kan klanten strengere vragen doen stellen.",
-   "impactVoorJou": "Gebruik je AI-diensten in je bedrijf, geef ze dan niet meer toegang dan nodig. Als starter zou je best vooraf beslissen hoe je een incident aan klanten meldt. Snelle en open communicatie kan vertrouwen redden.",
+   "watGebeurt": "Otrium, een online mode-outlet uit Amsterdam, krijgt een nieuwe meerderheidsaandeelhouder. Het gaat om een consortium onder leiding van oprichter Milan Daniels en Martijn Hagman, co-CEO van Omoda Brand. Otrium helpt merken om onverkochte collecties te verkopen.",
+   "waaromBelangrijk": "Dat een oprichter opnieuw mee de controle neemt, is een minder bekend pad dan een verkoop aan een grote speler of een beursgang. Het kan een bedrijf ruimte geven om een andere koers te kiezen.",
+   "impactVoorJou": "Als je zelf een start-up opricht, geef je bij elke kapitaalronde een stuk controle weg. Dit verhaal toont dat die verdeling later weer kan veranderen. Het probleem achter Otrium, onverkochte voorraad, bestaat ook buiten de mode.",
    "kansen": [
-    "Beveiliging en toezicht voor afgeschermde omgevingen waarin AI-agenten taken uitvoeren.",
-    "Een kant-en-klaar draaiboek voor incidentmeldingen, gericht op jonge softwarebedrijven."
+    "Een outletplatform voor onverkochte voorraad in andere sectoren, zoals meubelen, sportmateriaal of bouwmateriaal.",
+    "Software die merken helpt om overschotten vroeger te voorspellen, zodat ze minder moeten afprijzen."
    ],
-   "kanttekening": "De bronnen omschrijven de sandboxes verschillend: De Tijd spreekt van testomgevingen voor nieuwe modellen, L'Echo van werkruimtes waarin AI-agenten draaien. Wie erachter zit, staat niet in de teksten.",
+   "kanttekening": "Dit steunt op één bron. De overname is afgesproken maar volgens het artikel nog niet afgerond, en een prijs staat niet in de samenvatting.",
    "itemIds": [
-    "tijd-ond-1ikeg3x",
-    "lecho-123iy7d"
+    "eustartups-stct7r"
    ]
   },
   {
-   "id": "s12-tijd-ond-1ikeg4u",
-   "titel": "Aanval op Blackboard toont hoe afhankelijk Vlaamse universiteiten zijn van één leverancier",
+   "id": "s11-techcabal-td0dzr",
+   "titel": "Keniaanse telecombedrijven verkopen meer internetcapaciteit aan buurlanden",
    "categorie": "tech",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "De digitale inbraak bij leerplatform Blackboard legt bloot hoe sommige Vlaamse universiteiten en hogescholen van één Amerikaans softwarebedrijf afhangen. Dat bedrijf maakte onlangs een doorstart na een faillissement. Het verloor ook honderden universiteiten aan de concurrentie.",
-   "waaromBelangrijk": "Wie van één leverancier afhangt, draagt ook diens financiële en technische problemen mee. Overstappen kan duur en traag zijn, waardoor klanten soms te lang blijven.",
-   "impactVoorJou": "Kijk bij belangrijke software niet alleen naar functies, maar ook naar de financiële gezondheid van de leverancier. Ontevreden klanten van een verzwakte marktspeler kunnen een opening zijn voor een nieuwkomer. Onderwijs kan wel een trage markt zijn om aan te verkopen.",
+   "watGebeurt": "Keniaanse telecombedrijven verkochten in het derde kwartaal van 2026 meer internetcapaciteit aan buurlanden. Dat gebeurde nadat Airtel Kenya en Telkom Kenya nieuwe verbindingen via onderzeese kabels in gebruik namen. In eigen land groeit de mobiele telefonie intussen trager.",
+   "waaromBelangrijk": "Kenia kan zo uitgroeien tot een doorvoerpunt voor internet in de regio. Voor de bedrijven kan de verkoop aan het buitenland de tragere groei thuis deels opvangen.",
+   "impactVoorJou": "Rechtstreeks verandert er voor jou niets. Het is wel een signaal dat de digitale basis in Oost-Afrika sterker wordt. Betere verbindingen kunnen de weg openen voor onlinediensten die er vroeger te traag of te duur waren.",
    "kansen": [
-    "Een dienst die scholen helpt om cursussen en gegevens naar een ander leerplatform te verhuizen.",
-    "Een risicoscore voor softwareleveranciers, gericht op scholen en openbare diensten."
+    "Clouddiensten of onlineopleidingen voor kleine bedrijven in Oost-Afrika, samen met een lokale partner."
    ],
-   "kanttekening": "De tekst noemt niet welke gegevens mogelijk buitgemaakt zijn.",
+   "kanttekening": "Dit steunt op één bron, en de samenvatting geeft geen cijfers over de omvang van de stijging.",
    "itemIds": [
-    "tijd-ond-1ikeg4u"
+    "techcabal-td0dzr"
    ]
   },
   {
-   "id": "s13-tijd-ond-1ikeg6o",
-   "titel": "Thibaut Courtois stapt in fastfoodketen Belchicken",
+   "id": "s12-tijd-ond-1ikeh0y",
+   "titel": "West-Vlaamse chauffeursdienst Get Driven doet tweede overname in Nederland",
    "categorie": "startups",
    "regio": "belgie",
-   "belang": "laag",
-   "watGebeurt": "Thibaut Courtois neemt een aandeel in de fastfoodketen Belchicken en wordt er ambassadeur van. De investering loopt via Nxtplay, het fonds dat hij met Gonzalo Vila oprichtte. Belchicken wil met het geld restaurants openen in Spanje en Latijns-Amerika.",
-   "waaromBelangrijk": "Een bekende investeerder kan naast geld ook zichtbaarheid brengen. Dat kan helpen in landen waar niemand het merk kent.",
-   "impactVoorJou": "Kies een investeerder niet alleen op het bedrag, maar ook op wat die verder kan openen. Bekendheid lost wel geen zwak product op. Voor jou is dit vooral een voorbeeld van slim kapitaal.",
+   "belang": "middel",
+   "watGebeurt": "De chauffeursdienst Get Driven heeft een tweede bedrijf in Nederland overgenomen. Het West-Vlaamse bedrijf mikt op nog meer overnames. In de tweede helft van volgend jaar wil het ook in Duitsland actief worden.",
+   "waaromBelangrijk": "Get Driven groeit door kleinere spelers samen te brengen in een versnipperde markt. Zo krijgt het sneller klanten en chauffeurs in een nieuw land dan wanneer het er vanaf nul begint.",
+   "impactVoorJou": "Dit toont dat je ook met een eenvoudige dienst over de grens kan groeien. Overnames zijn daarbij een alternatief voor alles zelf opbouwen, maar ze vragen kapitaal en een goede integratie. Buurlanden zijn vaak een logische eerste stap.",
    "kansen": [
-    "Een platform dat groeiende consumentenmerken koppelt aan sporters die willen investeren in plaats van enkel reclame maken."
+    "Zoek andere versnipperde dienstensectoren waar veel kleine bedrijven geen opvolger of eigen software hebben, en breng ze samen onder één platform."
    ],
-   "kanttekening": "Het bedrag en de grootte van het aandeel staan niet in de aangeleverde teksten.",
+   "kanttekening": "Dit steunt op één bron. De naam van het overgenomen bedrijf en de prijs staan niet in de samenvatting.",
    "itemIds": [
-    "tijd-ond-1ikeg6o",
-    "lecho-123iy89"
+    "tijd-ond-1ikeh0y"
+   ]
+  },
+  {
+   "id": "s13-vrt-p2n4sp",
+   "titel": "Argentinië biedt staatsburgerschap aan investeerders vanaf 500.000 dollar",
+   "categorie": "beleid",
+   "regio": "wereld",
+   "belang": "laag",
+   "watGebeurt": "Buitenlanders kunnen het Argentijnse staatsburgerschap krijgen als ze minstens 500.000 dollar (zo'n 470.000 euro) in de staatskas investeren. De maatregel hoort bij bredere plannen van president Milei om meer buitenlandse investeringen aan te trekken.",
+   "waaromBelangrijk": "Landen concurreren met elkaar om kapitaal en vermogende inwoners. Argentinië probeert zo snel buitenlands geld binnen te halen.",
+   "impactVoorJou": "De drempel is hoog, dus voor de meeste mensen heeft dit weinig persoonlijke impact. Het is wel een signaal dat Argentinië zich openstelt voor buitenlandse investeerders. Dat zou op termijn ook ondernemers kunnen aantrekken.",
+   "kansen": [],
+   "kanttekening": "Dit steunt op één bron. Of er veel belangstelling voor zal zijn, is nog niet duidelijk.",
+   "itemIds": [
+    "vrt-p2n4sp"
    ]
   }
  ],
  "items": [
   {
-   "id": "scmp-10wneq2",
+   "id": "bbc-1pw5hld",
+   "sourceId": "bbc",
+   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "datum": 1798601069000
+  },
+  {
+   "id": "scmp-i5tolb",
    "sourceId": "scmp",
-   "titel": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
-   "link": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "snippet": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi doubling from their offering price. Alkaidsemi, a fabless semiconductor designer, opened at HK$52.80, up 100 per cent from its…",
-   "datum": 1798511360000
+   "titel": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+   "link": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+   "snippet": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that…",
+   "datum": 1798599616000
+  },
+  {
+   "id": "nyt-1cieaa1",
+   "sourceId": "nyt",
+   "titel": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "snippet": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "datum": 1798579847000
+  },
+  {
+   "id": "vrt-p2n4sp",
+   "sourceId": "vrt",
+   "titel": "Argentinië biedt staatsburgerschap aan voor investering van minimaal 500.000 dollar",
+   "link": "https://vrtnws.be/p.aDeqJPpoO",
+   "snippet": "Argentinië biedt buitenlanders het staatsburgerschap aan in ruil voor een fikse investering in de staatskas van minimaal 500.000 dollar (zo'n 470.000 euro). De maatregel maakt deel uit van bredere plannen van president Milei om meer buitenlandse investeringen aan te trekken.",
+   "datum": 1798573109000
+  },
+  {
+   "id": "lecho-123izt4",
+   "sourceId": "lecho",
+   "titel": "Crelan et Europabank écopent de 1,3 million d’euros d’amende pour non-respect des règles sur le blanchiment",
+   "link": "https://www.lecho.be/r/t/1/id/10710922",
+   "snippet": "Le groupe bancaire Crelan et sa plus petite filiale Europabank devront s’acquitter, ensemble, d’une amende de plus de 1 million d’euros. La Banque nationale leur reproche des manquements répétés, pendant des années, dans la détection des transactions suspectes.",
+   "datum": 1798571621000
+  },
+  {
+   "id": "nyt-17g9cyi",
+   "sourceId": "nyt",
+   "titel": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+   "snippet": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+   "datum": 1798565460000
+  },
+  {
+   "id": "lecho-123iz1p",
+   "sourceId": "lecho",
+   "titel": "Les températures élevées sauvent l’Europe de la crise énergétique pour l’instant",
+   "link": "https://www.lecho.be/r/t/1/id/10710855",
+   "snippet": "Températures élevées, livraisons importantes de GNL américain et faible demande asiatique permettent à l’Europe de passer jusqu’ici l’hiver au chaud. Mais attention: les marchés du gaz restent très sensibles et les stocks anormalement bas.",
+   "datum": 1798560331000
+  },
+  {
+   "id": "tijd-ond-1ikeh3n",
+   "sourceId": "tijd-ond",
+   "titel": "Hackers maken software Gemini-modellen buit bij cyberaanval op Google",
+   "link": "https://www.tijd.be/r/t/1/id/10710897",
+   "snippet": "Bij Google zijn hackers tijdens de kerstdagen aan de haal gegaan met de broncode achter modellen van zijn Gemini-chatbot. Dat meldt het bedrijf in een officieel document bij de Amerikaanse beurswaakhond.",
+   "datum": 1798558170000
+  },
+  {
+   "id": "tijd-ond-1ikeh1n",
+   "sourceId": "tijd-ond",
+   "titel": "Moederbedrijf Telenet verkoopt belang in netwerkbedrijf Wyre voor ruim 700 miljoen euro",
+   "link": "https://www.tijd.be/r/t/1/id/10710871",
+   "snippet": "Liberty Global, het moederbedrijf van Telenet, verkoopt een meerderheidsbelang in het Vlaamse netwerkbedrijf Wyre voor 711 miljoen euro aan de investeringsgroep Ardian. Fluvius, dat ook interesse had in een verkoop, blijft vooralsnog zitten.",
+   "datum": 1798556556000
+  },
+  {
+   "id": "tijd-ond-1ikeh2k",
+   "sourceId": "tijd-ond",
+   "titel": "Crelan en Europabank moeten samen witwasboete van 1,3 miljoen betalen",
+   "link": "https://www.tijd.be/r/t/1/id/10710881",
+   "snippet": "De bankgroep Crelan en haar kleinere dochter Europabank moeten samen een witwasboete van meer dan 1 miljoen euro betalen. Volgens de Nationale Bank lieten beide instellingen jarenlang steken vallen in de manier waarop ze verdachte transacties opspoorden.",
+   "datum": 1798556465000
+  },
+  {
+   "id": "tijd-ond-1ikeh0y",
+   "sourceId": "tijd-ond",
+   "titel": "Chauffeursdienst Get Driven doet tweede overname in Nederland, en mikt op nog meer deals",
+   "link": "https://www.tijd.be/r/t/1/id/10710869",
+   "snippet": "Met een tweede overname in Nederland toont de chauffeursdienst Get Driven ambitieuze consolidatieplannen. In de tweede helft van komend jaar wil het West-Vlaamse bedrijf ook in Duitsland actief worden.",
+   "datum": 1798545921000
+  },
+  {
+   "id": "tijd-ond-1ikeh0x",
+   "sourceId": "tijd-ond",
+   "titel": "Ook bankgroep NIBC offline door cyberdreiging",
+   "link": "https://www.tijd.be/r/t/1/id/10710868",
+   "snippet": "Het Nederlandse NIBC, dat zich ook in ons land profileert als prijsbreker op de spaarmarkt, is dinsdag gedeeltelijk offline gegaan om mogelijke cyberaanvallen te voorkomen. Ook de sites en de apps van de Belgische banken Degroof Petercam en Bank Nagelmackers blijven vooralsnog onbereikbaar.",
+   "datum": 1798544161000
+  },
+  {
+   "id": "cnbc-j30qct",
+   "sourceId": "cnbc",
+   "titel": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "snippet": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "datum": 1798543170000
+  },
+  {
+   "id": "scmp-pk1on8",
+   "sourceId": "scmp",
+   "titel": "Air China cancels Cuba flights after US strikes as travel uncertainty deepens",
+   "link": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
+   "snippet": "Air China has cancelled its scheduled flights to Cuba on Wednesday and Saturday following US air strikes on the Caribbean nation, joining a growing number of international airlines suspending services amid concerns over airspace safety. The Chinese flag carrier, the only Chinese airline operating regular services to…",
+   "datum": 1798538447000
+  },
+  {
+   "id": "eustartups-stct7r",
+   "sourceId": "eustartups",
+   "titel": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
+   "link": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/",
+   "snippet": "Otrium, an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake. The consortium brings together entrepreneurs and fam…",
+   "datum": 1798534924000
+  },
+  {
+   "id": "scmp-1e3qjd7",
+   "sourceId": "scmp",
+   "titel": "China retreat? Booking.com halts domestic hotel bookings for mainland customers",
+   "link": "https://www.scmp.com/business/china-business/article/3379642/china-retreat-bookingcom-halts-domestic-hotel-bookings-mainland-customers",
+   "snippet": "Global online travel platform Booking.com plans to stop accepting reservations for accommodation in mainland China from new mainland customers from January 1, as the firm focuses on cross-border travel amid fierce local competition in the Chinese market. The Amsterdam-based company told its Chinese hotel partners in…",
+   "datum": 1798534809000
+  },
+  {
+   "id": "lecho-123iyzw",
+   "sourceId": "lecho",
+   "titel": "«Des épingles à cheveux et du ruban adhésif» pour sécuriser les modèles d’IA",
+   "link": "https://www.lecho.be/r/t/1/id/10710836",
+   "snippet": "Sept chercheurs ont livré des témoignages accablants sur les pratiques des géants de l’IA lors d’un procès intenté par quatre États américains. OpenAI et Anthropic auraient assoupli leurs exigences de sécurité pour accélérer la commercialisation de nouveaux modèles.",
+   "datum": 1798531570000
   },
   {
    "id": "lecho-123iyxz",
    "sourceId": "lecho",
-   "titel": "Cybermenace: Degroof Petercam et Beobank suspendent certains services",
+   "titel": "Cybermenace: Degroof Petercam, Nagelmackers et Beobank suspendent certains services",
    "link": "https://www.lecho.be/r/t/1/id/10710813",
-   "snippet": "La banque privée et société de gestion de fortune belge Degroof Petercam a temporairement désactivé son site et son application afin de mieux se prémunir contre une éventuelle cybermenace. Beobank suspend, elle, provisoirement les paiements instantanés.",
-   "datum": 1798485171000
+   "snippet": "Les banques privées belges Degroof Petercam et Nagelmackers ont temporairement désactivé leur site et leur application afin de mieux se prémunir contre une éventuelle cybermenace. Beobank suspend, elle, provisoirement les paiements instantanés.",
+   "datum": 1798529815000
   },
   {
-   "id": "nyt-vkyab8",
-   "sourceId": "nyt",
-   "titel": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-   "snippet": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
-   "datum": 1798484594000
-  },
-  {
-   "id": "economist-f9ocnd",
-   "sourceId": "economist",
-   "titel": "AI is making recruiters return to old talent-hunting ways",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-   "snippet": "Bot-generated CVs are eroding the value of digital applications",
-   "datum": 1798483476000
+   "id": "scmp-1ltrmjt",
+   "sourceId": "scmp",
+   "titel": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
+   "link": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
+   "snippet": "The United States launched air strikes on Cuba’s capital on Monday, targeting a naval shipyard and military facility. The attack followed months of escalating tensions between Washington and Havana under US President Donald Trump’s more assertive foreign policy over the past year, which has included an attack on Cub…",
+   "datum": 1798527610000
   },
   {
    "id": "tijd-ond-1ikeg9b",
@@ -298,160 +413,86 @@
    "datum": 1798480997000
   },
   {
-   "id": "techcabal-1wjc83z",
+   "id": "techcabal-td0dzr",
    "sourceId": "techcabal",
-   "titel": "Nigeria’s data centres form coalition before January 1 CBN deadline",
-   "link": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
-   "snippet": "Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localising payment data. They aim to reassure banks of domestic capacity, guide migration plans, and pos…",
-   "datum": 1798480284000
-  },
-  {
-   "id": "tijd-ond-1ikeg4u",
-   "sourceId": "tijd-ond",
-   "titel": "Vluchtende klanten en een faillissement: hoe Blackboard al in de problemen zat vóór de cyberaanval",
-   "link": "https://www.tijd.be/r/t/1/id/10710748",
-   "snippet": "De digitale inbraak bij Blackboard legt bloot hoe afhankelijk sommige Vlaamse universiteiten en hogescholen zijn van één Amerikaans softwarebedrijf. Een bedrijf dat recent nog na een faillissement een doorstart moest maken en honderden universiteiten verloor aan de concurrentie.",
-   "datum": 1798473239000
-  },
-  {
-   "id": "crunchbase-1au9bbl",
-   "sourceId": "crunchbase",
-   "titel": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
-   "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
-   "snippet": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.",
-   "datum": 1798459234000
-  },
-  {
-   "id": "tijd-ond-1ikeg6o",
-   "sourceId": "tijd-ond",
-   "titel": "Belchicken haalt Thibaut Courtois aan boord als investeerder en ambassadeur",
-   "link": "https://www.tijd.be/r/t/1/id/10710768",
-   "snippet": "Rode Duivel Thibaut Courtois koopt een aandeel in de fastfoodrestaurantketen Belchicken. Die wil dankzij de investering restaurants openen in Spanje en Latijns-Amerika.",
-   "datum": 1798457713000
-  },
-  {
-   "id": "techcabal-194tnb3",
-   "sourceId": "techcabal",
-   "titel": "MTN Nigeria to pay $540 million for MAFAB’s spectrum",
-   "link": "https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/",
-   "snippet": "MTN Nigeria said it will pay up to ₦754 billion ($539.55 million) to acquire spectrum licences from MAFAB Communications Limited, five years after both companies won the country’s first 5G spectrum auction",
-   "datum": 1798456172000
-  },
-  {
-   "id": "lecho-123iy89",
-   "sourceId": "lecho",
-   "titel": "Le fonds de Thibaut Courtois investit dans Belchicken",
-   "link": "https://www.lecho.be/r/t/1/id/10710761",
-   "snippet": "Le fonds créé par Thibaut Courtois et Gonzalo Vila, Nxtplay, investit dans la chaîne de restauration rapide Belchicken. Thibaut Courtois en devient également l’image.",
-   "datum": 1798455939000
-  },
-  {
-   "id": "row-mxjpc5",
-   "sourceId": "row",
-   "titel": "China’s AI data center boom is drawing in non-tech companies — and debt",
-   "link": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "snippet": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity.",
-   "datum": 1798455606000
-  },
-  {
-   "id": "lecho-123iy7d",
-   "sourceId": "lecho",
-   "titel": "Mistral confirme avoir été victime d’un «incident de sécurité» en novembre",
-   "link": "https://www.lecho.be/r/t/1/id/10710752",
-   "snippet": "Mistral AI a été la cible, en novembre, d’une cyberattaque qui a notamment perturbé ses espaces de travail isolés, où opèrent des agents IA.",
-   "datum": 1798452553000
-  },
-  {
-   "id": "lecho-123iy7b",
-   "sourceId": "lecho",
-   "titel": "Donald Trump ne signera pas la loi limitant l’exportation de puces",
-   "link": "https://www.lecho.be/r/t/1/id/10710750",
-   "snippet": "À la suite du scandale impliquant le géant Nvidia, le Congrès américain a décidé de serrer la vis en matière d’exportations de puces informatiques. Une décision que le président américain Donald Trump conteste.",
-   "datum": 1798449824000
-  },
-  {
-   "id": "scmp-11ah386",
-   "sourceId": "scmp",
-   "titel": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
-   "link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-   "snippet": "Across mainland China over the weekend, numerous corporate accountants were called back to their offices for an unusual task: disconnecting their computers from the internet. The precaution came amid a fresh wave of artificial intelligence-enabled cyberattacks targeting mainland China’s financial systems, with hacke…",
-   "datum": 1798448467000
-  },
-  {
-   "id": "bbc-qyd6dj",
-   "sourceId": "bbc",
-   "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "datum": 1798446563000
-  },
-  {
-   "id": "euronews-xleybb",
-   "sourceId": "euronews",
-   "titel": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
-   "link": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "snippet": "Megaspeed International, at the centre of a US investigation involving Nvidia, was charged on Monday in Singapore over the alleged illegal transfer of high-value servers containing Nvidia AI chips.",
-   "datum": 1798446451000
-  },
-  {
-   "id": "tijd-ond-1ikeg3x",
-   "sourceId": "tijd-ond",
-   "titel": "Franse AI-speler Mistral was doelwit van cyberaanval in november",
-   "link": "https://www.tijd.be/r/t/1/id/10710738",
-   "snippet": "Het Franse AI-bedrijf Mistral kreeg in november te maken met een ‘beveiligingsincident’, waarbij inloggegevens zijn gestolen. Ook meldt Mistral dat het incident gevolgen had voor een aantal van de ‘sandboxes’ van de start-up. Dat zijn geïsoleerde omgevingen waarin nieuwe modellen worden getest.",
-   "datum": 1798445461000
-  },
-  {
-   "id": "scmp-1xat61c",
-   "sourceId": "scmp",
-   "titel": "BYD software update gives 3 million cars independent navigation on Chinese streets",
-   "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
-   "snippet": "BYD, the world’s largest electric vehicle (EV) maker, has offered 3 million of its Chinese customers upgraded self-driving software that enables their cars to navigate city streets independently in its latest effort to spur sales through technological advancement. The Shenzhen-based carmaker would complete an over-t…",
-   "datum": 1798442695000
-  },
-  {
-   "id": "tijd-ond-1ikeg2y",
-   "sourceId": "tijd-ond",
-   "titel": "Trump verwerpt exportrestricties op chips, maar zal ze niet tegenhouden: Chinese vergelding dreigt",
-   "link": "https://www.tijd.be/r/t/1/id/10710726",
-   "snippet": "De Amerikaanse president Donald Trump heeft zondagavond laten weten dat hij de wetgeving rond de exportrestricties voor Amerikaanse chips niet zal tegenhouden, maar ook niet zal ondertekenen. De wet – unaniem gesteund door zowel Trumps Republikeinen als Democraten – zal naar verwachting snel in werking treden.",
-   "datum": 1798441234000
-  },
-  {
-   "id": "bbc-18cn9d6",
-   "sourceId": "bbc",
-   "titel": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "datum": 1798429078000
+   "titel": "Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home",
+   "link": "https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/",
+   "snippet": "Kenyan telecom operators sold more internet capacity to neighbouring countries in the third quarter of 2026 after Airtel Kenya and Telkom Kenya switched on fresh undersea cable links.",
+   "datum": 1798477931000
   }
  ],
  "gezienIds": [
-  "vrt-xxsdx2",
-  "vrt-2mkyca",
-  "vrt-1sx8su1",
-  "vrt-slh03g",
-  "vrt-r6oh98",
-  "vrt-16qtc6o",
-  "vrt-p9q8da",
-  "tijd-ond-1ikegv7",
-  "lecho-123iux2",
-  "lecho-123ivpj",
-  "scmp-10wneq2",
+  "bbc-1pw5hld",
+  "nyt-120c6sy",
+  "scmp-i5tolb",
+  "scmp-6yqdw1",
+  "bbc-rgmbkx",
+  "scmp-3pd7nu",
+  "nyt-1jgadj6",
+  "scmp-1qv1g90",
+  "scmp-1rbvstd",
+  "vrt-1v3vcrl",
+  "nyt-1cieaa1",
+  "nyt-qgwamn",
+  "vrt-1mz2pxa",
+  "vrt-1pwpne8",
+  "vrt-p2n4sp",
+  "vrt-1ua9bjj",
+  "vrt-bgez4n",
+  "vrt-nxz5i8",
+  "vrt-1yrqs0h",
+  "lecho-123izt4",
+  "vrt-1kcqofw",
+  "tijd-ond-1ikehrd",
+  "vrt-1u4stly",
+  "fed-1nyprfj",
+  "vrt-1kq9j0l",
+  "vrt-1vgpgnu",
+  "economist-1u21ox6",
+  "nyt-17g9cyi",
+  "tijd-ond-1ijv3fs",
+  "bbc-r7oxuy",
+  "lecho-123iz1p",
+  "tijd-ond-1ikeh3n",
+  "tijd-ond-1ikeh1n",
+  "tijd-ond-1ikeh2k",
+  "euronews-5qffa4",
+  "cnbc-wyqba6",
+  "lecho-123iz0r",
+  "eustartups-1oiv055",
+  "lecho-123ivmu",
+  "scmp-1kdhlnp",
+  "tijd-ond-1ikeh0y",
+  "crunchbase-lpl1g9",
+  "eustartups-1kh9iz2",
+  "dw-1eqa9kr",
+  "tijd-ond-1ikeh0x",
   "cnbc-j30qct",
-  "nyt-1hczerm",
-  "scmp-4wa9tm",
-  "scmp-18gks71",
-  "scmp-1ohjcr2",
-  "scmp-62wkoo",
-  "lecho-123iyyz",
-  "vrt-sr874x",
-  "vrt-j036xj",
-  "vrt-1fuy0qa",
-  "vrt-5b4w7t",
-  "euronews-2j7q5v",
-  "vrt-1r106x5",
+  "scmp-szui5e",
+  "lecho-123iz0w",
+  "eustartups-y7vlpc",
+  "scmp-pk1on8",
+  "scmp-1ocgas6",
+  "mittr-1in4o96",
+  "mittr-1iktgc4",
+  "techcabal-v9d2v4",
+  "eustartups-stct7r",
+  "scmp-1e3qjd7",
+  "lecho-123iyzw",
+  "eustartups-1va56ze",
   "lecho-123iyxz",
+  "bbc-1pstzwf",
+  "scmp-1ltrmjt",
+  "scmp-1uuu6za",
+  "euronews-129rfo1",
+  "bbc-v84kko",
+  "sifted-1kdvf1p",
+  "lecho-123iux2",
+  "tijd-ond-1ikegv7",
+  "lecho-123ivpj",
+  "nyt-1hczerm",
+  "lecho-123iyyz",
+  "euronews-2j7q5v",
   "nyt-vkyab8",
   "tijd-ond-1ikecsn",
   "nyt-jb3afj",
@@ -459,49 +500,6 @@
   "nyt-8cgtm3",
   "tijd-ond-1ikeg9b",
   "techcabal-1wjc83z",
-  "tijd-ond-1ikeg9c",
-  "techcabal-td0dzr",
-  "dw-8fn41n",
-  "lecho-123iyx0",
-  "tijd-ond-1ikeg2v",
-  "scmp-801181",
-  "tijd-ond-1ikeg4u",
-  "lecho-123iya3",
-  "euronews-1k2kyzl",
-  "cnbc-17xapr",
-  "scmp-1354472",
-  "nyt-16jovut",
-  "crunchbase-1au9bbl",
-  "tijd-ond-1ikeg6o",
-  "techcabal-194tnb3",
-  "lecho-123iy89",
-  "row-mxjpc5",
-  "tijd-ond-1ijv8lv",
-  "lecho-123iy7d",
-  "nyt-gss2b1",
-  "eustartups-100ly13",
-  "scmp-14lgeb7",
-  "mittr-16zgam2",
-  "mittr-1qx99x5",
-  "bbc-8r9iyt",
-  "lecho-123iy7b",
-  "euronews-bkd2n",
-  "scmp-11ah386",
-  "scmp-ytkoe7",
-  "eustartups-13mb0n0",
-  "bbc-qyd6dj",
-  "euronews-xleybb",
-  "lecho-123iy6e",
-  "tijd-ond-1ikeg3x",
-  "scmp-1xb92sn",
-  "eustartups-1qxdh86",
-  "scmp-1xat61c",
-  "tijd-ond-1ikeg2y",
-  "bbc-18cn9d6",
-  "nyt-y3jlv6",
-  "bbc-1p7k7i6",
-  "nyt-1rnmz6k",
-  "nyt-1uz3ylw",
-  "euronews-wkqrnm"
+  "techcabal-td0dzr"
  ]
 }
