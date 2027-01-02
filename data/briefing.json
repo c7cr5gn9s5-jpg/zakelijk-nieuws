@@ -1,282 +1,355 @@
 {
- "gemaaktOp": 1798778191159,
+ "gemaaktOp": 1798864586662,
  "model": "nachtelijke taak",
  "stories": [
   {
-   "id": "s0-guardian-og67mo",
-   "titel": "VS verhogen invoertarief op Canadese auto's naar 35 procent",
+   "id": "s0-vrt-1vm6t5n",
+   "titel": "VS en Israël voeren grootschalige luchtaanvallen uit op Iran",
    "categorie": "beleid",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "President Trump verhoogt het invoertarief op Canadese personenwagens en auto-onderdelen van 25 naar 35 procent. Dat maakte het Witte Huis donderdag bekend. Een eerder dreigement om de tarieven op Canadese auto's te verdubbelen, voert hij niet uit. Canada reageert strijdvaardig.",
-   "waaromBelangrijk": "Een invoertarief is een belasting op goederen die de grens over gaan. Auto-onderdelen kunnen tijdens de productie meerdere keren een grens oversteken, waardoor de kosten zich kunnen opstapelen. Volgens experts kan de maatregel de Noord-Amerikaanse autosector ontwrichten.",
-   "impactVoorJou": "Rechtstreeks merk je hier wellicht weinig van. Het verhaal toont wel hoe snel een handelsregel kan veranderen, zelfs tussen nauwe partners. Als je later een bedrijf bouwt dat van één exportmarkt of één leverancier afhangt, zou dat een ernstig risico kunnen zijn.",
+   "watGebeurt": "De VS en Israël hebben grootschalige luchtaanvallen tegen Iran gelanceerd, meldt VRT NWS. Volgens Trump is er 50 procent kans dat Khamenei werd gedood.",
+   "waaromBelangrijk": "Een conflict in deze regio kan de prijs van olie en transport snel beïnvloeden. Dat kan doorwegen op de inflatie, ook in Europa.",
+   "impactVoorJou": "Energie, transport en grondstoffen zouden duurder kunnen worden. Voor wie een bedrijf plant, kan het nuttig zijn om te rekenen met meerdere kostenscenario's. Hoe groot het effect wordt, hangt sterk af van hoe lang het conflict duurt.",
    "kansen": [
-    "Software die kmo's per product toont wat een tariefwijziging met hun marge doet.",
-    "Een dienst die snel alternatieve leveranciers zoekt en doorlicht wanneer een handelsroute duurder wordt."
+    "Een eenvoudige tool waarmee kmo's zien hoe een stijging van energie- en transportkosten hun marge raakt."
    ],
-   "kanttekening": "Hoe Canada precies zal terugslaan, blijkt niet uit de artikels.",
+   "kanttekening": "Er was enkel een kop beschikbaar, zonder verdere details. De uitspraak over Khamenei is een inschatting van Trump en geen bevestiging.",
    "itemIds": [
-    "guardian-og67mo",
-    "nyt-ths822",
-    "bbc-3f3cam"
+    "vrt-1vm6t5n"
    ]
   },
   {
-   "id": "s1-guardian-2yo2pe",
-   "titel": "VS verbieden verkoop van Chinese auto's tot minstens 2042",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "President Trump heeft een wet ondertekend die Chinese auto's vijftien jaar van de Amerikaanse markt weert, tot minstens 2042. De maatregel moet de eigen autosector beschermen tegen goedkope elektrische wagens en zorgen over de nationale veiligheid wegnemen. China is de grootste auto-exporteur ter wereld. Volgens L'Echo beschikt het land over middelen om terug te slaan.",
-   "waaromBelangrijk": "Een verbod van vijftien jaar is veel ingrijpender dan een tarief, dat je nog kunt doorrekenen in de prijs. Chinese merken zouden zich daardoor sterker op andere markten kunnen richten, waaronder Europa.",
-   "impactVoorJou": "In Europa zou de concurrentie tussen automerken kunnen toenemen, wat elektrische wagens goedkoper kan maken. Voor Europese autobouwers en hun toeleveranciers kan dat net extra druk geven. Rond nieuwe merken ontstaat mogelijk vraag naar diensten die ze hier zelf nog niet hebben.",
-   "kansen": [
-    "Een onafhankelijk netwerk voor onderhoud en herstelling van nieuwe elektrische merken in Europa.",
-    "Een dienst die de staat en restwaarde van tweedehands elektrische wagens en hun batterij betrouwbaar inschat."
-   ],
-   "kanttekening": "Of China tegenmaatregelen neemt, is nog niet bekend.",
-   "itemIds": [
-    "guardian-2yo2pe",
-    "nyt-137x0o3",
-    "bbc-16y952d",
-    "lecho-123jk1x"
-   ]
-  },
-  {
-   "id": "s2-guardian-jzkct0",
-   "titel": "Olieprijs springt omhoog door berichten over mogelijke nieuwe aanvallen op Iran",
+   "id": "s1-guardian-jzkct0",
+   "titel": "Olieprijs sprong omhoog op berichten over mogelijke nieuwe aanvallen op Iran",
    "categorie": "economie",
    "regio": "wereld",
    "belang": "hoog",
-   "watGebeurt": "De olieprijs is gestegen na berichten dat president Trump nieuwe aanvallen op Iran overweegt. Hij zou daarover met veiligheidsadviseurs hebben gesproken. Brentolie lag op koers om het jaar 45 procent hoger af te sluiten dan begin 2026.",
-   "waaromBelangrijk": "Olie zit verwerkt in transport, plastics en veel andere producten. Blijft de prijs hoog, dan kan dat de inflatie aanwakkeren en renteverlagingen moeilijker maken.",
-   "impactVoorJou": "Tanken, vliegen en leveringen kunnen duurder worden. Voor een jong bedrijf met veel transport of energieverbruik zouden de marges onder druk kunnen komen. Oplossingen die verbruik verlagen, verdienen zichzelf bij hoge prijzen mogelijk sneller terug.",
+   "watGebeurt": "De olieprijs steeg op 31 december na berichten dat Trump nieuwe aanvallen op Iran overwoog. Hij zou daarover overlegd hebben met veiligheidsfunctionarissen. Brentolie, een internationale referentieprijs voor olie, was volgens The Guardian op weg om het jaar 45 procent hoger af te sluiten dan begin 2026.",
+   "waaromBelangrijk": "Olie zit verwerkt in transport, plastic en veel industriële producten. Een hoge prijs kan zo in de hele economie voelbaar worden.",
+   "impactVoorJou": "Bedrijven met veel transport of energieverbruik voelen dit mogelijk het eerst. Oplossingen die verbruik verlagen, kunnen zich bij een hoge olieprijs sneller terugverdienen. Dat voordeel kan wel verdwijnen als de prijs weer zakt.",
    "kansen": [
-    "Routeplanning en ladingdeling voor kleine transporteurs die hun brandstofkosten willen drukken.",
-    "Een eenvoudige tool waarmee kmo's energie- en brandstofclausules in hun prijzen kunnen verwerken."
+    "Software die kleine transportbedrijven helpt om lege ritten te vermijden en brandstofkosten correct door te rekenen.",
+    "Advies en financiering in één pakket voor kmo's die willen overschakelen op elektrische bestelwagens."
    ],
-   "kanttekening": "Het gaat om berichten over overleg, niet om een bevestigde beslissing.",
+   "kanttekening": "Deze artikels dateren van voor het bericht dat de VS en Israël luchtaanvallen hebben gelanceerd. De marktreactie daarop staat er dus niet in.",
    "itemIds": [
     "guardian-jzkct0",
     "nyt-v35m6h"
    ]
   },
   {
-   "id": "s3-tijd-ond-1ikf217",
-   "titel": "Recordaantal starters in België, maar ook veel bedrijven verdwijnen",
+   "id": "s2-guardian-og67mo",
+   "titel": "Trump verhoogt tarieven op Canadese auto's en onderdelen naar 35 procent",
+   "categorie": "beleid",
+   "regio": "wereld",
+   "belang": "hoog",
+   "watGebeurt": "De VS verhogen de invoertarieven op Canadese personenwagens en auto-onderdelen van 25 naar 35 procent. Dat is minder dan de verdubbeling waarmee Trump eerder dreigde. Canada reageerde strijdvaardig. Volgens experts kunnen de heffingen de Noord-Amerikaanse autosector verstoren, de tweede grootste ter wereld na China.",
+   "waaromBelangrijk": "Een invoertarief is een belasting op goederen uit het buitenland. Bij auto's kan dat extra zwaar wegen, omdat productieketens vaak over grenzen heen lopen.",
+   "impactVoorJou": "Dit toont hoe snel een handelsregel een businessmodel kan ondergraven. Als je later in meerdere landen wilt verkopen of inkopen, kan spreiding van leveranciers en markten je beschermen. De rechtstreekse impact in België lijkt voorlopig beperkt.",
+   "kansen": [
+    "Een dienst die kmo's waarschuwt wanneer een tariefwijziging hun producten raakt en meteen de kost berekent.",
+    "Een platform om snel alternatieve leveranciers in andere landen te vinden en te controleren."
+   ],
+   "kanttekening": "Hoe Canada precies zal antwoorden, staat niet in de artikels.",
+   "itemIds": [
+    "guardian-og67mo",
+    "bbc-3f3cam",
+    "nyt-ths822"
+   ]
+  },
+  {
+   "id": "s3-bbc-z3lbzs",
+   "titel": "Typische energierekening in het VK stijgt met 26 procent",
    "categorie": "economie",
-   "regio": "belgie",
-   "belang": "hoog",
-   "watGebeurt": "In België zijn in 2026 bijna 143.000 nieuwe bedrijven opgericht, een record. Tegelijk verdwenen er zelden zoveel ondernemingen. Dat staat in het jaarrapport van de bedrijfsinformatiegroep GraydonCreditsafe, die het bedrijfsleven brozer noemt.",
-   "waaromBelangrijk": "Veel starters betekent niet vanzelf een gezonde economie. Het gaat er ook om hoeveel bedrijven overleven en doorgroeien.",
-   "impactVoorJou": "Starten lijkt toegankelijker dan ooit, overleven kan het moeilijke deel zijn. Een buffer en klanten die op tijd betalen, kunnen daarbij zwaarder wegen dan een snelle oprichting. Dit is ook een bruikbaar cijfer in gesprekken over ondernemerschap, zolang je beide kanten vertelt.",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Gas en elektriciteit worden in het VK vanaf januari duurder doordat het prijsplafond met 26 procent stijgt. Tot 20 miljoen huishoudens krijgen deze maand 100 pond steun. Volgens de BBC zullen veel mensen zich ondanks die steun toch slechter af voelen.",
+   "waaromBelangrijk": "Hogere energiefacturen kunnen de koopkracht drukken. Gezinnen geven dan mogelijk minder uit aan andere zaken, wat ook winkels en diensten raakt.",
+   "impactVoorJou": "Als energie duur blijft, kan de vraag naar besparende oplossingen groeien. Het probleem is vooral zwaar voor huurders en gezinnen zonder spaargeld, die een investering vaak niet kunnen voorschieten. Daar zou ruimte kunnen zijn voor een ander betaalmodel.",
    "kansen": [
-    "Een waarschuwingssysteem voor jonge bedrijven dat liquiditeitsproblemen vroeg opmerkt op basis van de boekhouding.",
-    "Een platform dat stoppende ondernemers koppelt aan starters die klanten of materiaal willen overnemen."
+    "Energiebesparing zonder voorschot, waarbij de klant betaalt uit een deel van de gerealiseerde besparing.",
+    "Besparingsproducten die huurders zelf plaatsen en bij een verhuizing meenemen."
    ],
-   "kanttekening": "Beide artikels steunen op hetzelfde rapport van één bedrijf.",
+   "kanttekening": "Alle informatie komt van één bron, de BBC. Eén artikel heeft het over huishoudens in Engeland, een ander geeft geen regio op.",
    "itemIds": [
-    "tijd-ond-1ikf217",
-    "lecho-123jk2s"
+    "bbc-z3lbzs",
+    "bbc-8qni5z",
+    "bbc-1dt5tu0"
    ]
   },
   {
-   "id": "s4-lecho-123jk21",
-   "titel": "Oracle leent tot 15,7 miljard dollar bij Broadcom voor AI-chip van OpenAI",
-   "categorie": "tech",
-   "regio": "wereld",
-   "belang": "hoog",
-   "watGebeurt": "Oracle heeft een akkoord om tot 15,7 miljard dollar te lenen bij Broadcom. Met dat geld wil het Jalapeño kopen, een chip die op maat van OpenAI is ontworpen. De chip dient voor inferentie, het moment waarop een AI-model antwoorden geeft. L'Echo plaatst vraagtekens bij de stevigheid van de financiering.",
-   "waaromBelangrijk": "Wie geld leent bij een partij die zelf belang heeft bij de aankoop, maakt de keten onderling afhankelijk. Gaat het bij één speler mis, dan kunnen de andere dat mogelijk ook voelen.",
-   "impactVoorJou": "Eigen chips zouden het gebruik van AI op termijn goedkoper kunnen maken, en dat kan gunstig zijn voor startups die erop bouwen. Reken daar niet blind op. Hou je product zo mogelijk los van één AI-leverancier.",
+   "id": "s4-bbc-p49kzv",
+   "titel": "Abonnementen opzeggen wordt makkelijker in het VK",
+   "categorie": "beleid",
+   "regio": "europa",
+   "belang": "middel",
+   "watGebeurt": "Het wordt volgens de BBC makkelijker om een abonnement stop te zetten. Bedrijven moeten klanten waarschuwen wanneer een betaling voor verlenging eraan komt. Zo krijgen klanten tijd om te beslissen of ze het contract beëindigen.",
+   "waaromBelangrijk": "Veel digitale bedrijven draaien op terugkerende inkomsten. Inkomsten van klanten die vergeten op te zeggen, kunnen door zulke regels wegvallen.",
+   "impactVoorJou": "Als je ooit een abonnement verkoopt, kun je best uitgaan van klanten die bewust blijven. Duidelijk opzeggen kan zelfs een verkoopargument worden. Investeerders zouden ook kritischer kunnen kijken naar hoe actief je abonnees echt zijn.",
    "kansen": [
-    "Software die AI-taken automatisch naar de goedkoopste geschikte leverancier of chip stuurt."
+    "Een module voor webwinkels en apps die herinneringen, verlengingen en opzeggingen volgens de regels van elk land afhandelt.",
+    "Een hulpmiddel dat bedrijven toont welke abonnees hun dienst niet meer gebruiken, zodat ze op tijd waarde kunnen bieden."
    ],
-   "kanttekening": "Het verhaal steunt op één bron. De precieze voorwaarden van de lening staan niet in de aangeleverde tekst.",
+   "kanttekening": "De korte inhoud zegt niet voor welke bedrijven of contracten de regels precies gelden.",
    "itemIds": [
-    "lecho-123jk21"
+    "bbc-p49kzv",
+    "bbc-13xd8rx"
    ]
   },
   {
-   "id": "s5-techcabal-5t9mog",
-   "titel": "Kenia onderzoekt waarom concurreren in mobiel geld zo moeilijk is",
+   "id": "s5-techcabal-17mka6z",
+   "titel": "Nigeria geeft banken tot eind september 2027 om betaaldata lokaal op te slaan",
    "categorie": "beleid",
    "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "De Keniaanse mededingingsautoriteit gaat de markt voor mobiel geld onderzoeken. Ze kijkt naar koppelverkoop, overstapkosten en toegang tot infrastructuur. Ze gaat ook na of stablecoins, digitale munten met een stabiele waarde, concurreren met mobiele portefeuilles.",
-   "waaromBelangrijk": "Betaaldiensten worden sterker naarmate meer mensen ze gebruiken, waardoor nieuwkomers moeilijk binnenraken. Als de toezichthouder de toegang verruimt, kan dat ruimte scheppen voor nieuwe spelers.",
-   "impactVoorJou": "De vraag die Kenia stelt, geldt voor elke platformmarkt: wat houdt klanten vast, kwaliteit of overstapkosten? Ga dat na voor je een markt met een dominante speler kiest. Een wijziging in de regels kan soms een betere opening bieden dan een beter product.",
+   "watGebeurt": "De centrale bank van Nigeria geeft banken en betaalbedrijven negen maanden extra om hun transactiegegevens in eigen land onder te brengen. De deadline schuift op van 1 januari naar 30 september 2027. Volgens recente inspecties hebben de binnenlandse datacenters genoeg capaciteit om de data te bewaren.",
+   "waaromBelangrijk": "Landen willen vaker controle over gevoelige gegevens van hun burgers. Voor bedrijven kan dat betekenen dat één centrale cloudomgeving niet meer volstaat.",
+   "impactVoorJou": "Datalokalisatie, de plicht om gegevens in een bepaald land te bewaren, kan een markt openen voor lokale infrastructuur. Voor een internationale startup maakt ze uitbreiden mogelijk duurder. Denk daarom vroeg na over waar je klantdata staat.",
    "kansen": [
-    "Een overstapdienst die betalingen, contacten en historiek tussen digitale portefeuilles meeneemt.",
-    "Betaalsoftware voor handelaars die meerdere mobiele portefeuilles en stablecoins in één kassa samenbrengt."
+    "Migratiediensten die betaalbedrijven stap voor stap naar lokale datacenters overzetten en het bewijs voor de toezichthouder aanleveren.",
+    "Software die per land bijhoudt waar welke gegevens staan en welke regels gelden."
    ],
-   "kanttekening": "Het gaat om een onderzoek. Er zijn nog geen conclusies of maatregelen.",
-   "itemIds": [
-    "techcabal-5t9mog"
-   ]
-  },
-  {
-   "id": "s6-techcabal-ym03no",
-   "titel": "Afrikaanse techstartups halen 3,28 miljard dollar op in elf maanden",
-   "categorie": "startups",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "Afrikaanse techstartups haalden in de eerste elf maanden van 2026 samen 3,28 miljard dollar op. Dat is 1,24 procent minder dan een jaar eerder, volgens TechCabal Insights. Investeerders kozen vooral voor gevestigde startups. Fintech, technologie voor financiële diensten, kreeg een groter deel dan de meeste andere sectoren.",
-   "waaromBelangrijk": "Het totaal blijft bijna gelijk, maar geld dat naar gevestigde namen gaat, kan voor beginnende oprichters moeilijker bereikbaar zijn. Zo kan er later een tekort aan doorgroeiers ontstaan.",
-   "impactVoorJou": "Ook elders kunnen investeerders in onzekere tijden voor bewezen bedrijven kiezen. Vroege omzet zou dan zwaarder kunnen wegen dan een mooi plan. Kijk ook naar Afrikaanse modellen die met weinig kapitaal werken, want die zijn mogelijk elders bruikbaar.",
-   "kansen": [
-    "Een platform waarmee Europese business angels samen kleine bedragen in jonge Afrikaanse startups kunnen steken.",
-    "Diensten voor sectoren buiten fintech, waar mogelijk minder concurrentie om klanten is."
-   ],
-   "kanttekening": "De cijfers komen van één onderzoeksbureau en dekken december niet.",
-   "itemIds": [
-    "techcabal-ym03no"
-   ]
-  },
-  {
-   "id": "s7-techcabal-17mka6z",
-   "titel": "Nigeria geeft banken tot september 2027 om betaaldata naar eigen land te halen",
-   "categorie": "beleid",
-   "regio": "wereld",
-   "belang": "middel",
-   "watGebeurt": "De centrale bank van Nigeria geeft banken en betaaldienstverleners negen maanden extra om hun betaalgegevens in eigen land op te slaan. De deadline schuift van 1 januari naar 30 september 2027. Uit recente inspecties bleek dat de binnenlandse datacenters genoeg capaciteit hebben.",
-   "waaromBelangrijk": "Steeds meer overheden kunnen eisen dat gevoelige data binnen de grenzen blijft. Dat kan lokale datacenters helpen, maar maakt het voor internationale softwarebedrijven mogelijk duurder om in veel landen te werken.",
-   "impactVoorJou": "Bouw je software voor meerdere landen, dan kan de plaats waar je data bewaart een verkoopargument of een struikelblok zijn. Het is goedkoper om daar vroeg over na te denken dan later alles te verhuizen. Ook in Europa zou die vraag vaker kunnen opduiken.",
-   "kansen": [
-    "Een migratiedienst die financiële data verhuist zonder dat betalingen stilvallen.",
-    "Software die per klant regelt en aantoont in welk land gegevens staan."
-   ],
-   "kanttekening": "",
+   "kanttekening": "De reden van het uitstel is in de aangeleverde tekst niet volledig leesbaar.",
    "itemIds": [
     "techcabal-17mka6z"
    ]
   },
   {
-   "id": "s8-tijd-ond-1ikf20y",
-   "titel": "Cyberverzekeringen volgens bericht een derde duurder in drie weken",
+   "id": "s6-techcabal-6at6qb",
+   "titel": "Buitenlandse banken steken 33 miljoen dollar in hun Keniaanse dochters",
    "categorie": "economie",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Cyberpolissen, verzekeringen tegen schade door hackers, zouden in drie weken al een derde duurder zijn geworden. Het aantal aanvallen neemt sterk toe. Verzekeraars worden nerveus over de vraag of ze alle schade nog kunnen vergoeden. Wie nu een polis wil, krijgt hogere premies en strengere voorwaarden.",
-   "waaromBelangrijk": "Als verzekeren duurder wordt, kan goede beveiliging zich sneller terugbetalen. Kleine bedrijven zonder eigen IT-team kunnen het moeilijkst aan strengere voorwaarden voldoen.",
-   "impactVoorJou": "Als starter kan je vroeg met deze kosten te maken krijgen, zeker als grote klanten een polis vragen. Basismaatregelen zoals back-ups en tweestapsaanmelding kunnen dan ook commercieel tellen. Hier wordt een duidelijk probleem bij kmo's zichtbaar.",
+   "watGebeurt": "Buitenlandse moederbanken hebben eind december ruim 4,3 miljard Keniaanse shilling, zo'n 33,1 miljoen dollar, toegezegd aan hun dochters in Kenia. Dat brengt drie kleine banken dichter bij het nieuwe minimumkapitaal van 5 miljard shilling. De deadline daarvoor liep af op 31 december.",
+   "waaromBelangrijk": "Een hogere kapitaaleis moet banken doorgaans steviger maken. Kleine spelers kunnen er wel door verdwijnen of moeten fuseren.",
+   "impactVoorJou": "Strengere regels kunnen een markt verkleinen tot enkele grote spelers, waardoor kleine klanten minder keuze krijgen. Net daar kunnen nieuwe aanbieders ontstaan die met een bank samenwerken. Je merkt hier zelf weinig van, maar het patroon is nuttig om te herkennen.",
    "kansen": [
-    "Een betaalbaar pakket dat kmo's klaarmaakt voor de eisen van een cyberverzekeraar en het bewijs meteen aanlevert.",
-    "Een verzekeringsmodel waarbij de premie daalt naarmate de beveiliging aantoonbaar beter wordt."
+    "Kredietsoftware voor kleinere banken die met minder kosten kleine ondernemers willen bedienen."
    ],
-   "kanttekening": "De prijsstijging staat als citaat in de titel. Uit de aangeleverde tekst blijkt niet wie het zegt of voor welke polissen het geldt. De regio België is afgeleid van de bron.",
+   "kanttekening": "Of de drie banken de drempel op tijd haalden, blijkt niet uit de aangeleverde tekst.",
    "itemIds": [
-    "tijd-ond-1ikf20y"
+    "techcabal-6at6qb"
    ]
   },
   {
-   "id": "s9-lecho-123jkro",
-   "titel": "Argenta-aandeelhouder Argen-Co meldt cyberincident",
+   "id": "s7-cnbc-1vk1cae",
+   "titel": "Amerikaanse luchtvaartdienst FAA kan belang nemen in AI-bedrijf Air Space Intelligence",
    "categorie": "tech",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Argen-Co, de coöperatieve aandeelhouder van bankgroep Argenta, heeft een lek in zijn cyberbeveiliging vastgesteld. Mogelijk zijn gegevens van coöperanten gestolen. Argen-Co heeft de toegang geblokkeerd en roept op tot waakzaamheid. Eerder in december ging Argenta zelf uit voorzorg even offline.",
-   "waaromBelangrijk": "Niet alleen een bank zelf, ook de organisaties eromheen kunnen gevoelige gegevens bewaren. Een keten is maar zo sterk als de zwakste schakel.",
-   "impactVoorJou": "Ben je coöperant, wees dan extra voorzichtig met onverwachte mails en telefoontjes. Voor een ondernemer kan dit een herinnering zijn om alleen gegevens te bewaren die echt nodig zijn. Vertrouwen herstellen kan meer kosten dan beveiligen.",
+   "watGebeurt": "De FAA, de Amerikaanse luchtvaartautoriteit, heeft een akkoord gesloten met Air Space Intelligence. Dat bedrijf maakt AI voor de luchtvaart. De samenwerking moet het vliegverkeer verbeteren en de bestaande infrastructuur moderniseren. Volgens CNBC gaat het ook om een mogelijk belang in het bedrijf.",
+   "waaromBelangrijk": "Een overheid die klant is en misschien ook aandeelhouder wordt, is een ongewone combinatie. Ze kan een jong bedrijf geloofwaardigheid geven, maar roept ook vragen op over belangenvermenging.",
+   "impactVoorJou": "De overheid kan een interessante eerste grote klant zijn, zeker in sectoren met verouderde systemen. Reken wel op trage procedures en strenge eisen. Gespecialiseerde AI voor één sector kan makkelijker te verdedigen zijn dan een algemene toepassing.",
    "kansen": [
-    "Doorlopende controle van de beveiliging bij kleinere partners en leveranciers van financiële instellingen."
+    "AI die verouderde planningssystemen bij havens, spoor of regionale luchthavens aanvult zonder ze meteen te vervangen.",
+    "Een dienst die startups door openbare aanbestedingen loodst."
    ],
-   "kanttekening": "Het is niet bevestigd dat er gegevens zijn gestolen. Een verband met het eerdere incident bij Argenta blijkt niet uit de artikels.",
+   "kanttekening": "Het gaat om een mogelijk belang. Bedragen en voorwaarden staan niet in de aangeleverde tekst.",
    "itemIds": [
-    "lecho-123jkro",
-    "tijd-ond-1ikf23u"
+    "cnbc-1vk1cae"
    ]
   },
   {
-   "id": "s10-vrt-vnd4vq",
-   "titel": "Uitgeverij en boekhandel Acco failliet, Lannoo neemt uitgeefactiviteiten over",
+   "id": "s8-scmp-12y4xrg",
+   "titel": "Ruim 600 bedrijven wachten op een beursgang in Hongkong",
+   "categorie": "startups",
+   "regio": "wereld",
+   "belang": "middel",
+   "watGebeurt": "Meer dan 600 bedrijven staan in de rij voor een notering in Hongkong. Eind vorig jaar vertraagde de markt. Analisten verwachten minder en evenwichtiger gespreide beursgangen, omdat beleggers voorzichtiger worden over de waardering van AI-bedrijven.",
+   "waaromBelangrijk": "Een beursgang is voor investeerders een manier om hun geld terug te krijgen. Als dat trager gaat, kan er ook minder geld terugvloeien naar nieuwe startups.",
+   "impactVoorJou": "Waarderingen in AI zouden onder druk kunnen komen, ook bij jonge bedrijven buiten Azië. Een plan dat ook werkt zonder snelle kapitaalronde kan dan sterker staan. Aantoonbare omzet weegt mogelijk zwaarder dan een mooi groeiverhaal.",
+   "kansen": [
+    "Een platform waarop werknemers en vroege investeerders aandelen in niet-genoteerde bedrijven kunnen doorverkopen."
+   ],
+   "kanttekening": "De vooruitblik is een verwachting van analisten.",
+   "itemIds": [
+    "scmp-12y4xrg"
+   ]
+  },
+  {
+   "id": "s9-nyt-14rp228",
+   "titel": "S&P 500 sluit 2026 af met winst van 6,1 procent",
    "categorie": "economie",
-   "regio": "belgie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "De Leuvense uitgeverij en boekhandel Acco is failliet verklaard. Het bedrijf is meer dan 60 jaar oud en geeft studentencursussen uit. Lannoo neemt de uitgeefactiviteiten over en houdt Acco als uitgeefmerk. De eerste prioriteit is volgens Lannoo dat boeken en cursussen voor het tweede semester op tijd klaar zijn.",
-   "waaromBelangrijk": "Een vaste markt zoals studenten is geen garantie op overleven. Digitaal lesmateriaal en tweedehandsverkoop kunnen het klassieke model van gedrukte cursussen onder druk zetten.",
-   "impactVoorJou": "Gebruik je cursussen van Acco, dan kan de levering even onzeker zijn. Voor ondernemers toont dit dat bij een faillissement het merk en de inhoud nog waarde kunnen hebben. Een overname van zulke onderdelen kan een andere manier zijn om te starten.",
+   "watGebeurt": "De Amerikaanse beursindex S&P 500 is in 2026 met 6,1 procent gestegen. Twee weken voor het jaareinde dreigde de index nog bijna in het rood te eindigen. Toen namen de twijfels over beleggingen in AI toe.",
+   "waaromBelangrijk": "De S&P 500 volgt grote Amerikaanse bedrijven en geldt als graadmeter voor het vertrouwen van beleggers. Twijfel over AI kan door het grote gewicht van technologie de hele markt raken.",
+   "impactVoorJou": "Als beleggers kritischer worden over AI, kan dat doorsijpelen naar durfkapitaal. Een startup die AI gebruikt, zou dan duidelijker moeten tonen welke kost ze bespaart of welke omzet ze oplevert. Dat is ook een goede vraag om in gesprekken over AI te stellen.",
    "kansen": [
-    "Een platform waarop docenten cursussen digitaal en op aanvraag gedrukt aanbieden, zonder grote voorraad."
+    "Een meetinstrument dat bedrijven objectief toont wat hun AI-projecten opbrengen."
    ],
-   "kanttekening": "De oorzaak van het faillissement staat niet in de aangeleverde tekst. Wat met de boekhandel gebeurt, blijft onduidelijk.",
+   "kanttekening": "",
    "itemIds": [
-    "vrt-vnd4vq",
-    "tijd-ond-1ikf2qs"
+    "nyt-14rp228"
    ]
   },
   {
-   "id": "s11-eustartups-1s5b92f",
-   "titel": "SD Worx koopt Keulse AI-startup peopleIX",
-   "categorie": "startups",
-   "regio": "europa",
+   "id": "s10-scmp-o38v5h",
+   "titel": "Analisten verwachten hogere rente in de VS en Hongkong in 2027",
+   "categorie": "economie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Het Belgische SD Worx, dat diensten levert voor hr, lonen en tijdsregistratie, neemt peopleIX uit Keulen over. Die startup analyseert personeelsgegevens met AI. PeopleIX haalde in maart 2025 nog 2,3 miljoen euro op en blijft vanuit Keulen werken. De overnameprijs is niet bekend.",
-   "waaromBelangrijk": "Grote dienstverleners kunnen AI sneller in huis halen door een klein team te kopen dan door alles zelf te bouwen. Voor startups kan zo'n bedrijf dus zowel concurrent als koper zijn.",
-   "impactVoorJou": "Een startup hoeft niet noodzakelijk tientallen miljoenen op te halen om interessant te zijn voor een koper. Een scherp product dat een gat vult bij een gevestigde speler kan volstaan. Breng daarom vroeg in kaart wie jouw oplossing later zou kunnen kopen.",
+   "watGebeurt": "Commerciële banken in Hongkong kunnen hun rente in 2027 opnieuw verhogen, zeggen analisten. Zij verwachten ook dat de Amerikaanse centrale bank, de Fed, haar rente dit jaar met maximaal een half procentpunt optrekt. Daardoor zou geld lenen in Hongkong duurder worden.",
+   "waaromBelangrijk": "De Amerikaanse rente beïnvloedt de prijs van geld in een groot deel van de wereld. Een hogere rente maakt leningen duurder en kan risicovolle investeringen minder aantrekkelijk maken.",
+   "impactVoorJou": "Kapitaal voor startups zou schaarser of duurder kunnen worden. Klanten vooraf laten betalen of klein starten kan dan een voordeel zijn. Let ook op de eurorente, want die kan een ander pad volgen.",
    "kansen": [
-    "Personeelsanalyse op maat van kmo's, die zelf geen data-analist hebben.",
-    "Een hulpmiddel dat controleert of AI in hr eerlijk en uitlegbaar werkt."
+    "Een tool die kleine bedrijven helpt om klantbetalingen sneller te innen, zodat ze minder moeten lenen."
    ],
-   "kanttekening": "Zonder overnameprijs valt niet te zeggen of de verkoop een succes was voor de investeerders.",
+   "kanttekening": "Dit zijn voorspellingen van analisten, geen beslissingen van centrale banken.",
    "itemIds": [
-    "eustartups-1s5b92f"
+    "scmp-o38v5h"
    ]
   },
   {
-   "id": "s12-eustartups-1pmyj9l",
-   "titel": "Vocals haalt 1,3 miljoen euro op voor spraakassistent voor onderhoudstechnici",
-   "categorie": "startups",
-   "regio": "europa",
+   "id": "s11-nyt-p53z3d",
+   "titel": "Vrees voor recessie groeit in Australië",
+   "categorie": "economie",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Vocals uit Barcelona heeft 1,3 miljoen euro opgehaald in een pre-seedronde, een heel vroege investeringsronde. De spraakassistent van het bedrijf helpt onderhoudstechnici om storingen via de telefoon te onderzoeken en te registreren. Abac Nest Ventures leidde de ronde. Ook 4Founders Capital en Athos Capital deden mee.",
-   "waaromBelangrijk": "Veel AI-producten mikken op kantoorwerk. Technici hebben hun handen vol en typen moeilijk, dus spraak kan daar een logische oplossing zijn.",
-   "impactVoorJou": "Dit is een mooi voorbeeld van een smalle doelgroep met een herkenbaar probleem. Een vergelijkbare aanpak zou ook in andere praktische beroepen kunnen werken. Praat eerst met de mensen op de werkvloer, want daar kan je merken of het echt tijd bespaart.",
+   "watGebeurt": "De Australische economie hapert en de vrees voor een recessie neemt toe. Hardnekkige inflatie, een hoge rente en dalende vastgoedprijzen zetten bedrijven en gezinnen onder druk. Er wordt nog meer pijn verwacht.",
+   "waaromBelangrijk": "Een recessie is een periode waarin de economie krimpt. Hoge inflatie maakt het voor een centrale bank moeilijker om te helpen met een lagere rente.",
+   "impactVoorJou": "De rechtstreekse impact op jou is waarschijnlijk klein. De combinatie van dure leningen en dalende huizenprijzen is wel leerrijk, omdat ze ook elders kan voorkomen. In zulke tijden kiezen klanten mogelijk sneller voor producten die geld besparen.",
    "kansen": [
-    "Een spraakassistent in het Nederlands en Frans voor installateurs die werkbonnen en offertes onderweg willen afwerken.",
-    "Spraakverslagen voor thuisverpleging of de bouw, rechtstreeks gekoppeld aan bestaande software."
+    "Diensten die kmo's helpen om vaste kosten, zoals huur, software en verzekeringen, opnieuw te onderhandelen."
    ],
-   "kanttekening": "Het verhaal steunt op één bron. Resultaten bij klanten staan niet in de aangeleverde tekst.",
+   "kanttekening": "Een recessie is een vrees en nog geen vaststelling. De aangeleverde tekst bevat geen cijfers.",
    "itemIds": [
-    "eustartups-1pmyj9l"
+    "nyt-p53z3d"
    ]
   },
   {
-   "id": "s13-bbc-p49kzv",
-   "titel": "Britse bedrijven moeten opzeggen van abonnementen makkelijker maken",
+   "id": "s12-scmp-1bqb5nr",
+   "titel": "Westerse luxemerken hebben het moeilijk in China",
+   "categorie": "economie",
+   "regio": "wereld",
+   "belang": "laag",
+   "watGebeurt": "Westerse luxemerken krijgen in China te maken met lokale concurrenten en veranderend koopgedrag. In de China World Mall in Peking sloten boetieks van Givenchy, Maison Margiela en Jil Sander. Het yogakledingmerk Alo Yoga uit Los Angeles krijgt daar een winkel.",
+   "waaromBelangrijk": "Een bekende westerse naam volstaat mogelijk niet meer om Chinese klanten te overtuigen. Dat kan Europese merken raken die op die markt rekenen.",
+   "impactVoorJou": "Dit kan een teken zijn dat consumenten anders kijken naar status, comfort en gezondheid. Chinese merken zouden op termijn ook sterker naar Europa kunnen komen. Voor een ondernemer is het nuttig om die merken nu al te volgen.",
+   "kansen": [
+    "Een partner die sterke Aziatische consumentenmerken helpt met distributie en marketing in de Benelux.",
+    "Marktonderzoek dat Europese merken snel toont hoe smaak en koopgedrag in Azië verschuiven."
+   ],
+   "kanttekening": "De winkelsluitingen gaan over één winkelcentrum en zeggen niet alles over de hele Chinese markt.",
+   "itemIds": [
+    "scmp-1bqb5nr"
+   ]
+  },
+  {
+   "id": "s13-nyt-188ff3y",
+   "titel": "Amerikaans verbod op betalingen naar Somalië kan averechts werken, zeggen hulpexperts",
    "categorie": "beleid",
-   "regio": "europa",
+   "regio": "wereld",
    "belang": "middel",
-   "watGebeurt": "Bedrijven moeten het voortaan makkelijker maken om een ongewenst abonnement op te zeggen, meldt de BBC. Ze moeten klanten verwittigen wanneer een betaling voor verlenging eraan komt. Zo krijgen klanten tijd om te beslissen of ze stoppen.",
-   "waaromBelangrijk": "Sommige abonnementsbedrijven kunnen verdienen aan klanten die vergeten op te zeggen. Zulke inkomsten kunnen onder deze regels krimpen.",
-   "impactVoorJou": "Denk je aan een abonnementsmodel, reken dan op klanten die bewust blijven en niet op vergeetachtigheid. Makkelijk opzeggen kan vertrouwen wekken en zo zelfs helpen bij de verkoop. Wie in het Verenigd Koninkrijk verkoopt, zou zijn processen moeten nakijken.",
+   "watGebeurt": "Trump heeft betalingen naar Somalië verboden. Volgens hulpexperts duwt het afsluiten van legale kanalen geldtransfers naar het illegale circuit. Dat zou terreurgroepen mogelijk eerder versterken dan verzwakken.",
+   "waaromBelangrijk": "In veel landen zijn gezinnen mede afhankelijk van geld dat familie in het buitenland opstuurt. Valt een legaal kanaal weg, dan kan dat gezinnen en kleine handelaars treffen.",
+   "impactVoorJou": "Voor wie aan fintech denkt, technologie voor financiële diensten, is dit een les over politiek risico. Een betaaldienst kan van de ene dag op de andere een land verliezen. Sterke controle op herkomst en bestemming van geld kan dan het verschil maken.",
    "kansen": [
-    "Een kant-en-klare module voor webshops die verlengingen aankondigt en opzeggingen netjes afhandelt.",
-    "Een tool die abonnementsbedrijven toont waarom klanten vertrekken, zodat ze het product verbeteren."
+    "Controlesoftware waarmee kleine geldtransferbedrijven transacties kunnen screenen en hun legale werking aantonen."
    ],
-   "kanttekening": "De aangeleverde tekst noemt het land, de uitzonderingen en de sancties niet. Dat het om Britse regels gaat, is afgeleid van de bron.",
+   "kanttekening": "Dat het verbod averechts werkt, is een inschatting van hulpexperts. De precieze reikwijdte van het verbod staat niet in de aangeleverde tekst.",
    "itemIds": [
-    "bbc-p49kzv"
+    "nyt-188ff3y"
    ]
   }
  ],
  "items": [
   {
-   "id": "nyt-ths822",
+   "id": "vrt-1vm6t5n",
+   "sourceId": "vrt",
+   "titel": "VS en Israël lanceren grootschalige luchtaanvallen tegen Iran, Trump: \"50 procent kans dat Khamenei werd gedood\"",
+   "link": "https://vrtnws.be/p.7nXaXJ7nP",
+   "snippet": "",
+   "datum": 1798847831000
+  },
+  {
+   "id": "techcabal-6at6qb",
+   "sourceId": "techcabal",
+   "titel": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
+   "link": "https://techcabal.com/2027/01/01/foreign-parents-bail-kenya-units-bank/",
+   "snippet": "Foreign parent banks committed more than KES 4.3 billion ($33.1 million) to their Kenyan units in late December, pushing three small lenders toward Kenya's new KES 5 billion ($38.5 million) core capital floor as the deadline expired on December 31.",
+   "datum": 1798826203000
+  },
+  {
+   "id": "bbc-z3lbzs",
+   "sourceId": "bbc",
+   "titel": "Energy bills rise for millions as price cap jumps by 26%",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "datum": 1798800230000
+  },
+  {
+   "id": "nyt-188ff3y",
    "sourceId": "nyt",
-   "titel": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "snippet": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-   "datum": 1798771193000
+   "titel": "Trump’s Ban on Payments to Somalia May Backfire",
+   "link": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+   "snippet": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+   "datum": 1798797722000
+  },
+  {
+   "id": "scmp-1bqb5nr",
+   "sourceId": "scmp",
+   "titel": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+   "link": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+   "snippet": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sander. Packed with of…",
+   "datum": 1798797612000
+  },
+  {
+   "id": "bbc-1dt5tu0",
+   "sourceId": "bbc",
+   "titel": "Energy bills are soaring - here are four things you can do",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "snippet": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "datum": 1798794944000
   },
   {
    "id": "bbc-p49kzv",
    "sourceId": "bbc",
-   "titel": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "titel": "It's now easier to end a subscription - here's how to do it",
    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
    "snippet": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-   "datum": 1798762513000
+   "datum": 1798793990000
+  },
+  {
+   "id": "bbc-13xd8rx",
+   "sourceId": "bbc",
+   "titel": "Why it's getting easier to end your subscriptions",
+   "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Why it's getting easier to end your subscriptions",
+   "datum": 1798785707000
+  },
+  {
+   "id": "scmp-o38v5h",
+   "sourceId": "scmp",
+   "titel": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+   "link": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "snippet": "Hong Kong commercial banks could increase interest rates again in 2027, while the US Federal Reserve is expected to press ahead with an interest-rate increase of up to half a percentage point this year, which is set to raise the city’s cost of funding, according to analysts. The Fed and the Hong Kong Monetary Author…",
+   "datum": 1798785009000
+  },
+  {
+   "id": "bbc-8qni5z",
+   "sourceId": "bbc",
+   "titel": "Could you be entitled to a £100 energy payment?",
+   "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+   "snippet": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+   "datum": 1798784288000
+  },
+  {
+   "id": "scmp-12y4xrg",
+   "sourceId": "scmp",
+   "titel": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+   "link": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+   "snippet": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and pivot towards indust…",
+   "datum": 1798780270000
+  },
+  {
+   "id": "nyt-p53z3d",
+   "sourceId": "nyt",
+   "titel": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+   "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+   "snippet": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+   "datum": 1798779626000
   },
   {
    "id": "bbc-3f3cam",
@@ -284,14 +357,22 @@
    "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "datum": 1798760955000
+   "datum": 1798776627000
+  },
+  {
+   "id": "nyt-ths822",
+   "sourceId": "nyt",
+   "titel": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "snippet": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "datum": 1798771194000
   },
   {
    "id": "guardian-og67mo",
    "sourceId": "guardian",
    "titel": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short…",
+   "snippet": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of…",
    "datum": 1798759227000
   },
   {
@@ -303,6 +384,22 @@
    "datum": 1798757012000
   },
   {
+   "id": "cnbc-1vk1cae",
+   "sourceId": "cnbc",
+   "titel": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "snippet": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "datum": 1798751893000
+  },
+  {
+   "id": "nyt-14rp228",
+   "sourceId": "nyt",
+   "titel": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+   "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+   "snippet": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
+   "datum": 1798751301000
+  },
+  {
    "id": "nyt-v35m6h",
    "sourceId": "nyt",
    "titel": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
@@ -311,245 +408,57 @@
    "datum": 1798751170000
   },
   {
-   "id": "vrt-vnd4vq",
-   "sourceId": "vrt",
-   "titel": "Leuvense boekhandel Acco is failliet: Lannoo neemt uitgeefactiviteiten over",
-   "link": "https://vrtnws.be/p.vLlvX4X0x",
-   "snippet": "De Leuvense uitgeverij en boekhandel Acco is failliet verklaard. Lannoo Uitgevers Groep zal de uitgeefactiviteiten overnemen. \"De eerste prioriteit is dat de boeken en cursussen voor het tweede semester tijdig beschikbaar zijn\", meldt Lannoo in een persbericht.",
-   "datum": 1798739326000
-  },
-  {
    "id": "guardian-jzkct0",
    "sourceId": "guardian",
    "titel": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
    "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The pric…",
    "datum": 1798736715000
-  },
-  {
-   "id": "tijd-ond-1ikf2qs",
-   "sourceId": "tijd-ond",
-   "titel": "Lannoo neemt uitgeefactiviteiten Acco over na faillissement",
-   "link": "https://www.tijd.be/r/t/1/id/10711116",
-   "snippet": "De meer dan 60 jaar oude Leuvense uitgever van studentencursussen werd vandaag bankroet verklaard en vervelt tot een uitgeefmerk onder de Lannoo-koepel.",
-   "datum": 1798736650000
-  },
-  {
-   "id": "lecho-123jkro",
-   "sourceId": "lecho",
-   "titel": "Argen-Co, l’actionnaire d’Argenta, nouvelle victime de cybercriminels",
-   "link": "https://www.lecho.be/r/t/1/id/10711107",
-   "snippet": "Nouvel incident de cybersécurité dans le secteur financier belge. Après Argenta, son actionnaire coopératif, Argen-Co, annonce un possible vol des données de ses coopérateurs. Il a bloqué l’accès, mais appelle à la vigilance.",
-   "datum": 1798732324000
-  },
-  {
-   "id": "tijd-ond-1ikf23u",
-   "sourceId": "tijd-ond",
-   "titel": "Nu ook cyberincident bij Argenta-aandeelhouder Argen-Co",
-   "link": "https://www.tijd.be/r/t/1/id/10711095",
-   "snippet": "Nadat de bankgroep Argenta eerder deze maand al uit voorzorg even offline was gegaan, meldt nu ook haar coöperatieve aandeelhouder Argen-Co dat hij een lek in zijn cyberbeveiliging heeft vastgesteld. Het blijft onduidelijk of gegevens van coöperanten werden gestolen.",
-   "datum": 1798728733000
-  },
-  {
-   "id": "techcabal-ym03no",
-   "sourceId": "techcabal",
-   "titel": "Where African tech investors will put their money in 2027",
-   "link": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/",
-   "snippet": "Investors backed established startups in 2026, with fintech still claiming a larger share of the funding pool than most sectors. Over the first 11 months of 2026, African tech startups raised $3.28 billion—down 1.24% year on year from 2025, according to TechCabal Insights.",
-   "datum": 1798722158000
-  },
-  {
-   "id": "tijd-ond-1ikf20y",
-   "sourceId": "tijd-ond",
-   "titel": "‘Cyberpolissen al derde duurder in drie weken’",
-   "link": "https://www.tijd.be/r/t/1/id/10711060",
-   "snippet": "Nu het aantal aanvallen van hackers boomt, worden ook de verzekeraars nerveus of ze op termijn al die schade nog kunnen vergoeden. Met als gevolg dat wie nu nog een ‘cyberpolis’ wil afsluiten, rekening moet houden met flink hogere premies en strengere voorwaarden.",
-   "datum": 1798721220000
-  },
-  {
-   "id": "lecho-123jk2s",
-   "sourceId": "lecho",
-   "titel": "Entre faillites et pertes d’emploi record, les cinq symptômes du malaise entrepreneurial belge en 2026",
-   "link": "https://www.lecho.be/r/t/1/id/10711062",
-   "snippet": "La Belgique n’a jamais créé autant d’entreprises, mais en a rarement autant vu disparaître. Le bilan de 2026 de GraydonCreditsafe Belgium révèle un tissu entrepreneurial de plus en plus fragile.",
-   "datum": 1798720567000
-  },
-  {
-   "id": "lecho-123jk1x",
-   "sourceId": "lecho",
-   "titel": "Donald Trump ravive la guerre commerciale avec Pékin, au risque de représailles",
-   "link": "https://www.lecho.be/r/t/1/id/10711054",
-   "snippet": "En fermant le marché automobile américain aux constructeurs chinois pour quinze ans et en surtaxant les importations de cuivre, Donald Trump ravive les tensions commerciales avec Pékin. La Chine dispose toutefois de leviers de rétorsion.",
-   "datum": 1798720225000
-  },
-  {
-   "id": "eustartups-1pmyj9l",
-   "sourceId": "eustartups",
-   "titel": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
-   "link": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
-   "snippet": "Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Abac Capital, with participation from 4Founders Capital and Athos Capital. “The…",
-   "datum": 1798718766000
-  },
-  {
-   "id": "tijd-ond-1ikf217",
-   "sourceId": "tijd-ond",
-   "titel": "België telde in 2026 recordaantal starters",
-   "link": "https://www.tijd.be/r/t/1/id/10711069",
-   "snippet": "In België zijn dit jaar bijna 143.000 nieuwe bedrijven opgericht. Dat is een record, maar dat cijfer verbergt een brozer geworden bedrijfsleven, zegt de bedrijfsinformatiegroep GraydonCreditsafe in haar jaarrapport voor 2026.",
-   "datum": 1798718673000
-  },
-  {
-   "id": "techcabal-5t9mog",
-   "sourceId": "techcabal",
-   "titel": "Kenya wants to know what makes its mobile money market hard to compete in",
-   "link": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority/",
-   "snippet": "The Competition Authority of Kenya will examine bundling, switching costs, infrastructure access and whether stablecoins compete with mobile wallets.",
-   "datum": 1798716071000
-  },
-  {
-   "id": "lecho-123jk21",
-   "sourceId": "lecho",
-   "titel": "Jalapeño: la première puce d’IA sur mesure d’OpenAI se concrétise",
-   "link": "https://www.lecho.be/r/t/1/id/10711058",
-   "snippet": "Oracle a scellé un accord pour emprunter jusqu’à 15,7 milliards de dollars à Broadcom, afin d’acquérir Jalapeño, la puce d’inférence conçue sur mesure pour OpenAI. Un atout pour le laboratoire d’IA, mais un montage financier dont la solidité interroge.",
-   "datum": 1798715152000
-  },
-  {
-   "id": "nyt-137x0o3",
-   "sourceId": "nyt",
-   "titel": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-   "snippet": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-   "datum": 1798713221000
-  },
-  {
-   "id": "guardian-2yo2pe",
-   "sourceId": "guardian",
-   "titel": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "snippet": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legisla…",
-   "datum": 1798712825000
-  },
-  {
-   "id": "eustartups-1s5b92f",
-   "sourceId": "eustartups",
-   "titel": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
-   "link": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
-   "snippet": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million in March 2025, will continue to operate from Cologne, with…",
-   "datum": 1798710338000
-  },
-  {
-   "id": "bbc-16y952d",
-   "sourceId": "bbc",
-   "titel": "Trump signs legislation to ban Chinese cars from US market",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "datum": 1798701623000
   }
  ],
  "gezienIds": [
-  "nyt-ths822",
-  "scmp-150zf46",
+  "scmp-6f7ie3",
+  "vrt-1vm6t5n",
+  "nyt-b1mmdr",
+  "vrt-1miakzv",
+  "techcabal-6at6qb",
+  "vrt-1yxcwdy",
+  "vrt-14jtf1s",
+  "vrt-mthhxv",
+  "vrt-w957if",
+  "vrt-155hsve",
+  "vrt-l54wb6",
+  "vrt-clm5h1",
+  "vrt-3n5oor",
+  "vrt-10b621u",
+  "vrt-10armv0",
   "nyt-3xyhhi",
-  "bbc-rofhs3",
+  "nyt-1sbcw3z",
+  "bbc-z3lbzs",
+  "nyt-188ff3y",
+  "nyt-1ac639q",
+  "scmp-1bqb5nr",
+  "mittr-1x0ucmc",
   "bbc-1dt5tu0",
   "bbc-p49kzv",
-  "vrt-gcc5cu",
-  "bbc-z3lbzs",
+  "scmp-uwbwi4",
+  "bbc-13xd8rx",
+  "scmp-o38v5h",
+  "bbc-8qni5z",
+  "scmp-12y4xrg",
+  "nyt-p53z3d",
+  "scmp-zrn8cy",
   "bbc-3f3cam",
-  "vrt-1msk50l",
+  "nyt-ths822",
+  "scmp-150zf46",
   "scmp-1ry9h1w",
   "guardian-og67mo",
   "scmp-1ppk2qd",
   "techcabal-17mka6z",
-  "vrt-1idz0iy",
   "cnbc-1vk1cae",
   "nyt-14rp228",
   "nyt-v35m6h",
-  "vrt-1smfnte",
-  "tijd-ond-1ikf22x",
-  "vrt-10h6zi",
-  "lecho-123jksm",
-  "vrt-vnd4vq",
-  "vrt-1y2lxq",
   "guardian-jzkct0",
-  "tijd-ond-1ikf2qs",
-  "vrt-mqt0fq",
-  "euronews-14xs85",
-  "vrt-jzkprz",
-  "techcabal-vbj79r",
-  "nyt-85wte3",
-  "tijd-ond-1ikf22w",
-  "eustartups-1xhxxct",
-  "lecho-123jkro",
-  "vrt-h0hand",
-  "techcabal-11mih0",
-  "vrt-nuaeeg",
-  "bbc-28sfg3",
-  "vrt-13zixs6",
-  "eustartups-1rnb96z",
-  "tijd-ond-1ikf23u",
-  "tijd-ond-1ikf21z",
-  "techcabal-xet7zo",
-  "lecho-123jk1t",
-  "techcabal-d5nns9",
-  "lecho-123jk1z",
-  "techcabal-ym03no",
-  "tijd-ond-1ikf20y",
-  "euronews-1p5bqgu",
-  "lecho-123jk2s",
-  "lecho-123jk1x",
-  "bbc-9uq52x",
-  "eustartups-1pmyj9l",
-  "tijd-ond-1ikf217",
-  "guardian-1inw53z",
-  "nyt-1vnbc5t",
-  "techcabal-v351y8",
-  "euronews-wkyhrt",
-  "techcabal-5t9mog",
-  "lecho-123jk21",
-  "guardian-1epo5fy",
-  "techcabal-gug5q4",
-  "nyt-137x0o3",
-  "tijd-ond-1ikf21v",
-  "guardian-2yo2pe",
-  "nyt-1nz4kti",
-  "mittr-1beng8e",
-  "eustartups-1s5b92f",
-  "nyt-qgwamn",
-  "tijd-ond-1ikf1z8",
-  "bbc-16o4h88",
-  "techcabal-1tennbw",
-  "guardian-1bitcmu",
-  "scmp-1wv8nbd",
-  "tijd-ond-1ikf1z6",
-  "bbc-1hpavr7",
-  "eustartups-1cjy6wx",
-  "scmp-31t08r",
-  "bbc-16y952d",
-  "scmp-3qv77s",
-  "scmp-1pcxpe0",
-  "eustartups-1nz44pe",
-  "euronews-ggg4uh",
-  "guardian-1sq9lpk",
-  "sifted-ybd4qr",
-  "sifted-1nsj2a5",
-  "lecho-123izym",
-  "scmp-1yyfz63",
-  "scmp-l0owpo",
-  "nyt-1dxdumg",
-  "nyt-pwjw1k",
-  "scmp-1p1r0qm",
-  "nyt-1i9rehw",
-  "scmp-1g5opow",
-  "bbc-19x0f66",
-  "scmp-sol4la",
-  "bbc-5gjea6",
-  "guardian-h4zq45",
-  "fed-ap5v7n",
-  "lecho-123jjz4",
-  "guardian-1j4utd0",
-  "cnbc-gs8pn1",
-  "lecho-123isbt"
+  "euronews-14xs85"
  ]
 }
